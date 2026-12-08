@@ -1,0 +1,171 @@
+// 一日一話「にんじゃハヤテ in インド」四コマ漫画データ
+// One-a-day 4-panel comic "Ninja Hayate in India" (data only; drawing is in comic-art.js)
+//
+// 1話 = 1オブジェクト。date（日本時間）になると自動で公開されます。
+// 書き方 / format:
+//   panels[].bg    : market | chai | street | station | park | home | night | japan | flash | plain
+//   panels[].chars : { who: ninja|arjun|priya|uncle|cow, x, s(大きさ), face: "l"|"r", pose, mood, mark }
+//       pose: stand wave point namaste bow jump shock hold think throw run cheer
+//       mood: normal happy excited surprised angry sad sweat dizzy
+//       mark: "!" "?" "!?" "♪" "♥" "…" "💦"
+//   panels[].fx    : { t: smoke|speed|sparkle|hearts|steam|shuriken|cup|sign|rickshaw|lines, x, y, front }
+//   panels[].sfx   : { text, x, y, size, rot, color }
+//   panels[].say   : { to: chars index, x, y, ja, ro, en, hi, shout, think, maxEm }
+//       x,y = ふきだしの中心。ja は「\n」で改行できます。
+window.COMIC_SERIES = {
+  title: { ja: "にんじゃハヤテ in インド", en: "Ninja Hayate in India", hi: "निंजा हयाते भारत में" },
+  names: {
+    ninja: { ja: "ハヤテ", en: "Hayate", hi: "हयाते" },
+    arjun: { ja: "アルジュン", en: "Arjun", hi: "अर्जुन" },
+    priya: { ja: "プリヤ", en: "Priya", hi: "प्रिया" },
+    uncle: { ja: "おじさん", en: "Uncle", hi: "अंकल" },
+    cow: { ja: "モーさん", en: "Mo-san the cow", hi: "मो-सान (गाय)" }
+  }
+};
+
+window.COMICS = [
+  {
+    no: 1, date: "2026-12-08",
+    title: { ja: "こんにちは と ナマステ", en: "Konnichiwa and Namaste", hi: "कोन्निचिवा और नमस्ते" },
+    key: { ja: "こんにちは", ro: "konnichiwa", en: "Hello (daytime greeting)", hi: "नमस्ते (दिन में अभिवादन)" },
+    point: {
+      ja: "日本では あいさつの とき、かるく おじぎを します。朝は「おはようございます」、夜は「こんばんは」と言います。",
+      en: "In Japan, people bow a little when they greet. In the morning say \"Ohayō gozaimasu\", and in the evening \"Konbanwa\".",
+      hi: "जापान में अभिवादन करते समय लोग थोड़ा झुकते हैं। सुबह \"ओहायो गोज़ाइमास\" और शाम को \"कोनबानवा\" कहते हैं।"
+    },
+    words: [
+      ["にんじゃ", "ninja", "ninja", "निंजा"],
+      ["あいさつ", "aisatsu", "greeting", "अभिवादन"],
+      ["うし", "ushi", "cow", "गाय"]
+    ],
+    panels: [
+      {
+        bg: "market",
+        fx: [{ t: "smoke", x: 85, y: 150, front: true }],
+        chars: [{ who: "ninja", x: 85, face: "r", mood: "normal" }, { who: "arjun", x: 225, face: "l", pose: "shock", mood: "surprised", mark: "!" }],
+        sfx: [{ text: "ドロン！", x: 80, y: 70, size: 30, rot: -10 }],
+        say: [{ to: 1, x: 220, y: 36, ja: "わっ！\nにんじゃ!?", ro: "Wa! Ninja!?", en: "Whoa! A ninja!?", hi: "अरे! निंजा!?", shout: true }]
+      },
+      {
+        bg: "market",
+        chars: [{ who: "ninja", x: 95, face: "r", pose: "bow", mood: "happy" }, { who: "arjun", x: 225, face: "l", mood: "surprised", mark: "?" }],
+        say: [
+          { to: 0, x: 80, y: 34, ja: "こんにちは！", ro: "Konnichiwa!", en: "Hello!", hi: "कोन्निचिवा! (नमस्ते!)" },
+          { to: 1, x: 225, y: 50, ja: "コン…ニチ…ハ？", ro: "Kon... nichi... wa?", en: "Kon... nichi... wa?", hi: "कोन... निचि... वा?", think: true }
+        ]
+      },
+      {
+        bg: "market",
+        chars: [{ who: "ninja", x: 80, face: "r", pose: "namaste", mood: "sweat" }, { who: "arjun", x: 220, face: "l", pose: "namaste", mood: "happy" }],
+        say: [
+          { to: 1, x: 220, y: 42, ja: "ナマステ！\nインドの\nあいさつだよ。", ro: "Namasute! Indo no aisatsu da yo.", en: "Namaste! That's our greeting in India.", hi: "नमस्ते! यह भारत का अभिवादन है।" },
+          { to: 0, x: 70, y: 40, ja: "ナ、ナマステ！", ro: "Na, namasute!", en: "Na... Namaste!", hi: "न... नमस्ते!" }
+        ]
+      },
+      {
+        bg: "market",
+        fx: [{ t: "sparkle", x: 160, y: 80 }],
+        chars: [
+          { who: "ninja", x: 40, face: "r", pose: "shock", mood: "surprised", s: 0.85 },
+          { who: "cow", x: 110, face: "r", pose: "bow", mood: "happy", s: 0.85 },
+          { who: "arjun", x: 260, face: "l", mood: "surprised", s: 0.85, mark: "!" }
+        ],
+        say: [
+          { to: 1, x: 165, y: 30, ja: "モ〜ニチハ！", ro: "Mō-nichiwa!", en: "Moo-nichiwa!", hi: "मू-निचिवा!", shout: true },
+          { to: 0, x: 70, y: 70, ja: "うしも あいさつ\nできる！", ro: "Ushi mo aisatsu dekiru!", en: "Even the cow can greet!", hi: "गाय भी अभिवादन कर सकती है!" }
+        ]
+      }
+    ]
+  },
+  {
+    no: 2, date: "2026-12-09",
+    title: { ja: "チャイと ありがとう", en: "Chai and Arigatō", hi: "चाय और अरिगातो" },
+    key: { ja: "ありがとうございます", ro: "arigatō gozaimasu", en: "Thank you very much (polite)", hi: "बहुत-बहुत धन्यवाद (विनम्र)" },
+    point: {
+      ja: "友だちには「ありがとう」。お店の人や目上の人には「ありがとうございます」と言うと、ていねいです。",
+      en: "Say \"Arigatō\" to friends. To shop staff or older people, \"Arigatō gozaimasu\" is more polite.",
+      hi: "दोस्तों से \"अरिगातो\" कहें। दुकानदार या बड़ों से \"अरिगातो गोज़ाइमास\" कहना ज़्यादा विनम्र है।"
+    },
+    words: [
+      ["どうぞ", "dōzo", "here you are / please", "लीजिए"],
+      ["あつい", "atsui", "hot", "गरम"],
+      ["のむ", "nomu", "to drink", "पीना"]
+    ],
+    panels: [
+      {
+        bg: "chai",
+        chars: [{ who: "arjun", x: 55, face: "r", mood: "happy" }, { who: "ninja", x: 130, face: "r", mood: "normal" }, { who: "uncle", x: 235, face: "l", pose: "hold", mood: "happy" }],
+        say: [{ to: 2, x: 215, y: 92, ja: "チャイ どうぞ！", ro: "Chai, dōzo!", en: "Here's your chai!", hi: "लीजिए, चाय!" }]
+      },
+      {
+        bg: "chai",
+        chars: [{ who: "ninja", x: 120, face: "r", pose: "bow", mood: "happy" }, { who: "uncle", x: 235, face: "l", pose: "hold", mood: "surprised", mark: "!" }],
+        say: [{ to: 0, x: 90, y: 40, ja: "ありがとう\nございます！", ro: "Arigatō gozaimasu!", en: "Thank you very much!", hi: "बहुत-बहुत धन्यवाद!" }]
+      },
+      {
+        bg: "chai",
+        chars: [{ who: "arjun", x: 110, face: "r", pose: "namaste", mood: "excited" }, { who: "uncle", x: 235, face: "l", mood: "happy", mark: "♪" }],
+        say: [
+          { to: 0, x: 75, y: 40, ja: "ありがとう！", ro: "Arigatō!", en: "Thanks!", hi: "धन्यवाद!" },
+          { to: 1, x: 200, y: 92, ja: "おお、日本語！", ro: "Ō, nihongo!", en: "Oh, Japanese!", hi: "अरे वाह, जापानी!" }
+        ]
+      },
+      {
+        bg: "flash",
+        fx: [{ t: "steam", x: 128, y: 130, front: true }],
+        chars: [{ who: "ninja", x: 110, face: "r", pose: "shock", mood: "surprised" }, { who: "arjun", x: 240, face: "l", mood: "sweat", s: 0.9 }],
+        sfx: [{ text: "アチッ！", x: 62, y: 128, size: 26, rot: -12 }],
+        say: [
+          { to: 0, x: 110, y: 30, ja: "あつい！！", ro: "Atsui!!", en: "Hot!!", hi: "गरम!!", shout: true },
+          { to: 1, x: 235, y: 52, ja: "ふーふーして\nのんでね。", ro: "Fū-fū shite nonde ne.", en: "Blow on it before you drink.", hi: "फूँक मारकर पीना।" }
+        ]
+      }
+    ]
+  },
+  {
+    no: 3, date: "2026-12-10",
+    title: { ja: "えきで すみません", en: "Sumimasen at the station", hi: "स्टेशन पर सुमिमासेन" },
+    key: { ja: "すみません", ro: "sumimasen", en: "Excuse me / I'm sorry", hi: "माफ़ कीजिए / सुनिए" },
+    point: {
+      ja: "「すみません」は べんりな ことば。あやまる とき、人を よぶ とき、とおりたい ときに 使えます。お店で 店員さんを よぶ ときも「すみません！」",
+      en: "\"Sumimasen\" is a handy word: to apologize, to call someone, or to get past people. Use it to call staff in a shop too!",
+      hi: "\"सुमिमासेन\" बहुत काम का शब्द है: माफ़ी माँगने, किसी को बुलाने या रास्ता माँगने के लिए। दुकान में स्टाफ़ को बुलाने के लिए भी!"
+    },
+    words: [
+      ["でんしゃ", "densha", "train", "ट्रेन"],
+      ["えき", "eki", "station", "स्टेशन"],
+      ["いたい", "itai", "it hurts / ouch", "दर्द होता है / आह"]
+    ],
+    panels: [
+      {
+        bg: "station",
+        fx: [{ t: "speed", x: 150, y: 120 }],
+        chars: [{ who: "ninja", x: 170, face: "r", pose: "run", mood: "excited" }, { who: "arjun", x: 50, face: "r", pose: "shock", mood: "surprised", s: 0.85 }],
+        sfx: [{ text: "ダダダ", x: 245, y: 200, size: 22, rot: -8, color: "#2c3e50" }],
+        say: [{ to: 0, x: 200, y: 32, ja: "でんしゃに\nのります！", ro: "Densha ni norimasu!", en: "I'm getting on the train!", hi: "मैं ट्रेन में चढ़ रहा हूँ!" }]
+      },
+      {
+        bg: "station",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "ninja", x: 95, face: "r", mood: "dizzy" }, { who: "uncle", x: 205, face: "l", mood: "angry" }],
+        sfx: [{ text: "ドン！", x: 140, y: 80, size: 32 }],
+        say: [{ to: 1, x: 225, y: 35, ja: "いたっ！", ro: "Ita!", en: "Ouch!", hi: "आह!", shout: true }]
+      },
+      {
+        bg: "station",
+        chars: [{ who: "ninja", x: 80, face: "r", mood: "sweat" }, { who: "arjun", x: 215, face: "l", pose: "point", mood: "normal" }],
+        say: [{ to: 1, x: 175, y: 38, ja: "こういう ときは\n「すみません」だよ！", ro: "Kō iu toki wa \"sumimasen\" da yo!", en: "At times like this, say \"Sumimasen\"!", hi: "ऐसे समय \"सुमिमासेन\" कहते हैं!", maxEm: 10 }]
+      },
+      {
+        bg: "station",
+        fx: [{ t: "speed", x: 120, y: 110 }],
+        chars: [{ who: "ninja", x: 95, face: "r", pose: "bow", mood: "sweat" }, { who: "uncle", x: 225, face: "l", mood: "sweat" }],
+        sfx: [{ text: "ペコペコ", x: 60, y: 120, size: 20, rot: -15, color: "#2c3e50" }],
+        say: [
+          { to: 0, x: 95, y: 34, ja: "すみません！\nすみません！", ro: "Sumimasen! Sumimasen!", en: "Sorry! Sorry! Sorry!", hi: "माफ़ कीजिए! माफ़ कीजिए!" },
+          { to: 1, x: 235, y: 60, ja: "もう いいよ…", ro: "Mō ii yo...", en: "OK, that's enough...", hi: "बस, ठीक है…" }
+        ]
+      }
+    ]
+  }
+];
