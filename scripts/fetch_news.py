@@ -52,6 +52,8 @@ def fetch(feed):
     for it in root.iter("item"):
         title = re.sub(r"\s+", " ", text(it, "title"))
         link = text(it, "link")
+        if link.startswith("http://"):
+            link = "https://" + link[len("http://"):]
         if not title or not link.startswith("https://"):
             continue
         if feed.get("match") and feed["match"] not in title:
