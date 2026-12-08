@@ -38,7 +38,8 @@
       name: "名前", email: "メール", lastActive: "最終学習", tests: "受験回数", csv: "CSVでダウンロード", learners: "受講者数", avgLevel: "平均レベル",
       reload: "再読み込み", loading: "読み込み中…", saved: "保存しました", saveFailed: "保存に失敗しました（通信を確認してください）",
       noVoice: "この端末では音声が使えません。",
-      footer: "SEO LMS ・ 無料の日本語学習サイト"
+      footer: "SEO LMS ・ 無料の日本語学習サイト",
+      nickname: "ニックネーム", nicknamePh: "例：ラージ", saveNick: "保存", nickHelp: "サイトや管理画面には、この名前が表示されます。空欄にするとGoogleの名前になります。"
     },
     en: {
       navHome: "Home", navLessons: "Lessons", navVideos: "Videos", navTest: "Test", navMy: "My page", navAdmin: "Admin",
@@ -73,7 +74,8 @@
       name: "Name", email: "Email", lastActive: "Last active", tests: "Tests", csv: "Download CSV", learners: "Learners", avgLevel: "Avg. level",
       reload: "Reload", loading: "Loading…", saved: "Saved", saveFailed: "Could not save (check your connection)",
       noVoice: "Audio is not available on this device.",
-      footer: "SEO LMS · Free Japanese learning site"
+      footer: "SEO LMS · Free Japanese learning site",
+      nickname: "Nickname", nicknamePh: "e.g. Raj", saveNick: "Save", nickHelp: "This name is shown on the site and to admins. Leave it empty to use your Google name."
     },
     hi: {
       navHome: "होम", navLessons: "पाठ", navVideos: "वीडियो", navTest: "टेस्ट", navMy: "मेरा पेज", navAdmin: "एडमिन",
@@ -108,7 +110,8 @@
       name: "नाम", email: "ईमेल", lastActive: "आख़िरी गतिविधि", tests: "टेस्ट", csv: "CSV डाउनलोड करें", learners: "छात्र", avgLevel: "औसत स्तर",
       reload: "रीलोड", loading: "लोड हो रहा है…", saved: "सेव हो गया", saveFailed: "सेव नहीं हुआ (इंटरनेट जाँचें)",
       noVoice: "इस डिवाइस पर आवाज़ उपलब्ध नहीं है।",
-      footer: "SEO LMS · मुफ़्त जापानी सीखने की साइट"
+      footer: "SEO LMS · मुफ़्त जापानी सीखने की साइट",
+      nickname: "उपनाम (निकनेम)", nicknamePh: "उदा. राज", saveNick: "सेव करें", nickHelp: "साइट और एडमिन को यही नाम दिखेगा। खाली छोड़ने पर Google वाला नाम दिखेगा।"
     }
   };
 
@@ -172,7 +175,7 @@
   // ======================================================================
   // Data store (Firebase or this device)
   // ======================================================================
-  function emptyData() { return { scores: {}, watched: {}, tests: [] }; }
+  function emptyData() { return { scores: {}, watched: {}, tests: [], nickname: "" }; }
 
   var Store = {
     user: null,       // { uid, name, email, photo }
@@ -192,7 +195,7 @@
           Store.user = { uid: u.uid, name: u.displayName || u.email, email: u.email || "", photo: u.photoURL || "" };
           Store.db.collection("users").doc(u.uid).get().then(function (snap) {
             var d = snap.exists ? snap.data() : {};
-            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [] };
+            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "" };
           }).catch(function () {
             Store.data = emptyData();
           }).then(function () {
@@ -209,7 +212,7 @@
           if (u && u.name) {
             Store.user = u;
             var d = JSON.parse(localStorage.getItem("seo-lms-data-" + u.uid)) || {};
-            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [] };
+            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "" };
           }
         } catch (e) {}
         Store.ready = true;
@@ -235,7 +238,7 @@
       localStorage.setItem("seo-lms-user", JSON.stringify(Store.user));
       try {
         var d = JSON.parse(localStorage.getItem("seo-lms-data-" + uid)) || {};
-        Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [] };
+        Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "" };
       } catch (e) { Store.data = emptyData(); }
     },
 
@@ -256,7 +259,7 @@
       }
       var latest = Store.data.tests.length ? Store.data.tests[Store.data.tests.length - 1] : null;
       var doc = {
-        name: Store.user.name, email: Store.user.email, photo: Store.user.photo,
+        name: Store.user.name, nickname: Store.data.nickname || "", email: Store.user.email, photo: Store.user.photo,
         scores: Store.data.scores, watched: Store.data.watched, tests: Store.data.tests,
         lessonsPassed: passedCount(), videosWatched: Object.keys(Store.data.watched).length,
         level: latest ? latest.level : 0, lastScore: latest ? latest.score : null,
@@ -289,6 +292,8 @@
       });
     }
   };
+
+  function displayName() { return (Store.data.nickname || (Store.user && Store.user.name) || "?"); }
 
   function isPassed(id, scores) {
     var s = (scores || Store.data.scores)[id];
@@ -347,8 +352,8 @@
 
     var ub = document.getElementById("userBox");
     if (Store.user) {
-      var initial = esc((Store.user.name || "?").charAt(0).toUpperCase());
-      ub.innerHTML = '<a class="avatar" href="#/my" title="' + esc(Store.user.name) + '">' +
+      var initial = esc(displayName().charAt(0).toUpperCase());
+      ub.innerHTML = '<a class="avatar" href="#/my" title="' + esc(displayName()) + '">' +
         (Store.user.photo ? '<img src="' + esc(Store.user.photo) + '" alt="" referrerpolicy="no-referrer">' : initial) + "</a>";
     } else {
       ub.innerHTML = '<a class="top-login" href="#/login">' + esc(t("login")) + "</a>";
@@ -384,7 +389,7 @@
     if (Store.user) {
       var pct = LESSONS.length ? Math.round(passedCount() / LESSONS.length * 100) : 0;
       var lv = lt ? levelInfo(lt.level) : null;
-      mine = '<div class="panel"><strong>👋 ' + esc(Store.user.name) + "</strong>" +
+      mine = '<div class="panel"><strong>👋 ' + esc(displayName()) + "</strong>" +
         '<div class="small muted">' + esc(t("level")) + ": " + esc(lv ? tx(lv.name) : t("noTest")) + " ・ " + esc(t("lessonsDone")) + " " + passedCount() + "/" + LESSONS.length + "</div>" +
         '<div class="bar"><span style="width:' + pct + '%"></span></div></div>';
     }
@@ -669,9 +674,13 @@
     app.innerHTML = "<h1>👤 " + esc(t("myTitle")) + "</h1>" +
       '<div class="panel" style="display:flex;align-items:center;gap:12px">' +
       '<div class="avatar" style="width:48px;height:48px;background:var(--red);color:#fff;font-size:1.3rem">' +
-      (Store.user.photo ? '<img src="' + esc(Store.user.photo) + '" alt="" referrerpolicy="no-referrer">' : esc(Store.user.name.charAt(0).toUpperCase())) + "</div>" +
-      '<div style="flex:1;min-width:0"><strong>' + esc(Store.user.name) + '</strong><div class="small muted" style="overflow:hidden;text-overflow:ellipsis">' + esc(Store.user.email || t("demoNotice")) + "</div></div>" +
+      (Store.user.photo ? '<img src="' + esc(Store.user.photo) + '" alt="" referrerpolicy="no-referrer">' : esc(displayName().charAt(0).toUpperCase())) + "</div>" +
+      '<div style="flex:1;min-width:0"><strong>' + esc(displayName()) + '</strong><div class="small muted" style="overflow:hidden;text-overflow:ellipsis">' + esc(Store.user.email || t("demoNotice")) + "</div></div>" +
       '<button class="btn secondary" id="logoutBtn" style="min-height:40px;padding:6px 14px">' + esc(t("logout")) + "</button></div>" +
+      '<div class="panel"><label for="nickIn" style="font-weight:800">✏️ ' + esc(t("nickname")) + "</label>" +
+      '<div style="display:flex;gap:8px;margin-top:6px"><input type="text" id="nickIn" maxlength="30" value="' + esc(Store.data.nickname || "") + '" placeholder="' + esc(t("nicknamePh")) + '">' +
+      '<button class="btn" id="nickBtn" style="min-height:44px;padding:8px 16px;white-space:nowrap">' + esc(t("saveNick")) + "</button></div>" +
+      '<div class="small muted" style="margin-top:4px">' + esc(t("nickHelp")) + "</div></div>" +
       '<div class="stats">' +
       '<div class="stat"><div class="v">' + (lv ? "Lv" + lv.id : "-") + '</div><div class="l">' + esc(t("level")) + "</div></div>" +
       '<div class="stat"><div class="v">' + pc + "/" + LESSONS.length + '</div><div class="l">' + esc(t("lessonsDone")) + "</div></div>" +
@@ -684,6 +693,13 @@
       (hist ? '<div class="table-wrap"><table><thead><tr><th>' + esc(t("date")) + "</th><th>" + esc(t("score")) + "</th><th>" + esc(t("level")) + "</th></tr></thead><tbody>" + hist + "</tbody></table></div>"
             : '<p class="muted">' + esc(t("noHistory")) + "</p>");
 
+    var saveNick = function () {
+      Store.data.nickname = $("#nickIn").value.trim().slice(0, 30);
+      if (!USE_FIREBASE) { Store.save(); toast(t("saved")); } else { Store.save(); }
+      render();
+    };
+    $("#nickBtn").onclick = saveNick;
+    $("#nickIn").onkeydown = function (e) { if (e.key === "Enter") saveNick(); };
     $("#logoutBtn").onclick = function () { Store.logout().then(function () { location.hash = "#/"; render(); }); };
   }
 
@@ -699,7 +715,7 @@
       var rows = list.map(function (u) {
         var lv = levelInfo(u.level);
         var lt = latestTest(u.tests || []);
-        return "<tr><td>" + esc(u.name) + '</td><td class="small">' + esc(u.email) + "</td><td>" + (lv ? '<span class="badge red">' + esc(tx(lv.name)) + "</span>" : '<span class="badge">' + esc(t("noTest")) + "</span>") +
+        return "<tr><td>" + esc(u.nickname || u.name) + (u.nickname ? '<div class="small muted">' + esc(u.name) + "</div>" : "") + '</td><td class="small">' + esc(u.email) + "</td><td>" + (lv ? '<span class="badge red">' + esc(tx(lv.name)) + "</span>" : '<span class="badge">' + esc(t("noTest")) + "</span>") +
           "</td><td>" + (lt ? lt.score + "/" + lt.total : "-") + "</td><td>" + (u.tests ? u.tests.length : 0) +
           "</td><td>" + passedCount(u.scores || {}) + "/" + LESSONS.length + "</td><td>" + Object.keys(u.watched || {}).length + "/" + VIDEOS.length +
           '</td><td class="small">' + esc(fmtDate(u.updatedAt)) + "</td></tr>";
@@ -714,10 +730,10 @@
 
       $("#reloadBtn").onclick = viewAdmin;
       $("#csvBtn").onclick = function () {
-        var head = ["name", "email", "level", "last_score", "tests", "lessons_passed", "videos_watched", "last_active"];
+        var head = ["nickname", "google_name", "email", "level", "last_score", "tests", "lessons_passed", "videos_watched", "last_active"];
         var lines = [head.join(",")].concat(list.map(function (u) {
           var lt = latestTest(u.tests || []);
-          return [u.name, u.email, u.level || "", lt ? lt.score + "/" + lt.total : "", (u.tests || []).length, passedCount(u.scores || {}), Object.keys(u.watched || {}).length, u.updatedAt || ""]
+          return [u.nickname || "", u.name, u.email, u.level || "", lt ? lt.score + "/" + lt.total : "", (u.tests || []).length, passedCount(u.scores || {}), Object.keys(u.watched || {}).length, u.updatedAt || ""]
             .map(function (v) { return '"' + String(v).replace(/"/g, '""') + '"'; }).join(",");
         }));
         var blob = new Blob(["﻿" + lines.join("\n")], { type: "text/csv" });
