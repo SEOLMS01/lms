@@ -963,9 +963,9 @@
   window.addEventListener("hashchange", function () { render(); window.scrollTo(0, 0); });
 
   render();
-  initCounter();
   Store.init(function () {
     if (Store.user && pendingNext && /^#\/(login)?$/.test(location.hash || "#/")) { /* stay */ }
     render();
   });
+  initCounter();
 })();
