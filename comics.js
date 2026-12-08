@@ -167,5 +167,49 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 4, date: "2026-12-11",
+    title: { ja: "もういちど おねがいします", en: "One more time, please", hi: "एक बार और, प्लीज़" },
+    key: { ja: "もう いちど おねがいします", ro: "mō ichido onegai shimasu", en: "Could you say that once more, please?", hi: "कृपया एक बार फिर से कहिए।" },
+    point: {
+      ja: "しごとで わからない ときは、だまらないで「もう いちど おねがいします」。「ゆっくり おねがいします」も べんりです。",
+      en: "At work, don't stay quiet when you don't understand. Say \"Mō ichido onegai shimasu\". \"Yukkuri onegai shimasu\" (slowly, please) is handy too.",
+      hi: "काम पर कुछ समझ न आए तो चुप मत रहिए। \"मो इचिदो ओनेगाई शिमास\" कहिए। \"युक्कुरी ओनेगाई शिमास\" (धीरे बोलिए, प्लीज़) भी बहुत काम आता है।"
+    },
+    words: [
+      ["ゆっくり", "yukkuri", "slowly", "धीरे-धीरे"],
+      ["みぎ", "migi", "right", "दाएँ"],
+      ["ひだり", "hidari", "left", "बाएँ"]
+    ],
+    panels: [
+      {
+        bg: "street",
+        fx: [{ t: "speed", x: 90, y: 120 }],
+        chars: [{ who: "ninja", x: 80, face: "r", pose: "point", mood: "excited" }, { who: "arjun", x: 230, face: "l", mood: "dizzy", mark: "?" }],
+        say: [{ to: 0, x: 95, y: 36, ja: "えきは まっすぐ\nみぎ ひだり みぎ！", ro: "Eki wa massugu, migi hidari migi!", en: "Station? Straight, right, left, right!", hi: "स्टेशन? सीधे, दाएँ, बाएँ, दाएँ!", maxEm: 9 }]
+      },
+      {
+        bg: "street",
+        chars: [{ who: "ninja", x: 80, face: "r", mood: "surprised", mark: "!" }, { who: "arjun", x: 220, face: "l", pose: "bow", mood: "sweat" }],
+        say: [{ to: 1, x: 200, y: 38, ja: "もう いちど\nおねがいします！", ro: "Mō ichido onegai shimasu!", en: "Once more, please!", hi: "एक बार फिर से, प्लीज़!" }]
+      },
+      {
+        bg: "street",
+        fx: [{ t: "sparkle", x: 250, y: 60 }],
+        chars: [{ who: "arjun", x: 75, face: "r", mood: "normal" }, { who: "priya", x: 215, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 170, y: 40, ja: "わからない ときの\nまほうの ことばね！", ro: "Wakaranai toki no mahō no kotoba ne!", en: "Magic words for when you don't understand!", hi: "समझ न आए तो यही जादुई शब्द हैं!", maxEm: 10 }]
+      },
+      {
+        bg: "street",
+        fx: [{ t: "speed", x: 110, y: 120 }, { t: "smoke", x: 35, y: 170, front: true }],
+        chars: [{ who: "ninja", x: 100, face: "r", pose: "run", mood: "excited" }, { who: "arjun", x: 245, face: "l", mood: "dizzy", s: 0.8 }],
+        sfx: [{ text: "ビュン！", x: 165, y: 200, size: 24, rot: -10 }],
+        say: [
+          { to: 0, x: 92, y: 30, ja: "もっと はやく\nいいます！", ro: "Motto hayaku iimasu!", en: "I'll say it even faster!", hi: "मैं और तेज़ बोलूँगा!", maxEm: 8 },
+          { to: 1, x: 222, y: 56, ja: "ゆっくり\nおねがい\nします〜！", ro: "Yukkuri onegai shimasu~!", en: "Slowly, please~!", hi: "धीरे-धीरे, प्लीज़~!", shout: true, maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
