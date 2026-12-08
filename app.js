@@ -7,8 +7,8 @@
   var UI = {
     ja: {
       navHome: "ホーム", navLessons: "レッスン", navVideos: "動画", navTest: "テスト", navMy: "マイページ", navAdmin: "管理",
-      heroTitle: "日本で働くための日本語",
-      heroLead: "SEO LMS は、日本で働きたい人のための無料の日本語学習サイトです。日本語・English・हिन्दी で学べて、PCでもスマホでも使えます。",
+      heroTitle: "「ナマステ」から「こんにちは」へ！",
+      heroLead: "日本語ができれば、日本での仕事も、アニメも、旅も、もっと楽しくなる。1日5分、スマホで楽しく学んで、日本で働く夢をかなえよう！無料・日本語／English／हिन्दी 対応。",
       start: "学習をはじめる", login: "ログイン", logout: "ログアウト", continueLearning: "続きから学ぶ",
       fLessons: "レッスン", fLessonsD: "職場で使うフレーズを音声つきで", fVideos: "動画", fVideosD: "YouTubeの無料動画で学ぶ",
       fTest: "習熟度テスト", fTestD: "今の日本語レベルがわかる", fMy: "学習記録", fMyD: "レベルと進み具合を管理",
@@ -42,8 +42,8 @@
     },
     en: {
       navHome: "Home", navLessons: "Lessons", navVideos: "Videos", navTest: "Test", navMy: "My page", navAdmin: "Admin",
-      heroTitle: "Japanese for Working in Japan",
-      heroLead: "SEO LMS is a free Japanese learning site for people who want to work in Japan. Learn in Japanese, English or Hindi, on PC or smartphone.",
+      heroTitle: "From \"Namaste\" to \"Konnichiwa\"!",
+      heroLead: "Japanese makes everything more fun: work in Japan, anime, travel and new friends. Learn just 5 minutes a day on your phone and make your Japan dream come true! Free, in Japanese, English and Hindi.",
       start: "Start learning", login: "Log in", logout: "Log out", continueLearning: "Continue learning",
       fLessons: "Lessons", fLessonsD: "Work phrases with audio", fVideos: "Videos", fVideosD: "Learn with free YouTube videos",
       fTest: "Level test", fTestD: "Find your Japanese level", fMy: "My progress", fMyD: "Track your level and progress",
@@ -77,8 +77,8 @@
     },
     hi: {
       navHome: "होम", navLessons: "पाठ", navVideos: "वीडियो", navTest: "टेस्ट", navMy: "मेरा पेज", navAdmin: "एडमिन",
-      heroTitle: "जापान में काम के लिए जापानी",
-      heroLead: "SEO LMS जापान में काम करना चाहने वालों के लिए मुफ़्त जापानी सीखने की साइट है। जापानी, English या हिन्दी में सीखें, PC या मोबाइल पर।",
+      heroTitle: "\"नमस्ते\" से \"कोन्निचिवा\" तक!",
+      heroLead: "जापानी आती है तो सब कुछ और मज़ेदार हो जाता है: जापान में नौकरी, एनीमे, घूमना और नए दोस्त। रोज़ सिर्फ़ 5 मिनट मोबाइल पर मज़े से सीखें और जापान का सपना पूरा करें! मुफ़्त, जापानी / English / हिन्दी में।",
       start: "सीखना शुरू करें", login: "लॉग इन", logout: "लॉग आउट", continueLearning: "आगे सीखें",
       fLessons: "पाठ", fLessonsD: "आवाज़ के साथ काम के वाक्य", fVideos: "वीडियो", fVideosD: "मुफ़्त YouTube वीडियो से सीखें",
       fTest: "दक्षता टेस्ट", fTestD: "अपना जापानी स्तर जानें", fMy: "मेरी प्रगति", fMyD: "स्तर और प्रगति देखें",
