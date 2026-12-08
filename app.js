@@ -723,6 +723,8 @@
           ranks: ["अंडा", "नौसिखिया", "माहिर", "जापानी मास्टर"] }
   };
   function g(k) { return (GAME_TEXT[lang] || GAME_TEXT.en)[k]; }
+  // English + Hindi together (plus Japanese when the UI is Japanese)
+  function bi(k) { return (lang === "ja" ? GAME_TEXT.ja[k] + " / " : "") + GAME_TEXT.en[k] + " / " + GAME_TEXT.hi[k]; }
 
   var audioCtx = null;
   function beep(ok) {
@@ -759,7 +761,6 @@
 
   function viewGamePlay(mode) {
     var D = window.GAME_DATA;
-    var meaningIdx = lang === "hi" ? 4 : 3;
     var TOTAL = 60;
     var left = TOTAL, score = 0, combo = 0, maxCombo = 0, right = 0, busy = false;
 
@@ -776,14 +777,14 @@
       if (mode === "kana") {
         var pool = shuffle(D.hiragana), q = pool[0];
         var opts = shuffle([q].concat(pool.slice(1, 4)));
-        html = '<div class="game-q"><div class="small muted">' + esc(g("howRead")) + '</div><div class="game-big" lang="ja">' + esc(q[0]) + "</div></div>" +
+        html = '<div class="game-q"><div class="small muted">' + esc(bi("howRead")) + '</div><div class="game-big" lang="ja">' + esc(q[0]) + "</div></div>" +
           '<div class="game-opts">' + opts.map(function (o) { return '<button class="game-opt" data-ok="' + (o === q ? 1 : 0) + '">' + esc(o[1]) + "</button>"; }).join("") + "</div>";
         render2(html, q[0]);
       } else {
         var wp = shuffle(D.words), w = wp[0];
         var wo = shuffle([w].concat(wp.slice(1, 4)));
-        html = '<div class="game-q"><div class="small muted">' + esc(g("whatMean")) + '</div><div class="game-big word" lang="ja">' + esc(w[0]) + '</div><div class="romaji">' + esc(w[1]) + "</div></div>" +
-          '<div class="game-opts">' + wo.map(function (o) { return '<button class="game-opt" data-ok="' + (o === w ? 1 : 0) + '"><span style="font-size:1.6rem">' + o[2] + "</span><br>" + esc(o[meaningIdx]) + "</button>"; }).join("") + "</div>";
+        html = '<div class="game-q"><div class="small muted">' + esc(bi("whatMean")) + '</div><div class="game-big word" lang="ja">' + esc(w[0]) + '</div><div class="romaji">' + esc(w[1]) + "</div></div>" +
+          '<div class="game-opts">' + wo.map(function (o) { return '<button class="game-opt" data-ok="' + (o === w ? 1 : 0) + '"><span style="font-size:1.6rem">' + o[2] + '</span><span class="opt-en">' + esc(o[3]) + '</span><span class="opt-hi">' + esc(o[4]) + "</span></button>"; }).join("") + "</div>";
         render2(html, w[0]);
       }
     }

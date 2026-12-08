@@ -208,3 +208,5 @@ input[type=text]:focus { outline: none; border-color: var(--red); }
 .game-opt.wrong { border-color: var(--ng); background: var(--ng-soft); animation: shake .3s; }
 @keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 @media (min-width: 800px) { .features { grid-template-columns: repeat(5, 1fr); } }
+.game-opt .opt-en { display: block; font-size: 1.05rem; }
+.game-opt .opt-hi { display: block; font-size: 1rem; font-weight: 700; color: var(--muted); }
