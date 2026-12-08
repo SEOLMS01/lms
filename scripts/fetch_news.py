@@ -17,6 +17,10 @@ FEEDS = {
          "match": ["日本", "東京", "大阪", "首相", "天皇"]},
         {"source": "BBC News", "lang": "en", "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml", "home": "https://www.bbc.com/news/world/asia",
          "match": ["Japan", "Tokyo", "Osaka"]},
+        {"source": "BBC News", "lang": "en", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "home": "https://www.bbc.com/news/world",
+         "match": ["Japan", "Tokyo", "Osaka"]},
+        {"source": "BBC News हिन्दी", "lang": "hi", "url": "https://feeds.bbci.co.uk/hindi/rss.xml", "home": "https://www.bbc.com/hindi",
+         "match": ["जापान", "टोक्यो"]},
     ],
     "india": [
         {"source": "BBC News Japan", "lang": "ja", "url": "https://feeds.bbci.co.uk/japanese/rss.xml", "home": "https://www.bbc.com/japanese",
@@ -85,7 +89,11 @@ def main(out):
                 print(f"{key}: {feed['source']}: FAILED {e}", file=sys.stderr)
                 got = [i for i in old.get(key, []) if i.get("source") == feed["source"] and i.get("lang") == feed["lang"]]
             items += got
-        data[key] = items
+        seen, uniq = set(), []
+        for i in items:
+            if i["link"] not in seen:
+                seen.add(i["link"]); uniq.append(i)
+        data[key] = uniq
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
         f.write("\n")
