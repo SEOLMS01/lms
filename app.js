@@ -6,12 +6,12 @@
   // ======================================================================
   var UI = {
     ja: {
-      navHome: "ホーム", navLessons: "レッスン", navVideos: "動画", navTest: "テスト", navGame: "ゲーム", navMy: "マイページ", navAdmin: "管理",
+      navHome: "ホーム", navLessons: "レッスン", navVideos: "動画", navTest: "テスト", navGame: "ゲーム", navManga: "漫画", navMy: "マイページ", navAdmin: "管理",
       heroTitle: "「ナマステ」から「こんにちは」へ！",
       heroLead: "日本語ができれば、日本での仕事も、アニメも、旅も、もっと楽しくなる。1日5分、スマホで楽しく学んで、日本で働く夢をかなえよう！無料・日本語／English／हिन्दी 対応。",
       start: "学習をはじめる", login: "ログイン", logout: "ログアウト", continueLearning: "続きから学ぶ",
       fLessons: "レッスン", fLessonsD: "職場で使うフレーズを音声つきで", fVideos: "動画", fVideosD: "YouTubeの無料動画で学ぶ",
-      fTest: "習熟度テスト", fTestD: "今の日本語レベルがわかる", fGame: "ミニゲーム", fGameD: "60秒で楽しく覚える", fMy: "学習記録", fMyD: "レベルと進み具合を管理",
+      fTest: "習熟度テスト", fTestD: "今の日本語レベルがわかる", fManga: "一日一話 四コマ漫画", fMangaD: "忍者とインドで楽しく日本語", fGame: "ミニゲーム", fGameD: "60秒で楽しく覚える", fMy: "学習記録", fMyD: "レベルと進み具合を管理",
       howTitle: "使い方", how1: "Googleアカウントでログイン", how2: "習熟度テストで今のレベルを確認", how3: "レッスンと動画で学習し、小テストに合格", how4: "もう一度テストを受けて、成長を確認",
       loginTitle: "ログイン", loginLead: "学習記録を保存するためにログインしてください。",
       loginGoogle: "Googleでログイン", demoNotice: "お試しモードです。記録はこの端末のブラウザだけに保存されます。",
@@ -42,12 +42,12 @@
       visitsTotal: "累計アクセス", visitsToday: "今日", nickname: "ニックネーム", nicknamePh: "例：ラージ", saveNick: "保存", nickHelp: "サイトや管理画面には、この名前が表示されます。空欄にするとGoogleの名前になります。"
     },
     en: {
-      navHome: "Home", navLessons: "Lessons", navVideos: "Videos", navTest: "Test", navGame: "Games", navMy: "My page", navAdmin: "Admin",
+      navHome: "Home", navLessons: "Lessons", navVideos: "Videos", navTest: "Test", navGame: "Games", navManga: "Comic", navMy: "My page", navAdmin: "Admin",
       heroTitle: "From \"Namaste\" to \"Konnichiwa\"!",
       heroLead: "Japanese makes everything more fun: work in Japan, anime, travel and new friends. Learn just 5 minutes a day on your phone and make your Japan dream come true! Free, in Japanese, English and Hindi.",
       start: "Start learning", login: "Log in", logout: "Log out", continueLearning: "Continue learning",
       fLessons: "Lessons", fLessonsD: "Work phrases with audio", fVideos: "Videos", fVideosD: "Learn with free YouTube videos",
-      fTest: "Level test", fTestD: "Find your Japanese level", fGame: "Mini games", fGameD: "Learn fast in 60 seconds", fMy: "My progress", fMyD: "Track your level and progress",
+      fTest: "Level test", fTestD: "Find your Japanese level", fManga: "Daily 4-panel comic", fMangaD: "Fun Japanese with a ninja in India", fGame: "Mini games", fGameD: "Learn fast in 60 seconds", fMy: "My progress", fMyD: "Track your level and progress",
       howTitle: "How it works", how1: "Log in with your Google account", how2: "Take the level test to check your level", how3: "Study lessons and videos, then pass the quizzes", how4: "Take the test again to see your growth",
       loginTitle: "Log in", loginLead: "Please log in to save your progress.",
       loginGoogle: "Sign in with Google", demoNotice: "Demo mode: your progress is saved only in this browser.",
@@ -78,12 +78,12 @@
       visitsTotal: "Total visits", visitsToday: "Today", nickname: "Nickname", nicknamePh: "e.g. Raj", saveNick: "Save", nickHelp: "This name is shown on the site and to admins. Leave it empty to use your Google name."
     },
     hi: {
-      navHome: "होम", navLessons: "पाठ", navVideos: "वीडियो", navTest: "टेस्ट", navGame: "गेम", navMy: "मेरा पेज", navAdmin: "एडमिन",
+      navHome: "होम", navLessons: "पाठ", navVideos: "वीडियो", navTest: "टेस्ट", navGame: "गेम", navManga: "कॉमिक", navMy: "मेरा पेज", navAdmin: "एडमिन",
       heroTitle: "\"नमस्ते\" से \"कोन्निचिवा\" तक!",
       heroLead: "जापानी आती है तो सब कुछ और मज़ेदार हो जाता है: जापान में नौकरी, एनीमे, घूमना और नए दोस्त। रोज़ सिर्फ़ 5 मिनट मोबाइल पर मज़े से सीखें और जापान का सपना पूरा करें! मुफ़्त, जापानी / English / हिन्दी में।",
       start: "सीखना शुरू करें", login: "लॉग इन", logout: "लॉग आउट", continueLearning: "आगे सीखें",
       fLessons: "पाठ", fLessonsD: "आवाज़ के साथ काम के वाक्य", fVideos: "वीडियो", fVideosD: "मुफ़्त YouTube वीडियो से सीखें",
-      fTest: "दक्षता टेस्ट", fTestD: "अपना जापानी स्तर जानें", fGame: "मिनी गेम", fGameD: "60 सेकंड में मज़े से सीखें", fMy: "मेरी प्रगति", fMyD: "स्तर और प्रगति देखें",
+      fTest: "दक्षता टेस्ट", fTestD: "अपना जापानी स्तर जानें", fManga: "रोज़ एक 4-पैनल कॉमिक", fMangaD: "भारत में निंजा के साथ मज़ेदार जापानी", fGame: "मिनी गेम", fGameD: "60 सेकंड में मज़े से सीखें", fMy: "मेरी प्रगति", fMyD: "स्तर और प्रगति देखें",
       howTitle: "कैसे इस्तेमाल करें", how1: "Google खाते से लॉग इन करें", how2: "दक्षता टेस्ट से अपना स्तर जानें", how3: "पाठ और वीडियो से सीखें, फिर क्विज़ पास करें", how4: "फिर से टेस्ट देकर अपनी प्रगति देखें",
       loginTitle: "लॉग इन", loginLead: "अपनी प्रगति सेव करने के लिए लॉग इन करें।",
       loginGoogle: "Google से लॉग इन करें", demoNotice: "डेमो मोड: आपकी प्रगति सिर्फ़ इसी ब्राउज़र में सेव होती है।",
@@ -330,6 +330,7 @@
     { r: "lessons", ic: "📘", k: "navLessons" },
     { r: "videos", ic: "🎬", k: "navVideos" },
     { r: "test", ic: "📝", k: "navTest" },
+    { r: "manga", ic: "🥷", k: "navManga" },
     { r: "game", ic: "🎮", k: "navGame" },
     { r: "my", ic: "👤", k: "navMy" }
   ];
@@ -373,6 +374,7 @@
     var second = Store.user ? "" : ' <a class="btn ghost" href="#/videos">🎬 ' + esc(t("navVideos")) + "</a>";
 
     var feats = [
+      { h: "manga", ic: "🥷", t: "fManga", d: "fMangaD" },
       { h: "lessons", ic: "📘", t: "fLessons", d: "fLessonsD" },
       { h: "videos", ic: "🎬", t: "fVideos", d: "fVideosD" },
       { h: "test", ic: "📝", t: "fTest", d: "fTestD" },
@@ -400,7 +402,7 @@
     app.innerHTML =
       '<section class="hero"><h1>' + esc(t("heroTitle")) + "</h1><p>" + esc(t("heroLead")) + "</p>" +
       '<div class="actions center">' + primary + second + "</div></section>" +
-      mine +
+      mine + mangaBanner() +
       '<div class="features">' + feats + "</div>" +
       "<h2>" + esc(t("howTitle")) + '</h2><ol class="steps">' +
       ["how1", "how2", "how3", "how4"].map(function (k) { return "<li>" + esc(t(k)) + "</li>"; }).join("") + "</ol>" +
@@ -922,11 +924,105 @@
     p.then(function (d) { if (d) { visits = d; renderVisits(); } }).catch(function () {});
   }
 
+
+  // ======================================================================
+  // 一日一話 四コマ漫画 / Daily 4-panel comic
+  // ======================================================================
+  var MANGA_TEXT = {
+    ja: { lead: "毎日1話、新しいお話が公開されます。左が日本語、右が翻訳です。", ep: "第{n}話", today: "今日の四コマ", read: "読む", list: "これまでのお話", prev: "← 前の話", next: "次の話 →",
+          key: "今日の日本語", words: "ことば", script: "セリフと読み方", soon: "次のお話は明日公開！", vsEn: "日本語 ⇄ English", vsHi: "日本語 ⇄ हिन्दी", jaCol: "日本語", newB: "NEW" },
+    en: { lead: "A new story every day. Japanese on the left, translation on the right.", ep: "Episode {n}", today: "Today's comic", read: "Read", list: "All episodes", prev: "← Previous", next: "Next →",
+          key: "Today's Japanese", words: "Words", script: "Lines and reading", soon: "Next episode comes out tomorrow!", vsEn: "日本語 ⇄ English", vsHi: "日本語 ⇄ हिन्दी", jaCol: "日本語 Japanese", newB: "NEW" },
+    hi: { lead: "हर दिन एक नई कहानी। बाईं ओर जापानी, दाईं ओर अनुवाद।", ep: "एपिसोड {n}", today: "आज की कॉमिक", read: "पढ़ें", list: "सभी एपिसोड", prev: "← पिछला", next: "अगला →",
+          key: "आज की जापानी", words: "शब्द", script: "संवाद और उच्चारण", soon: "अगला एपिसोड कल आएगा!", vsEn: "日本語 ⇄ English", vsHi: "日本語 ⇄ हिन्दी", jaCol: "日本語 जापानी", newB: "NEW" }
+  };
+  function mt(k, n) { var s = (MANGA_TEXT[lang] || MANGA_TEXT.en)[k]; return n != null ? s.replace("{n}", n) : s; }
+  function jstToday() { return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10); }
+  function releasedComics() {
+    var today = jstToday();
+    return (window.COMICS || []).filter(function (c) { return c.date <= today; }).sort(function (a, b) { return a.no - b.no; });
+  }
+  function mangaPair() {
+    var p = null;
+    try { p = localStorage.getItem("seo-lms-manga-pair"); } catch (e) {}
+    if (p !== "en" && p !== "hi") p = lang === "hi" ? "hi" : "en";
+    return p;
+  }
+  function cName(who) { var nm = (window.COMIC_SERIES.names || {})[who]; return nm ? tx(nm) : who; }
+
+  function mangaBanner() {
+    var list = releasedComics();
+    if (!list.length) return "";
+    var c = list[list.length - 1];
+    var first = c.panels[0];
+    return '<a class="manga-banner" href="#/manga/' + c.no + '">' +
+      '<div class="mb-art">' + ComicArt.panel(first, "ja", 0) + "</div>" +
+      '<div class="mb-body"><div class="small" style="font-weight:800;color:var(--red)">🥷 ' + esc(mt("today")) + ' <span class="badge red" style="margin:0 0 0 4px">' + esc(mt("newB")) + "</span></div>" +
+      '<div class="mb-title">' + esc(mt("ep", c.no)) + "「" + esc(c.title.ja) + "」</div>" +
+      (lang !== "ja" ? '<div class="small muted">' + esc(tx(c.title)) + "</div>" : "") +
+      '<div class="small muted">' + esc(tx(window.COMIC_SERIES.title)) + '</div><span class="btn" style="margin-top:8px;padding:8px 16px">📖 ' + esc(mt("read")) + "</span></div></a>";
+  }
+
+  function viewManga(noStr) {
+    var list = releasedComics();
+    if (!list.length) { app.innerHTML = "<h1>🥷 " + esc(tx(window.COMIC_SERIES.title)) + '</h1><p class="lead">' + esc(mt("soon")) + "</p>"; return; }
+    var no = parseInt(noStr, 10), idx = -1;
+    for (var i = 0; i < list.length; i++) if (list[i].no === no) idx = i;
+    if (idx < 0) idx = list.length - 1;
+    var c = list[idx], pair = mangaPair();
+    var otherLabel = pair === "hi" ? "हिन्दी" : "English";
+
+    var rows = c.panels.map(function (p, k) {
+      return '<div class="koma-row"><div>' + ComicArt.panel(p, "ja", k) + "</div><div>" + ComicArt.panel(p, pair, k) + "</div></div>";
+    }).join("");
+
+    var script = c.panels.map(function (p, k) {
+      return (p.say || []).map(function (b) {
+        var who = p.chars && p.chars[b.to] ? p.chars[b.to].who : "";
+        var jaLine = String(b.ja).replace(/\n/g, "");
+        return '<div class="phrase"><button class="speak" data-say="' + esc(jaLine) + '" aria-label="' + esc(t("listen")) + '">🔊</button><div class="body">' +
+          '<div class="small muted">' + (k + 1) + " ・ " + esc(cName(who)) + "</div>" +
+          '<div class="ja" lang="ja">' + esc(jaLine) + '</div><div class="romaji">' + esc(b.ro || "") + '</div><div class="meaning">' + esc(b[pair] || b.en) + "</div></div></div>";
+      }).join("");
+    }).join("");
+
+    var words = (c.words || []).map(function (w) {
+      return '<div class="secrow" style="grid-template-columns:auto 1fr 46px"><span><b lang="ja">' + esc(w[0]) + '</b> <span class="romaji" style="color:var(--red)">' + esc(w[1]) + '</span></span><span class="small">' + esc(pair === "hi" ? w[3] : w[2]) + '</span><button class="speak" style="width:36px;height:36px;font-size:1rem" data-say="' + esc(w[0]) + '">🔊</button></div>';
+    }).join("");
+
+    var nav = '<div class="actions center">' +
+      (idx > 0 ? '<a class="btn secondary" href="#/manga/' + list[idx - 1].no + '">' + esc(mt("prev")) + "</a>" : "") +
+      (idx < list.length - 1 ? '<a class="btn" href="#/manga/' + list[idx + 1].no + '">' + esc(mt("next")) + "</a>" : '<span class="small muted" style="align-self:center">' + esc(mt("soon")) + "</span>") + "</div>";
+
+    var archive = list.slice().reverse().map(function (e) {
+      return '<a class="manga-item' + (e.no === c.no ? " cur" : "") + '" href="#/manga/' + e.no + '"><span class="num">' + esc(mt("ep", e.no)) + '</span> <span lang="ja">' + esc(e.title.ja) + "</span>" +
+        (lang !== "ja" ? ' <span class="small muted">' + esc(tx(e.title)) + "</span>" : "") + '<span class="small muted" style="margin-left:auto">' + esc(e.date) + "</span></a>";
+    }).join("");
+
+    app.innerHTML =
+      "<h1>🥷 " + esc(tx(window.COMIC_SERIES.title)) + '</h1><p class="lead">' + esc(mt("lead")) + "</p>" +
+      '<div class="seg" role="tablist"><button data-pair="en" class="' + (pair === "en" ? "on" : "") + '">' + esc(mt("vsEn")) + '</button><button data-pair="hi" class="' + (pair === "hi" ? "on" : "") + '">' + esc(mt("vsHi")) + "</button></div>" +
+      '<div class="manga-head"><span class="level-pill">' + esc(mt("ep", c.no)) + '</span> <span class="small muted">' + esc(c.date) + "</span>" +
+      '<h2 style="margin:6px 0 0" lang="ja">' + esc(c.title.ja) + "</h2>" + '<div class="muted">' + esc(pair === "hi" ? c.title.hi : c.title.en) + "</div></div>" +
+      '<div class="koma-wrap"><div class="koma-row koma-label"><div>' + esc(mt("jaCol")) + "</div><div>" + otherLabel + "</div></div>" + rows + "</div>" +
+      '<div class="panel manga-key"><div class="small" style="font-weight:800;color:var(--red)">💡 ' + esc(mt("key")) + "</div>" +
+      '<div class="phrase" style="border:0;padding:8px 0;margin:0"><button class="speak" data-say="' + esc(c.key.ja) + '">🔊</button><div class="body"><div class="ja" lang="ja" style="font-size:1.6rem">' + esc(c.key.ja) + '</div><div class="romaji">' + esc(c.key.ro) + '</div><div class="meaning">' + esc(pair === "hi" ? c.key.hi : c.key.en) + "</div></div></div>" +
+      '<div class="tip" style="margin:8px 0">' + (lang === "ja" ? esc(c.point.ja) : '<span lang="ja">' + esc(c.point.ja) + "</span><br>" + esc(pair === "hi" ? c.point.hi : c.point.en)) + "</div>" +
+      (words ? '<div class="small" style="font-weight:800;margin-top:10px">📝 ' + esc(mt("words")) + "</div>" + words : "") + "</div>" +
+      "<h2>🗣 " + esc(mt("script")) + "</h2>" + script + nav +
+      "<h2>📚 " + esc(mt("list")) + '</h2><div class="manga-list">' + archive + "</div>";
+
+    $all("[data-pair]").forEach(function (b) {
+      b.onclick = function () { try { localStorage.setItem("seo-lms-manga-pair", b.getAttribute("data-pair")); } catch (e) {} viewManga(String(c.no)); };
+    });
+    $all("[data-say]").forEach(function (b) { b.onclick = function () { speak(b.getAttribute("data-say")); }; });
+  }
+
   // ======================================================================
   // Router
   // ======================================================================
   var pendingNext = null;
-  var PUBLIC = { "": 1, login: 1 };
+  var PUBLIC = { "": 1, login: 1, manga: 1 };
 
   function findLesson(id) { for (var i = 0; i < LESSONS.length; i++) if (LESSONS[i].id === id) return i; return -1; }
 
@@ -948,6 +1044,7 @@
       case "quiz": if (idx >= 0) viewQuiz(LESSONS[idx], idx); else viewLessons(); break;
       case "videos": viewVideos(); break;
       case "test": if (parts[1] === "start") viewTestRun(); else viewTestIntro(); break;
+      case "manga": viewManga(parts[1]); break;
       case "game": if (parts[1] === "kana" || parts[1] === "word") viewGamePlay(parts[1]); else viewGameMenu(); break;
       case "my": viewMy(); break;
       case "admin": viewAdmin(); break;
