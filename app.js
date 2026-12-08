@@ -1,327 +1,765 @@
 (function () {
   "use strict";
 
+  // ======================================================================
+  // UI text
+  // ======================================================================
   var UI = {
     ja: {
-      siteTitle: "仕事の日本語",
-      homeTitle: "日本で働くための日本語",
-      homeLead: "レッスンを読んで、音声を聞いて、小テストに挑戦しましょう。",
-      progress: "学習の進み具合",
-      lessonsDone: "{n} / {t} レッスン完了",
-      lesson: "レッスン",
-      notStarted: "未学習",
-      done: "完了",
-      best: "最高点",
-      back: "← レッスン一覧へ",
-      phrases: "覚えるフレーズ",
-      point: "ポイント",
-      listen: "音声を聞く",
-      startQuiz: "小テストを始める",
-      quiz: "小テスト",
-      submit: "答え合わせ",
-      answerAll: "すべての問題に答えてください。",
-      score: "あなたの点数",
-      perfect: "満点です！すばらしい！",
-      good: "合格です！よくできました。",
-      tryAgain: "もう一度レッスンを見直しましょう。",
-      retry: "もう一度挑戦",
-      next: "次のレッスンへ",
-      home: "レッスン一覧へ",
-      reset: "学習記録をリセット",
-      resetConfirm: "学習記録を消しますか？",
+      navHome: "ホーム", navLessons: "レッスン", navVideos: "動画", navTest: "テスト", navMy: "マイページ", navAdmin: "管理",
+      heroTitle: "日本で働くための日本語",
+      heroLead: "SEO LMS は、日本で働きたい人のための無料の日本語学習サイトです。日本語・English・हिन्दी で学べて、PCでもスマホでも使えます。",
+      start: "学習をはじめる", login: "ログイン", logout: "ログアウト", continueLearning: "続きから学ぶ",
+      fLessons: "レッスン", fLessonsD: "職場で使うフレーズを音声つきで", fVideos: "動画", fVideosD: "YouTubeの無料動画で学ぶ",
+      fTest: "習熟度テスト", fTestD: "今の日本語レベルがわかる", fMy: "学習記録", fMyD: "レベルと進み具合を管理",
+      howTitle: "使い方", how1: "Googleアカウントでログイン", how2: "習熟度テストで今のレベルを確認", how3: "レッスンと動画で学習し、小テストに合格", how4: "もう一度テストを受けて、成長を確認",
+      loginTitle: "ログイン", loginLead: "学習記録を保存するためにログインしてください。",
+      loginGoogle: "Googleでログイン", demoNotice: "お試しモードです。記録はこの端末のブラウザだけに保存されます。",
+      yourName: "お名前", namePh: "例：Raj Kumar", enter: "はじめる", nameRequired: "お名前を入力してください。",
+      loginFailed: "ログインできませんでした。もう一度お試しください。",
+      lessonsTitle: "レッスン一覧", lessonsLead: "フレーズを読んで、音声を聞いて、小テストで80%以上取れば合格です。",
+      lesson: "レッスン", notStarted: "未学習", done: "合格", best: "最高点",
+      backLessons: "← レッスン一覧", phrases: "覚えるフレーズ", point: "ポイント", listen: "音声を聞く",
+      relatedVideo: "関連動画", startQuiz: "小テストを始める", quiz: "小テスト",
+      submit: "答え合わせ", answerAll: "すべての問題に答えてください。", answered: "{n} / {t} 問 回答済み",
+      score: "あなたの点数", perfect: "満点です！すばらしい！", good: "合格です！よくできました。", tryAgain: "もう一度レッスンを見直しましょう。",
+      retry: "もう一度挑戦", next: "次のレッスンへ", toLessons: "レッスン一覧へ",
+      videosTitle: "レッスン動画", videosLead: "サムネイルを押すと、このページで再生できます。",
+      watched: "視聴済み", markWatched: "見終わった", by: "提供",
+      testTitle: "習熟度テスト", testLead: "20問・約10分。あなたの今の日本語レベルを判定します。何度でも受けられます。",
+      testStart: "テストを始める", testResult: "テスト結果", yourLevel: "あなたのレベル", bySection: "分野別の結果",
+      advice: "おすすめの学習", toMy: "マイページで記録を見る", lastResult: "前回の結果",
+      myTitle: "マイページ", level: "現在のレベル", noTest: "未受験", lessonsDone: "合格レッスン", videosDone: "視聴した動画",
+      testHistory: "テストの履歴", noHistory: "まだテストを受けていません。", date: "日付", result: "結果",
+      takeTest: "習熟度テストを受ける", nextStep: "次にやること",
+      nextTest: "まず習熟度テストで今のレベルを確認しましょう。", nextLesson: "次は「{x}」を学びましょう。", nextRetest: "全レッスン合格です！もう一度テストを受けて成長を確認しましょう。",
+      adminTitle: "管理画面（受講者の習熟度）", adminLead: "全受講者のレベルと進み具合を確認できます。",
+      adminOnly: "この画面は管理者だけが見られます。", adminDemo: "お試しモードでは管理画面は使えません。Firebase を設定すると、全受講者の記録を一覧できます。",
+      name: "名前", email: "メール", lastActive: "最終学習", tests: "受験回数", csv: "CSVでダウンロード", learners: "受講者数", avgLevel: "平均レベル",
+      reload: "再読み込み", loading: "読み込み中…", saved: "保存しました", saveFailed: "保存に失敗しました（通信を確認してください）",
       noVoice: "この端末では音声が使えません。",
-      footer: "無料の日本語学習サイト ・ 学習記録はこの端末のブラウザに保存されます"
+      footer: "SEO LMS ・ 無料の日本語学習サイト"
     },
     en: {
-      siteTitle: "Japanese for Work",
-      homeTitle: "Japanese for Working in Japan",
-      homeLead: "Read each lesson, listen to the audio, and try the quiz.",
-      progress: "Your progress",
-      lessonsDone: "{n} / {t} lessons completed",
-      lesson: "Lesson",
-      notStarted: "Not started",
-      done: "Completed",
-      best: "Best",
-      back: "← All lessons",
-      phrases: "Phrases to learn",
-      point: "Tip",
-      listen: "Listen",
-      startQuiz: "Start the quiz",
-      quiz: "Quiz",
-      submit: "Check answers",
-      answerAll: "Please answer all questions.",
-      score: "Your score",
-      perfect: "Perfect score! Excellent!",
-      good: "You passed! Well done.",
-      tryAgain: "Let's review the lesson and try again.",
-      retry: "Try again",
-      next: "Next lesson",
-      home: "All lessons",
-      reset: "Reset my progress",
-      resetConfirm: "Delete your progress?",
+      navHome: "Home", navLessons: "Lessons", navVideos: "Videos", navTest: "Test", navMy: "My page", navAdmin: "Admin",
+      heroTitle: "Japanese for Working in Japan",
+      heroLead: "SEO LMS is a free Japanese learning site for people who want to work in Japan. Learn in Japanese, English or Hindi, on PC or smartphone.",
+      start: "Start learning", login: "Log in", logout: "Log out", continueLearning: "Continue learning",
+      fLessons: "Lessons", fLessonsD: "Work phrases with audio", fVideos: "Videos", fVideosD: "Learn with free YouTube videos",
+      fTest: "Level test", fTestD: "Find your Japanese level", fMy: "My progress", fMyD: "Track your level and progress",
+      howTitle: "How it works", how1: "Log in with your Google account", how2: "Take the level test to check your level", how3: "Study lessons and videos, then pass the quizzes", how4: "Take the test again to see your growth",
+      loginTitle: "Log in", loginLead: "Please log in to save your progress.",
+      loginGoogle: "Sign in with Google", demoNotice: "Demo mode: your progress is saved only in this browser.",
+      yourName: "Your name", namePh: "e.g. Raj Kumar", enter: "Start", nameRequired: "Please enter your name.",
+      loginFailed: "Could not log in. Please try again.",
+      lessonsTitle: "Lessons", lessonsLead: "Read the phrases, listen to the audio, and score 80% or more on the quiz to pass.",
+      lesson: "Lesson", notStarted: "Not started", done: "Passed", best: "Best",
+      backLessons: "← All lessons", phrases: "Phrases to learn", point: "Tip", listen: "Listen",
+      relatedVideo: "Related video", startQuiz: "Start the quiz", quiz: "Quiz",
+      submit: "Check answers", answerAll: "Please answer all questions.", answered: "{n} / {t} answered",
+      score: "Your score", perfect: "Perfect score! Excellent!", good: "You passed! Well done.", tryAgain: "Let's review the lesson and try again.",
+      retry: "Try again", next: "Next lesson", toLessons: "All lessons",
+      videosTitle: "Lesson videos", videosLead: "Tap a thumbnail to play it on this page.",
+      watched: "Watched", markWatched: "I watched it", by: "by",
+      testTitle: "Proficiency test", testLead: "20 questions, about 10 minutes. Find out your current Japanese level. You can take it any time.",
+      testStart: "Start the test", testResult: "Test result", yourLevel: "Your level", bySection: "Results by area",
+      advice: "Recommended study", toMy: "See my records", lastResult: "Last result",
+      myTitle: "My page", level: "Current level", noTest: "Not taken", lessonsDone: "Lessons passed", videosDone: "Videos watched",
+      testHistory: "Test history", noHistory: "You haven't taken the test yet.", date: "Date", result: "Result",
+      takeTest: "Take the level test", nextStep: "What to do next",
+      nextTest: "First, take the level test to check your level.", nextLesson: "Next, study \"{x}\".", nextRetest: "All lessons passed! Take the test again to see your growth.",
+      adminTitle: "Admin (learner proficiency)", adminLead: "See every learner's level and progress.",
+      adminOnly: "Only administrators can see this page.", adminDemo: "The admin page is not available in demo mode. Set up Firebase to see all learners.",
+      name: "Name", email: "Email", lastActive: "Last active", tests: "Tests", csv: "Download CSV", learners: "Learners", avgLevel: "Avg. level",
+      reload: "Reload", loading: "Loading…", saved: "Saved", saveFailed: "Could not save (check your connection)",
       noVoice: "Audio is not available on this device.",
-      footer: "Free Japanese learning site · Your progress is saved in this browser"
+      footer: "SEO LMS · Free Japanese learning site"
     },
     hi: {
-      siteTitle: "काम की जापानी",
-      homeTitle: "जापान में काम करने के लिए जापानी",
-      homeLead: "पाठ पढ़ें, आवाज़ सुनें और क्विज़ हल करें।",
-      progress: "आपकी प्रगति",
-      lessonsDone: "{t} में से {n} पाठ पूरे",
-      lesson: "पाठ",
-      notStarted: "शुरू नहीं किया",
-      done: "पूरा हुआ",
-      best: "सर्वश्रेष्ठ",
-      back: "← सभी पाठ",
-      phrases: "सीखने वाले वाक्य",
-      point: "सुझाव",
-      listen: "सुनें",
-      startQuiz: "क्विज़ शुरू करें",
-      quiz: "क्विज़",
-      submit: "उत्तर जाँचें",
-      answerAll: "कृपया सभी प्रश्नों के उत्तर दें।",
-      score: "आपका स्कोर",
-      perfect: "पूरे अंक! बहुत बढ़िया!",
-      good: "आप पास हो गए! शाबाश।",
-      tryAgain: "पाठ को फिर से देखें और दोबारा कोशिश करें।",
-      retry: "फिर से कोशिश करें",
-      next: "अगला पाठ",
-      home: "सभी पाठ",
-      reset: "प्रगति रीसेट करें",
-      resetConfirm: "क्या आप अपनी प्रगति मिटाना चाहते हैं?",
+      navHome: "होम", navLessons: "पाठ", navVideos: "वीडियो", navTest: "टेस्ट", navMy: "मेरा पेज", navAdmin: "एडमिन",
+      heroTitle: "जापान में काम के लिए जापानी",
+      heroLead: "SEO LMS जापान में काम करना चाहने वालों के लिए मुफ़्त जापानी सीखने की साइट है। जापानी, English या हिन्दी में सीखें, PC या मोबाइल पर।",
+      start: "सीखना शुरू करें", login: "लॉग इन", logout: "लॉग आउट", continueLearning: "आगे सीखें",
+      fLessons: "पाठ", fLessonsD: "आवाज़ के साथ काम के वाक्य", fVideos: "वीडियो", fVideosD: "मुफ़्त YouTube वीडियो से सीखें",
+      fTest: "दक्षता टेस्ट", fTestD: "अपना जापानी स्तर जानें", fMy: "मेरी प्रगति", fMyD: "स्तर और प्रगति देखें",
+      howTitle: "कैसे इस्तेमाल करें", how1: "Google खाते से लॉग इन करें", how2: "दक्षता टेस्ट से अपना स्तर जानें", how3: "पाठ और वीडियो से सीखें, फिर क्विज़ पास करें", how4: "फिर से टेस्ट देकर अपनी प्रगति देखें",
+      loginTitle: "लॉग इन", loginLead: "अपनी प्रगति सेव करने के लिए लॉग इन करें।",
+      loginGoogle: "Google से लॉग इन करें", demoNotice: "डेमो मोड: आपकी प्रगति सिर्फ़ इसी ब्राउज़र में सेव होती है।",
+      yourName: "आपका नाम", namePh: "उदा. Raj Kumar", enter: "शुरू करें", nameRequired: "कृपया अपना नाम लिखें।",
+      loginFailed: "लॉग इन नहीं हो सका। फिर से कोशिश करें।",
+      lessonsTitle: "पाठ सूची", lessonsLead: "वाक्य पढ़ें, आवाज़ सुनें, और क्विज़ में 80% या ज़्यादा लाकर पास करें।",
+      lesson: "पाठ", notStarted: "शुरू नहीं किया", done: "पास", best: "सर्वश्रेष्ठ",
+      backLessons: "← सभी पाठ", phrases: "सीखने वाले वाक्य", point: "सुझाव", listen: "सुनें",
+      relatedVideo: "संबंधित वीडियो", startQuiz: "क्विज़ शुरू करें", quiz: "क्विज़",
+      submit: "उत्तर जाँचें", answerAll: "कृपया सभी प्रश्नों के उत्तर दें।", answered: "{t} में से {n} उत्तर दिए",
+      score: "आपका स्कोर", perfect: "पूरे अंक! बहुत बढ़िया!", good: "आप पास हो गए! शाबाश।", tryAgain: "पाठ को फिर से देखें और दोबारा कोशिश करें।",
+      retry: "फिर से कोशिश करें", next: "अगला पाठ", toLessons: "सभी पाठ",
+      videosTitle: "पाठ वीडियो", videosLead: "थंबनेल दबाएँ, वीडियो इसी पेज पर चलेगा।",
+      watched: "देख लिया", markWatched: "मैंने देख लिया", by: "द्वारा",
+      testTitle: "दक्षता टेस्ट", testLead: "20 प्रश्न, लगभग 10 मिनट। अपना वर्तमान जापानी स्तर जानें। कभी भी दोबारा दे सकते हैं।",
+      testStart: "टेस्ट शुरू करें", testResult: "टेस्ट परिणाम", yourLevel: "आपका स्तर", bySection: "क्षेत्र के अनुसार परिणाम",
+      advice: "सुझाई गई पढ़ाई", toMy: "मेरा रिकॉर्ड देखें", lastResult: "पिछला परिणाम",
+      myTitle: "मेरा पेज", level: "वर्तमान स्तर", noTest: "नहीं दिया", lessonsDone: "पास किए पाठ", videosDone: "देखे गए वीडियो",
+      testHistory: "टेस्ट इतिहास", noHistory: "आपने अभी तक टेस्ट नहीं दिया है।", date: "तारीख", result: "परिणाम",
+      takeTest: "दक्षता टेस्ट दें", nextStep: "आगे क्या करें",
+      nextTest: "पहले दक्षता टेस्ट देकर अपना स्तर जानें।", nextLesson: "अब \"{x}\" पढ़ें।", nextRetest: "सभी पाठ पास! अपनी प्रगति देखने के लिए फिर से टेस्ट दें।",
+      adminTitle: "एडमिन (छात्रों की दक्षता)", adminLead: "सभी छात्रों का स्तर और प्रगति देखें।",
+      adminOnly: "यह पेज सिर्फ़ एडमिन देख सकते हैं।", adminDemo: "डेमो मोड में एडमिन पेज उपलब्ध नहीं है। सभी छात्रों को देखने के लिए Firebase सेट करें।",
+      name: "नाम", email: "ईमेल", lastActive: "आख़िरी गतिविधि", tests: "टेस्ट", csv: "CSV डाउनलोड करें", learners: "छात्र", avgLevel: "औसत स्तर",
+      reload: "रीलोड", loading: "लोड हो रहा है…", saved: "सेव हो गया", saveFailed: "सेव नहीं हुआ (इंटरनेट जाँचें)",
       noVoice: "इस डिवाइस पर आवाज़ उपलब्ध नहीं है।",
-      footer: "मुफ़्त जापानी सीखने की साइट · आपकी प्रगति इसी ब्राउज़र में सेव होती है"
+      footer: "SEO LMS · मुफ़्त जापानी सीखने की साइट"
     }
   };
 
-  var STORE_KEY = "lms-japanese-v1";
   var PASS_RATE = 0.8;
   var LESSONS = window.LESSONS || [];
+  var VIDEOS = window.VIDEOS || [];
+  var TEST = window.PROFICIENCY_TEST;
+  var CONFIG = window.SEO_LMS_CONFIG || { firebase: {}, adminEmails: [] };
+  var USE_FIREBASE = !!(CONFIG.firebase && CONFIG.firebase.apiKey && window.firebase);
+  var ADMIN_EMAILS = (CONFIG.adminEmails || []).map(function (e) { return String(e).toLowerCase(); });
+
   var app = document.getElementById("app");
 
-  function load() {
-    try {
-      var s = JSON.parse(localStorage.getItem(STORE_KEY));
-      if (s && typeof s === "object") return { lang: s.lang || null, scores: s.scores || {} };
-    } catch (e) { /* ignore */ }
-    return { lang: null, scores: {} };
-  }
-
-  function save() {
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { /* ignore */ }
-  }
-
-  function detectLang() {
-    var langs = navigator.languages || [navigator.language || "en"];
-    for (var i = 0; i < langs.length; i++) {
-      var l = String(langs[i]).toLowerCase();
-      if (l.indexOf("ja") === 0) return "ja";
-      if (l.indexOf("hi") === 0) return "hi";
-      if (l.indexOf("en") === 0) return "en";
-    }
-    return "en";
-  }
-
-  var state = load();
-  if (!state.lang || !UI[state.lang]) state.lang = detectLang();
-
-  function t(key, vars) {
-    var s = UI[state.lang][key] || UI.en[key] || key;
-    if (vars) Object.keys(vars).forEach(function (k) { s = s.replace("{" + k + "}", vars[k]); });
-    return s;
-  }
-
-  function tx(obj) {
-    if (typeof obj === "string") return obj;
-    return obj[state.lang] || obj.en || obj.ja;
-  }
-
+  // ======================================================================
+  // Helpers
+  // ======================================================================
   function esc(s) {
-    return String(s).replace(/[&<>"']/g, function (c) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
+  function $(sel) { return app.querySelector(sel); }
+  function $all(sel) { return Array.prototype.slice.call(app.querySelectorAll(sel)); }
 
-  function isDone(id) {
-    var s = state.scores[id];
-    return s && s.best / s.total >= PASS_RATE;
+  var lang = (function () {
+    try { var l = localStorage.getItem("seo-lms-lang"); if (UI[l]) return l; } catch (e) {}
+    var langs = navigator.languages || [navigator.language || "en"];
+    for (var i = 0; i < langs.length; i++) {
+      var x = String(langs[i]).toLowerCase();
+      if (x.indexOf("ja") === 0) return "ja";
+      if (x.indexOf("hi") === 0) return "hi";
+      if (x.indexOf("en") === 0) return "en";
+    }
+    return "en";
+  })();
+
+  function t(key, vars) {
+    var s = UI[lang][key] || UI.en[key] || key;
+    if (vars) Object.keys(vars).forEach(function (k) { s = s.replace("{" + k + "}", vars[k]); });
+    return s;
+  }
+  function tx(obj) { return typeof obj === "string" ? obj : (obj[lang] || obj.en || obj.ja); }
+
+  function fmtDate(iso) {
+    if (!iso) return "-";
+    var d = new Date(iso);
+    if (isNaN(d)) return "-";
+    var p = function (n) { return (n < 10 ? "0" : "") + n; };
+    return d.getFullYear() + "/" + p(d.getMonth() + 1) + "/" + p(d.getDate()) + " " + p(d.getHours()) + ":" + p(d.getMinutes());
   }
 
-  // ---------- Speech ----------
+  var toastTimer;
+  function toast(msg) {
+    var el = document.getElementById("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove("show"); }, 2200);
+  }
+
+  // ======================================================================
+  // Data store (Firebase or this device)
+  // ======================================================================
+  function emptyData() { return { scores: {}, watched: {}, tests: [] }; }
+
+  var Store = {
+    user: null,       // { uid, name, email, photo }
+    data: emptyData(),
+    ready: false,
+    db: null,
+    auth: null,
+
+    init: function (onChange) {
+      if (USE_FIREBASE) {
+        firebase.initializeApp(CONFIG.firebase);
+        Store.auth = firebase.auth();
+        Store.db = firebase.firestore();
+        Store.auth.getRedirectResult().catch(function () {});
+        Store.auth.onAuthStateChanged(function (u) {
+          if (!u) { Store.user = null; Store.data = emptyData(); Store.ready = true; onChange(); return; }
+          Store.user = { uid: u.uid, name: u.displayName || u.email, email: u.email || "", photo: u.photoURL || "" };
+          Store.db.collection("users").doc(u.uid).get().then(function (snap) {
+            var d = snap.exists ? snap.data() : {};
+            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [] };
+          }).catch(function () {
+            Store.data = emptyData();
+          }).then(function () {
+            Store.ready = true;
+            Store.save(true);
+            onChange();
+          });
+        });
+      } else {
+        try {
+          var u = JSON.parse(localStorage.getItem("seo-lms-user"));
+          if (u && u.name) {
+            Store.user = u;
+            var d = JSON.parse(localStorage.getItem("seo-lms-data-" + u.uid)) || {};
+            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [] };
+          }
+        } catch (e) {}
+        Store.ready = true;
+        onChange();
+      }
+    },
+
+    loginGoogle: function () {
+      var provider = new firebase.auth.GoogleAuthProvider();
+      provider.setCustomParameters({ prompt: "select_account" });
+      return Store.auth.signInWithPopup(provider).catch(function (err) {
+        if (err && (err.code === "auth/popup-blocked" || err.code === "auth/operation-not-supported-in-this-environment")) {
+          return Store.auth.signInWithRedirect(provider);
+        }
+        if (err && err.code === "auth/popup-closed-by-user") return;
+        throw err;
+      });
+    },
+
+    loginLocal: function (name) {
+      var uid = "local-" + name.toLowerCase().replace(/\s+/g, "-");
+      Store.user = { uid: uid, name: name, email: "", photo: "" };
+      localStorage.setItem("seo-lms-user", JSON.stringify(Store.user));
+      try {
+        var d = JSON.parse(localStorage.getItem("seo-lms-data-" + uid)) || {};
+        Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [] };
+      } catch (e) { Store.data = emptyData(); }
+    },
+
+    logout: function () {
+      if (USE_FIREBASE) return Store.auth.signOut();
+      localStorage.removeItem("seo-lms-user");
+      Store.user = null;
+      Store.data = emptyData();
+      return Promise.resolve();
+    },
+
+    save: function (silent) {
+      if (!Store.user) return Promise.resolve();
+      var now = new Date().toISOString();
+      if (!USE_FIREBASE) {
+        try { localStorage.setItem("seo-lms-data-" + Store.user.uid, JSON.stringify(Store.data)); } catch (e) {}
+        return Promise.resolve();
+      }
+      var latest = Store.data.tests.length ? Store.data.tests[Store.data.tests.length - 1] : null;
+      var doc = {
+        name: Store.user.name, email: Store.user.email, photo: Store.user.photo,
+        scores: Store.data.scores, watched: Store.data.watched, tests: Store.data.tests,
+        lessonsPassed: passedCount(), videosWatched: Object.keys(Store.data.watched).length,
+        level: latest ? latest.level : 0, lastScore: latest ? latest.score : null,
+        lang: lang, updatedAt: now
+      };
+      return Store.db.collection("users").doc(Store.user.uid).set(doc, { merge: true })
+        .then(function () { if (!silent) toast(t("saved")); })
+        .catch(function () { toast(t("saveFailed")); });
+    },
+
+    isAdmin: function () {
+      return USE_FIREBASE && Store.user && ADMIN_EMAILS.indexOf(String(Store.user.email).toLowerCase()) >= 0;
+    },
+
+    allUsers: function () {
+      return Store.db.collection("users").get().then(function (qs) {
+        var list = [];
+        qs.forEach(function (d) { var x = d.data(); x.uid = d.id; list.push(x); });
+        return list;
+      });
+    }
+  };
+
+  function isPassed(id, scores) {
+    var s = (scores || Store.data.scores)[id];
+    return !!(s && s.total && s.best / s.total >= PASS_RATE);
+  }
+  function passedCount(scores) { return LESSONS.filter(function (l) { return isPassed(l.id, scores); }).length; }
+  function latestTest(tests) { tests = tests || Store.data.tests; return tests.length ? tests[tests.length - 1] : null; }
+  function levelInfo(id) { for (var i = 0; i < TEST.levels.length; i++) if (TEST.levels[i].id === id) return TEST.levels[i]; return null; }
+  function levelFor(score) { var lv = TEST.levels[0]; TEST.levels.forEach(function (l) { if (score >= l.min) lv = l; }); return lv; }
+
+  // ======================================================================
+  // Speech
+  // ======================================================================
   var jaVoice = null;
   function pickVoice() {
-    if (!("speechSynthesis" in window)) return;
     var vs = window.speechSynthesis.getVoices();
-    for (var i = 0; i < vs.length; i++) {
-      if (/^ja/i.test(vs[i].lang)) { jaVoice = vs[i]; return; }
-    }
+    for (var i = 0; i < vs.length; i++) if (/^ja/i.test(vs[i].lang)) { jaVoice = vs[i]; return; }
   }
-  if ("speechSynthesis" in window) {
-    pickVoice();
-    window.speechSynthesis.onvoiceschanged = pickVoice;
-  }
-
+  if ("speechSynthesis" in window) { pickVoice(); window.speechSynthesis.onvoiceschanged = pickVoice; }
   function speak(text) {
-    if (!("speechSynthesis" in window)) { alert(t("noVoice")); return; }
+    if (!("speechSynthesis" in window)) { toast(t("noVoice")); return; }
     window.speechSynthesis.cancel();
     var u = new SpeechSynthesisUtterance(text);
-    u.lang = "ja-JP";
-    u.rate = 0.85;
+    u.lang = "ja-JP"; u.rate = 0.85;
     if (jaVoice) u.voice = jaVoice;
     window.speechSynthesis.speak(u);
   }
 
-  // ---------- Views ----------
-  function renderHome() {
-    var doneCount = LESSONS.filter(function (l) { return isDone(l.id); }).length;
-    var pct = LESSONS.length ? Math.round(doneCount / LESSONS.length * 100) : 0;
+  // ======================================================================
+  // Layout (nav, user box)
+  // ======================================================================
+  var NAV = [
+    { r: "", ic: "🏠", k: "navHome" },
+    { r: "lessons", ic: "📘", k: "navLessons" },
+    { r: "videos", ic: "🎬", k: "navVideos" },
+    { r: "test", ic: "📝", k: "navTest" },
+    { r: "my", ic: "👤", k: "navMy" }
+  ];
 
+  function renderChrome(route) {
+    document.documentElement.lang = lang;
+    document.getElementById("langSelect").value = lang;
+    document.getElementById("footerText").textContent = t("footer");
+
+    var items = NAV.slice();
+    if (Store.isAdmin()) items.push({ r: "admin", ic: "📊", k: "navAdmin" });
+    var html = items.map(function (n) {
+      var active = route === n.r || (n.r === "lessons" && (route === "lesson" || route === "quiz"));
+      return '<a href="#/' + n.r + '" class="' + (active ? "active" : "") + '"><span class="ic">' + n.ic + "</span>" + esc(t(n.k)) + "</a>";
+    }).join("");
+    document.getElementById("tabbar").innerHTML = html;
+    document.getElementById("mainnav").innerHTML = items.map(function (n) {
+      var active = route === n.r || (n.r === "lessons" && (route === "lesson" || route === "quiz"));
+      return '<a href="#/' + n.r + '" class="' + (active ? "active" : "") + '">' + esc(t(n.k)) + "</a>";
+    }).join("");
+
+    var ub = document.getElementById("userBox");
+    if (Store.user) {
+      var initial = esc((Store.user.name || "?").charAt(0).toUpperCase());
+      ub.innerHTML = '<a class="avatar" href="#/my" title="' + esc(Store.user.name) + '">' +
+        (Store.user.photo ? '<img src="' + esc(Store.user.photo) + '" alt="" referrerpolicy="no-referrer">' : initial) + "</a>";
+    } else {
+      ub.innerHTML = '<a class="top-login" href="#/login">' + esc(t("login")) + "</a>";
+    }
+  }
+
+  // ======================================================================
+  // Views
+  // ======================================================================
+  function viewHome() {
+    var lt = latestTest();
+    var primary = Store.user
+      ? '<a class="btn" href="#/' + (lt ? "lessons" : "test") + '">' + esc(t("continueLearning")) + " →</a>"
+      : '<a class="btn" href="#/login">' + esc(t("start")) + " →</a>";
+    var second = Store.user ? "" : ' <a class="btn ghost" href="#/videos">🎬 ' + esc(t("navVideos")) + "</a>";
+
+    var feats = [
+      { h: "lessons", ic: "📘", t: "fLessons", d: "fLessonsD" },
+      { h: "videos", ic: "🎬", t: "fVideos", d: "fVideosD" },
+      { h: "test", ic: "📝", t: "fTest", d: "fTestD" },
+      { h: "my", ic: "📈", t: "fMy", d: "fMyD" }
+    ].map(function (f) {
+      return '<a class="feature" href="#/' + f.h + '"><div class="ic">' + f.ic + '</div><div class="t">' + esc(t(f.t)) + '</div><div class="d">' + esc(t(f.d)) + "</div></a>";
+    }).join("");
+
+    var thumbs = VIDEOS.slice(0, 3).map(function (v) {
+      return '<a class="video-card" href="#/videos" style="text-decoration:none;color:inherit">' +
+        '<div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/' + esc(v.youtubeId) + '/hqdefault.jpg" alt=""><div class="play"><span>▶</span></div></div>' +
+        '<div class="body"><div class="title">' + esc(tx(v.title)) + "</div></div></a>";
+    }).join("");
+
+    var mine = "";
+    if (Store.user) {
+      var pct = LESSONS.length ? Math.round(passedCount() / LESSONS.length * 100) : 0;
+      var lv = lt ? levelInfo(lt.level) : null;
+      mine = '<div class="panel"><strong>👋 ' + esc(Store.user.name) + "</strong>" +
+        '<div class="small muted">' + esc(t("level")) + ": " + esc(lv ? tx(lv.name) : t("noTest")) + " ・ " + esc(t("lessonsDone")) + " " + passedCount() + "/" + LESSONS.length + "</div>" +
+        '<div class="bar"><span style="width:' + pct + '%"></span></div></div>';
+    }
+
+    app.innerHTML =
+      '<section class="hero"><h1>' + esc(t("heroTitle")) + "</h1><p>" + esc(t("heroLead")) + "</p>" +
+      '<div class="actions center">' + primary + second + "</div></section>" +
+      mine +
+      '<div class="features">' + feats + "</div>" +
+      "<h2>" + esc(t("howTitle")) + '</h2><ol class="steps">' +
+      ["how1", "how2", "how3", "how4"].map(function (k) { return "<li>" + esc(t(k)) + "</li>"; }).join("") + "</ol>" +
+      "<h2>🎬 " + esc(t("videosTitle")) + '</h2><div class="grid three">' + thumbs + "</div>";
+  }
+
+  function viewLogin(next) {
+    var body;
+    if (USE_FIREBASE) {
+      body = '<button class="btn google block" id="gBtn">' +
+        '<svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>' +
+        esc(t("loginGoogle")) + "</button>";
+    } else {
+      body = '<div class="notice">' + esc(t("demoNotice")) + "</div>" +
+        '<label for="nameIn" style="display:block;text-align:left;font-weight:700;margin-bottom:6px">' + esc(t("yourName")) + "</label>" +
+        '<input type="text" id="nameIn" maxlength="40" placeholder="' + esc(t("namePh")) + '" autocomplete="name">' +
+        '<p id="loginMsg" class="small" style="color:var(--ng)"></p>' +
+        '<button class="btn block" id="localBtn">' + esc(t("enter")) + "</button>";
+    }
+    app.innerHTML = '<div class="login-box panel"><div style="font-size:2.4rem">🔐</div><h1>' + esc(t("loginTitle")) + '</h1><p class="lead">' + esc(t("loginLead")) + "</p>" + body + "</div>";
+
+    var go = function () { var h = "#/" + (next || "my"); if (location.hash === h) render(); else location.hash = h; };
+    if (USE_FIREBASE) {
+      $("#gBtn").onclick = function () {
+        this.disabled = true;
+        var btn = this;
+        Store.loginGoogle().then(function () { if (Store.user) go(); else btn.disabled = false; })
+          .catch(function () { btn.disabled = false; toast(t("loginFailed")); });
+      };
+      pendingNext = next;
+    } else {
+      var submit = function () {
+        var name = $("#nameIn").value.trim();
+        if (!name) { $("#loginMsg").textContent = t("nameRequired"); return; }
+        Store.loginLocal(name); go();
+      };
+      $("#localBtn").onclick = submit;
+      $("#nameIn").onkeydown = function (e) { if (e.key === "Enter") submit(); };
+    }
+  }
+
+  function viewLessons() {
     var cards = LESSONS.map(function (l, i) {
-      var s = state.scores[l.id];
-      var badge = isDone(l.id)
-        ? '<span class="badge done">✓ ' + esc(t("done")) + " (" + s.best + "/" + s.total + ")</span>"
-        : s
-          ? '<span class="badge">' + esc(t("best")) + ": " + s.best + "/" + s.total + "</span>"
-          : '<span class="badge">' + esc(t("notStarted")) + "</span>";
+      var s = Store.data.scores[l.id];
+      var badge = isPassed(l.id)
+        ? '<span class="badge done">✓ ' + esc(t("done")) + " " + s.best + "/" + s.total + "</span>"
+        : s ? '<span class="badge">' + esc(t("best")) + ": " + s.best + "/" + s.total + "</span>"
+            : '<span class="badge">' + esc(t("notStarted")) + "</span>";
       return '<a class="card" href="#/lesson/' + encodeURIComponent(l.id) + '">' +
         '<div class="num">' + esc(t("lesson")) + " " + (i + 1) + "</div>" +
         '<div class="title">' + esc(tx(l.title)) + "</div>" +
-        (state.lang !== "ja" ? '<div class="jp">' + esc(l.title.ja) + "</div>" : "") +
+        (lang !== "ja" ? '<div class="jp">' + esc(l.title.ja) + "</div>" : "") +
         "<div>" + esc(tx(l.summary)) + "</div>" + badge + "</a>";
     }).join("");
-
-    app.innerHTML =
-      "<h1>" + esc(t("homeTitle")) + "</h1>" +
-      '<p class="lead">' + esc(t("homeLead")) + "</p>" +
-      '<div class="progress-box"><strong>' + esc(t("progress")) + "</strong> · " +
-      esc(t("lessonsDone", { n: doneCount, t: LESSONS.length })) +
+    var pct = LESSONS.length ? Math.round(passedCount() / LESSONS.length * 100) : 0;
+    app.innerHTML = "<h1>📘 " + esc(t("lessonsTitle")) + '</h1><p class="lead">' + esc(t("lessonsLead")) + "</p>" +
+      '<div class="panel"><strong>' + esc(t("lessonsDone")) + "</strong> " + passedCount() + " / " + LESSONS.length +
       '<div class="bar"><span style="width:' + pct + '%"></span></div></div>' +
-      '<div class="grid">' + cards + "</div>" +
-      '<div class="actions"><button class="btn secondary" id="resetBtn">' + esc(t("reset")) + "</button></div>";
-
-    document.getElementById("resetBtn").onclick = function () {
-      if (confirm(t("resetConfirm"))) { state.scores = {}; save(); render(); }
-    };
+      '<div class="grid">' + cards + "</div>";
   }
 
-  function renderLesson(lesson, index) {
-    var phrases = lesson.phrases.map(function (p, i) {
-      return '<div class="phrase">' +
-        '<button class="speak" data-i="' + i + '" aria-label="' + esc(t("listen")) + '" title="' + esc(t("listen")) + '">🔊</button>' +
-        '<div class="body">' +
-        '<div class="ja" lang="ja">' + esc(p.ja) + "</div>" +
-        '<div class="romaji">' + esc(p.romaji) + "</div>" +
-        '<div class="meaning">' + esc(state.lang === "ja" ? p.en + " / " + p.hi : p[state.lang]) + "</div>" +
-        '<div class="scene">' + esc(tx(p.scene)) + "</div>" +
-        "</div></div>";
-    }).join("");
+  function videoCard(v, autoplay) {
+    var w = Store.data.watched[v.youtubeId];
+    var player = autoplay
+      ? '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.youtubeId) + '?autoplay=1&rel=0&playsinline=1" title="' + esc(tx(v.title)) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'
+      : '<button class="thumb" data-play="' + esc(v.youtubeId) + '" aria-label="' + esc(tx(v.title)) + '">' +
+        '<img loading="lazy" src="https://i.ytimg.com/vi/' + esc(v.youtubeId) + '/hqdefault.jpg" alt="">' +
+        '<div class="play"><span>▶</span></div>' + (w ? '<span class="watched">✓ ' + esc(t("watched")) + "</span>" : "") + "</button>";
+    return '<div class="video-card" id="v-' + esc(v.youtubeId) + '">' + player +
+      '<div class="body"><div class="title">' + esc(tx(v.title)) + "</div>" +
+      '<div class="ch">' + esc(t("by")) + " " + esc(v.channel) + "</div>" +
+      '<div class="small" style="margin-top:4px">' + esc(tx(v.desc)) + "</div>" +
+      (autoplay && !w ? '<button class="btn secondary" style="margin-top:10px;min-height:40px;padding:8px 14px" data-watched="' + esc(v.youtubeId) + '">✓ ' + esc(t("markWatched")) + "</button>" : "") +
+      (w ? '<span class="badge done">✓ ' + esc(t("watched")) + "</span>" : "") +
+      "</div></div>";
+  }
 
-    app.innerHTML =
-      '<a class="back" href="#/">' + esc(t("back")) + "</a>" +
-      '<div class="num" style="color:var(--red);font-weight:700">' + esc(t("lesson")) + " " + (index + 1) + "</div>" +
-      "<h1>" + esc(tx(lesson.title)) + "</h1>" +
-      '<p class="lead">' + esc(tx(lesson.summary)) + "</p>" +
-      "<h2>" + esc(t("phrases")) + "</h2>" + phrases +
-      '<div class="tip"><strong>💡 ' + esc(t("point")) + ":</strong> " + esc(tx(lesson.tip)) + "</div>" +
-      '<div class="actions"><a class="btn" href="#/quiz/' + encodeURIComponent(lesson.id) + '">' + esc(t("startQuiz")) + "</a></div>";
-
-    Array.prototype.forEach.call(app.querySelectorAll(".speak"), function (b) {
-      b.onclick = function () { speak(lesson.phrases[+b.getAttribute("data-i")].ja); };
+  function bindVideos(container) {
+    Array.prototype.forEach.call(container.querySelectorAll("[data-play]"), function (b) {
+      b.onclick = function () {
+        var id = b.getAttribute("data-play");
+        var v = VIDEOS.filter(function (x) { return x.youtubeId === id; })[0];
+        var card = document.getElementById("v-" + id);
+        var tmp = document.createElement("div");
+        tmp.innerHTML = videoCard(v, true);
+        card.parentNode.replaceChild(tmp.firstChild, card);
+        if (!Store.data.watched[id]) { Store.data.watched[id] = new Date().toISOString(); Store.save(true); }
+        bindVideos(container);
+      };
+    });
+    Array.prototype.forEach.call(container.querySelectorAll("[data-watched]"), function (b) {
+      b.onclick = function () {
+        Store.data.watched[b.getAttribute("data-watched")] = new Date().toISOString();
+        Store.save();
+        b.outerHTML = '<span class="badge done">✓ ' + esc(t("watched")) + "</span>";
+      };
     });
   }
 
-  function renderQuiz(lesson, index) {
-    var answers = new Array(lesson.quiz.length);
+  function viewVideos() {
+    app.innerHTML = "<h1>🎬 " + esc(t("videosTitle")) + '</h1><p class="lead">' + esc(t("videosLead")) + "</p>" +
+      '<div class="grid">' + VIDEOS.map(function (v) { return videoCard(v, false); }).join("") + "</div>";
+    bindVideos(app);
+  }
 
-    var qs = lesson.quiz.map(function (q, qi) {
-      var choices = q.choices.map(function (c, ci) {
-        return '<button class="choice" data-q="' + qi + '" data-c="' + ci + '">' +
-          String.fromCharCode(97 + ci) + ") " + esc(tx(c)) + "</button>";
-      }).join("");
-      return '<div class="question"><div class="q">Q' + (qi + 1) + ". " + esc(tx(q.q)) + "</div>" + choices + "</div>";
+  function viewLesson(lesson, index) {
+    var phrases = lesson.phrases.map(function (p, i) {
+      return '<div class="phrase"><button class="speak" data-i="' + i + '" aria-label="' + esc(t("listen")) + '">🔊</button><div class="body">' +
+        '<div class="ja" lang="ja">' + esc(p.ja) + '</div><div class="romaji">' + esc(p.romaji) + "</div>" +
+        '<div class="meaning">' + esc(lang === "ja" ? p.en + " / " + p.hi : p[lang]) + "</div>" +
+        '<div class="scene">' + esc(tx(p.scene)) + "</div></div></div>";
+    }).join("");
+    var vids = VIDEOS.filter(function (v) { return v.lesson === lesson.id; });
+
+    app.innerHTML = '<a class="back" href="#/lessons">' + esc(t("backLessons")) + "</a>" +
+      '<div class="num" style="color:var(--red);font-weight:800">' + esc(t("lesson")) + " " + (index + 1) + "</div>" +
+      "<h1>" + esc(tx(lesson.title)) + '</h1><p class="lead">' + esc(tx(lesson.summary)) + "</p>" +
+      "<h2>" + esc(t("phrases")) + "</h2>" + phrases +
+      '<div class="tip"><strong>💡 ' + esc(t("point")) + ":</strong> " + esc(tx(lesson.tip)) + "</div>" +
+      (vids.length ? "<h2>🎬 " + esc(t("relatedVideo")) + '</h2><div class="grid" id="lv">' + vids.map(function (v) { return videoCard(v, false); }).join("") + "</div>" : "") +
+      '<div class="actions"><a class="btn block" href="#/quiz/' + encodeURIComponent(lesson.id) + '">📝 ' + esc(t("startQuiz")) + "</a></div>";
+
+    $all(".speak").forEach(function (b) { b.onclick = function () { speak(lesson.phrases[+b.getAttribute("data-i")].ja); }; });
+    if (vids.length) bindVideos($("#lv"));
+  }
+
+  // Generic multiple-choice runner used by lesson quizzes and the level test
+  function runQuiz(opts) {
+    var qs = opts.questions;
+    var answers = new Array(qs.length);
+    var html = qs.map(function (q, qi) {
+      return '<div class="question" id="q' + qi + '">' +
+        (opts.sectionLabel ? '<div class="sec">' + esc(opts.sectionLabel(q)) + "</div>" : "") +
+        '<div class="q">Q' + (qi + 1) + ". " + esc(tx(q.q)) + "</div>" +
+        q.choices.map(function (c, ci) {
+          return '<button class="choice" data-q="' + qi + '" data-c="' + ci + '">' + String.fromCharCode(97 + ci) + ") " + esc(tx(c)) + "</button>";
+        }).join("") + "</div>";
     }).join("");
 
-    app.innerHTML =
-      '<a class="back" href="#/lesson/' + encodeURIComponent(lesson.id) + '">← ' + esc(tx(lesson.title)) + "</a>" +
-      "<h1>" + esc(t("quiz")) + ": " + esc(tx(lesson.title)) + "</h1>" +
-      qs +
-      '<p id="msg" style="color:var(--ng)"></p>' +
-      '<div class="actions"><button class="btn" id="submitBtn">' + esc(t("submit")) + "</button></div>" +
-      '<div id="result"></div>';
+    app.innerHTML = opts.header +
+      '<div class="qprogress"><div class="small muted" id="qcount"></div><div class="bar red"><span id="qbar" style="width:0"></span></div></div>' +
+      html + '<p id="msg" style="color:var(--ng)"></p>' +
+      '<div class="actions"><button class="btn block" id="submitBtn">' + esc(t("submit")) + '</button></div><div id="result"></div>';
 
-    var buttons = app.querySelectorAll(".choice");
-    Array.prototype.forEach.call(buttons, function (b) {
+    function updateCount() {
+      var n = answers.filter(function (a) { return a !== undefined; }).length;
+      $("#qcount").textContent = t("answered", { n: n, t: qs.length });
+      $("#qbar").style.width = Math.round(n / qs.length * 100) + "%";
+    }
+    updateCount();
+
+    var buttons = $all(".choice");
+    buttons.forEach(function (b) {
       b.onclick = function () {
         var qi = +b.getAttribute("data-q");
         answers[qi] = +b.getAttribute("data-c");
-        Array.prototype.forEach.call(app.querySelectorAll('.choice[data-q="' + qi + '"]'), function (x) {
-          x.classList.toggle("selected", x === b);
-        });
+        $all('.choice[data-q="' + qi + '"]').forEach(function (x) { x.classList.toggle("selected", x === b); });
+        updateCount();
       };
     });
 
-    document.getElementById("submitBtn").onclick = function () {
+    $("#submitBtn").onclick = function () {
       for (var i = 0; i < answers.length; i++) {
-        if (answers[i] === undefined) { document.getElementById("msg").textContent = t("answerAll"); return; }
+        if (answers[i] === undefined) {
+          $("#msg").textContent = t("answerAll");
+          document.getElementById("q" + i).scrollIntoView({ behavior: "smooth", block: "center" });
+          return;
+        }
       }
-      document.getElementById("msg").textContent = "";
+      $("#msg").textContent = "";
       var score = 0;
-      lesson.quiz.forEach(function (q, qi) { if (answers[qi] === q.answer) score++; });
-      Array.prototype.forEach.call(buttons, function (b) {
+      qs.forEach(function (q, qi) { if (answers[qi] === q.answer) score++; });
+      buttons.forEach(function (b) {
         var qi = +b.getAttribute("data-q"), ci = +b.getAttribute("data-c");
-        b.disabled = true;
-        b.classList.remove("selected");
-        if (ci === lesson.quiz[qi].answer) b.classList.add("correct");
+        b.disabled = true; b.classList.remove("selected");
+        if (ci === qs[qi].answer) b.classList.add("correct");
         else if (ci === answers[qi]) b.classList.add("wrong");
       });
-
-      var total = lesson.quiz.length;
-      var prev = state.scores[lesson.id];
-      state.scores[lesson.id] = { best: Math.max(score, prev ? prev.best : 0), total: total };
-      save();
-
-      var passed = score / total >= PASS_RATE;
-      var msg = score === total ? t("perfect") : passed ? t("good") : t("tryAgain");
-      var next = LESSONS[index + 1];
-      document.getElementById("submitBtn").style.display = "none";
-      document.getElementById("result").innerHTML =
-        '<div class="result"><div>' + esc(t("score")) + '</div><div class="score">' + score + " / " + total + "</div>" +
-        "<p>" + esc(msg) + "</p>" +
-        '<div class="actions" style="justify-content:center">' +
-        '<a class="btn secondary" href="#/quiz/' + encodeURIComponent(lesson.id) + '" id="retryBtn">' + esc(t("retry")) + "</a>" +
-        (next ? '<a class="btn" href="#/lesson/' + encodeURIComponent(next.id) + '">' + esc(t("next")) + "</a>"
-              : '<a class="btn" href="#/">' + esc(t("home")) + "</a>") +
-        "</div></div>";
-      document.getElementById("retryBtn").onclick = function (e) { e.preventDefault(); render(); window.scrollTo(0, 0); };
-      document.getElementById("result").scrollIntoView({ behavior: "smooth" });
+      $("#submitBtn").style.display = "none";
+      $("#result").innerHTML = opts.onResult(score, answers);
+      if (opts.afterResult) opts.afterResult();
+      $("#result").scrollIntoView({ behavior: "smooth" });
     };
   }
 
-  function findLesson(id) {
-    for (var i = 0; i < LESSONS.length; i++) if (LESSONS[i].id === id) return i;
-    return -1;
+  function viewQuiz(lesson, index) {
+    runQuiz({
+      questions: lesson.quiz,
+      header: '<a class="back" href="#/lesson/' + encodeURIComponent(lesson.id) + '">← ' + esc(tx(lesson.title)) + "</a>" +
+        "<h1>📝 " + esc(t("quiz")) + ": " + esc(tx(lesson.title)) + "</h1>",
+      onResult: function (score) {
+        var total = lesson.quiz.length;
+        var prev = Store.data.scores[lesson.id];
+        Store.data.scores[lesson.id] = { best: Math.max(score, prev ? prev.best : 0), total: total, last: score, at: new Date().toISOString() };
+        Store.save(true);
+        var passed = score / total >= PASS_RATE;
+        var next = LESSONS[index + 1];
+        return '<div class="result"><div>' + esc(t("score")) + '</div><div class="score">' + score + " / " + total + "</div>" +
+          "<p>" + esc(score === total ? t("perfect") : passed ? t("good") : t("tryAgain")) + "</p>" +
+          '<div class="actions center"><button class="btn secondary" id="retryBtn">' + esc(t("retry")) + "</button>" +
+          (next ? '<a class="btn" href="#/lesson/' + encodeURIComponent(next.id) + '">' + esc(t("next")) + " →</a>"
+                : '<a class="btn" href="#/test">📝 ' + esc(t("takeTest")) + "</a>") + "</div></div>";
+      },
+      afterResult: function () { $("#retryBtn").onclick = function () { render(); window.scrollTo(0, 0); }; }
+    });
   }
+
+  function sectionBars(sections) {
+    return Object.keys(TEST.sections).map(function (k) {
+      var s = sections[k] || [0, 0];
+      var pct = s[1] ? Math.round(s[0] / s[1] * 100) : 0;
+      return '<div class="secrow"><span>' + esc(tx(TEST.sections[k])) + '</span><div class="bar"><span style="width:' + pct + '%"></span></div><span class="small">' + s[0] + "/" + s[1] + "</span></div>";
+    }).join("");
+  }
+
+  function viewTestIntro() {
+    var lt = latestTest();
+    var lv = lt ? levelInfo(lt.level) : null;
+    app.innerHTML = "<h1>📝 " + esc(tx(TEST.title)) + '</h1><p class="lead">' + esc(t("testLead")) + "</p>" +
+      '<div class="panel"><div class="grid">' + Object.keys(TEST.sections).map(function (k) {
+        var n = TEST.questions.filter(function (q) { return q.s === k; }).length;
+        return '<div>✅ ' + esc(tx(TEST.sections[k])) + ' <span class="muted small">(' + n + ")</span></div>";
+      }).join("") + "</div></div>" +
+      (lt ? '<div class="panel"><strong>' + esc(t("lastResult")) + "</strong> (" + esc(fmtDate(lt.date)) + ')<br><span class="level-pill">' + esc(tx(lv.name)) + "</span> " + lt.score + " / " + lt.total + "</div>" : "") +
+      '<div class="actions"><a class="btn block" href="#/test/start">' + esc(t("testStart")) + " →</a></div>";
+  }
+
+  function viewTestRun() {
+    runQuiz({
+      questions: TEST.questions,
+      sectionLabel: function (q) { return tx(TEST.sections[q.s]); },
+      header: '<a class="back" href="#/test">← ' + esc(tx(TEST.title)) + "</a><h1>📝 " + esc(tx(TEST.title)) + "</h1>",
+      onResult: function (score, answers) {
+        var sections = {};
+        TEST.questions.forEach(function (q, i) {
+          sections[q.s] = sections[q.s] || [0, 0];
+          sections[q.s][1]++;
+          if (answers[i] === q.answer) sections[q.s][0]++;
+        });
+        var lv = levelFor(score);
+        Store.data.tests.push({ testId: TEST.id, date: new Date().toISOString(), score: score, total: TEST.questions.length, level: lv.id, sections: sections });
+        Store.save(true);
+        return '<div class="result"><div>' + esc(t("testResult")) + '</div><div class="score">' + score + " / " + TEST.questions.length + "</div>" +
+          "<div>" + esc(t("yourLevel")) + '</div><div class="level-pill">' + esc(tx(lv.name)) + "</div>" +
+          '<div style="text-align:left;margin-top:14px"><strong>' + esc(t("bySection")) + "</strong>" + sectionBars(sections) +
+          '<div class="tip"><strong>💡 ' + esc(t("advice")) + ":</strong> " + esc(tx(lv.advice)) + "</div></div>" +
+          '<div class="actions center"><a class="btn secondary" href="#/my">' + esc(t("toMy")) + '</a><a class="btn" href="#/lessons">📘 ' + esc(t("navLessons")) + "</a></div></div>";
+      }
+    });
+  }
+
+  function viewMy() {
+    var lt = latestTest();
+    var lv = lt ? levelInfo(lt.level) : null;
+    var pc = passedCount();
+    var vw = VIDEOS.filter(function (v) { return Store.data.watched[v.youtubeId]; }).length;
+
+    var nextLesson = LESSONS.filter(function (l) { return !isPassed(l.id); })[0];
+    var nextHtml = !lt ? '<a class="btn" href="#/test">📝 ' + esc(t("takeTest")) + "</a><p>" + esc(t("nextTest")) + "</p>"
+      : nextLesson ? "<p>" + esc(t("nextLesson", { x: tx(nextLesson.title) })) + '</p><a class="btn" href="#/lesson/' + encodeURIComponent(nextLesson.id) + '">📘 ' + esc(tx(nextLesson.title)) + "</a>"
+      : "<p>" + esc(t("nextRetest")) + '</p><a class="btn" href="#/test">📝 ' + esc(t("takeTest")) + "</a>";
+
+    var hist = Store.data.tests.slice().reverse().map(function (x) {
+      var l = levelInfo(x.level);
+      return "<tr><td>" + esc(fmtDate(x.date)) + "</td><td>" + x.score + " / " + x.total + "</td><td>" + esc(l ? tx(l.name) : "-") + "</td></tr>";
+    }).join("");
+
+    var lessonRows = LESSONS.map(function (l) {
+      var s = Store.data.scores[l.id];
+      var pct = s ? Math.round(s.best / s.total * 100) : 0;
+      return '<div class="secrow" style="grid-template-columns:1fr 90px 48px"><span>' + esc(tx(l.title)) + '</span><div class="bar"><span style="width:' + pct + '%"></span></div><span class="small">' + (isPassed(l.id) ? "✓" : (s ? pct + "%" : "-")) + "</span></div>";
+    }).join("");
+
+    app.innerHTML = "<h1>👤 " + esc(t("myTitle")) + "</h1>" +
+      '<div class="panel" style="display:flex;align-items:center;gap:12px">' +
+      '<div class="avatar" style="width:48px;height:48px;background:var(--red);color:#fff;font-size:1.3rem">' +
+      (Store.user.photo ? '<img src="' + esc(Store.user.photo) + '" alt="" referrerpolicy="no-referrer">' : esc(Store.user.name.charAt(0).toUpperCase())) + "</div>" +
+      '<div style="flex:1;min-width:0"><strong>' + esc(Store.user.name) + '</strong><div class="small muted" style="overflow:hidden;text-overflow:ellipsis">' + esc(Store.user.email || t("demoNotice")) + "</div></div>" +
+      '<button class="btn secondary" id="logoutBtn" style="min-height:40px;padding:6px 14px">' + esc(t("logout")) + "</button></div>" +
+      '<div class="stats">' +
+      '<div class="stat"><div class="v">' + (lv ? "Lv" + lv.id : "-") + '</div><div class="l">' + esc(t("level")) + "</div></div>" +
+      '<div class="stat"><div class="v">' + pc + "/" + LESSONS.length + '</div><div class="l">' + esc(t("lessonsDone")) + "</div></div>" +
+      '<div class="stat"><div class="v">' + vw + "/" + VIDEOS.length + '</div><div class="l">' + esc(t("videosDone")) + "</div></div></div>" +
+      '<div class="panel"><strong>🎯 ' + esc(t("nextStep")) + "</strong>" + nextHtml + "</div>" +
+      (lt ? '<div class="panel"><strong>' + esc(t("level")) + ': </strong><span class="level-pill">' + esc(tx(lv.name)) + "</span>" + sectionBars(lt.sections) +
+        '<div class="small muted">' + esc(tx(lv.advice)) + "</div></div>" : "") +
+      '<div class="panel"><strong>📘 ' + esc(t("navLessons")) + "</strong>" + lessonRows + "</div>" +
+      "<h2>📝 " + esc(t("testHistory")) + "</h2>" +
+      (hist ? '<div class="table-wrap"><table><thead><tr><th>' + esc(t("date")) + "</th><th>" + esc(t("score")) + "</th><th>" + esc(t("level")) + "</th></tr></thead><tbody>" + hist + "</tbody></table></div>"
+            : '<p class="muted">' + esc(t("noHistory")) + "</p>");
+
+    $("#logoutBtn").onclick = function () { Store.logout().then(function () { location.hash = "#/"; render(); }); };
+  }
+
+  function viewAdmin() {
+    if (!USE_FIREBASE) { app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><div class="notice">' + esc(t("adminDemo")) + "</div>"; return; }
+    if (!Store.isAdmin()) { app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><div class="notice">' + esc(t("adminOnly")) + "</div>"; return; }
+    app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><p class="lead">' + esc(t("adminLead")) + '</p><div class="spinner">' + esc(t("loading")) + "</div>";
+
+    Store.allUsers().then(function (list) {
+      list.sort(function (a, b) { return String(b.updatedAt || "").localeCompare(String(a.updatedAt || "")); });
+      var tested = list.filter(function (u) { return u.level; });
+      var avg = tested.length ? (tested.reduce(function (s, u) { return s + u.level; }, 0) / tested.length).toFixed(1) : "-";
+      var rows = list.map(function (u) {
+        var lv = levelInfo(u.level);
+        var lt = latestTest(u.tests || []);
+        return "<tr><td>" + esc(u.name) + '</td><td class="small">' + esc(u.email) + "</td><td>" + (lv ? '<span class="badge red">' + esc(tx(lv.name)) + "</span>" : '<span class="badge">' + esc(t("noTest")) + "</span>") +
+          "</td><td>" + (lt ? lt.score + "/" + lt.total : "-") + "</td><td>" + (u.tests ? u.tests.length : 0) +
+          "</td><td>" + passedCount(u.scores || {}) + "/" + LESSONS.length + "</td><td>" + Object.keys(u.watched || {}).length + "/" + VIDEOS.length +
+          '</td><td class="small">' + esc(fmtDate(u.updatedAt)) + "</td></tr>";
+      }).join("");
+      app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><p class="lead">' + esc(t("adminLead")) + "</p>" +
+        '<div class="stats"><div class="stat"><div class="v">' + list.length + '</div><div class="l">' + esc(t("learners")) + '</div></div>' +
+        '<div class="stat"><div class="v">' + tested.length + '</div><div class="l">' + esc(t("tests")) + '</div></div>' +
+        '<div class="stat"><div class="v">' + avg + '</div><div class="l">' + esc(t("avgLevel")) + "</div></div></div>" +
+        '<div class="actions"><button class="btn secondary" id="reloadBtn">↻ ' + esc(t("reload")) + '</button><button class="btn" id="csvBtn">⬇ ' + esc(t("csv")) + "</button></div>" +
+        '<div class="table-wrap"><table><thead><tr><th>' + [t("name"), t("email"), t("level"), t("score"), t("tests"), t("lessonsDone"), t("videosDone"), t("lastActive")].map(esc).join("</th><th>") +
+        "</th></tr></thead><tbody>" + rows + "</tbody></table></div>";
+
+      $("#reloadBtn").onclick = viewAdmin;
+      $("#csvBtn").onclick = function () {
+        var head = ["name", "email", "level", "last_score", "tests", "lessons_passed", "videos_watched", "last_active"];
+        var lines = [head.join(",")].concat(list.map(function (u) {
+          var lt = latestTest(u.tests || []);
+          return [u.name, u.email, u.level || "", lt ? lt.score + "/" + lt.total : "", (u.tests || []).length, passedCount(u.scores || {}), Object.keys(u.watched || {}).length, u.updatedAt || ""]
+            .map(function (v) { return '"' + String(v).replace(/"/g, '""') + '"'; }).join(",");
+        }));
+        var blob = new Blob(["﻿" + lines.join("\n")], { type: "text/csv" });
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "seo-lms-learners.csv";
+        a.click();
+      };
+    }).catch(function (e) {
+      app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><div class="notice">' + esc(t("adminOnly")) + '<br><span class="small muted">' + esc(e && e.message) + "</span></div>";
+    });
+  }
+
+  // ======================================================================
+  // Router
+  // ======================================================================
+  var pendingNext = null;
+  var PUBLIC = { "": 1, login: 1 };
+
+  function findLesson(id) { for (var i = 0; i < LESSONS.length; i++) if (LESSONS[i].id === id) return i; return -1; }
 
   function render() {
-    document.documentElement.lang = state.lang;
-    document.getElementById("siteTitle").textContent = t("siteTitle");
-    document.getElementById("footerText").textContent = t("footer");
-    document.title = t("siteTitle") + " | Japanese for Work";
-    Array.prototype.forEach.call(document.querySelectorAll(".langs button"), function (b) {
-      b.classList.toggle("active", b.getAttribute("data-lang") === state.lang);
-    });
+    var parts = location.hash.replace(/^#\/?/, "").split("/");
+    var route = parts[0] || "";
+    renderChrome(route);
 
-    var parts = (location.hash.replace(/^#\/?/, "") || "").split("/");
+    if (!Store.ready) { app.innerHTML = '<div class="spinner">' + esc(t("loading")) + "</div>"; return; }
+
+    if (!PUBLIC[route] && !Store.user) { viewLogin(parts.join("/")); return; }
+
     var idx = parts[1] ? findLesson(decodeURIComponent(parts[1])) : -1;
-    if (parts[0] === "lesson" && idx >= 0) renderLesson(LESSONS[idx], idx);
-    else if (parts[0] === "quiz" && idx >= 0) renderQuiz(LESSONS[idx], idx);
-    else renderHome();
+    switch (route) {
+      case "login": if (Store.user) { location.hash = "#/my"; return; } viewLogin(parts[1] ? decodeURIComponent(parts.slice(1).join("/")) : "my"); break;
+      case "lessons": viewLessons(); break;
+      case "lesson": if (idx >= 0) viewLesson(LESSONS[idx], idx); else viewLessons(); break;
+      case "quiz": if (idx >= 0) viewQuiz(LESSONS[idx], idx); else viewLessons(); break;
+      case "videos": viewVideos(); break;
+      case "test": if (parts[1] === "start") viewTestRun(); else viewTestIntro(); break;
+      case "my": viewMy(); break;
+      case "admin": viewAdmin(); break;
+      default: viewHome();
+    }
   }
 
-  Array.prototype.forEach.call(document.querySelectorAll(".langs button"), function (b) {
-    b.onclick = function () { state.lang = b.getAttribute("data-lang"); save(); render(); };
-  });
-
+  document.getElementById("langSelect").onchange = function () {
+    lang = this.value;
+    try { localStorage.setItem("seo-lms-lang", lang); } catch (e) {}
+    render();
+  };
   window.addEventListener("hashchange", function () { render(); window.scrollTo(0, 0); });
+
   render();
+  Store.init(function () {
+    if (Store.user && pendingNext && /^#\/(login)?$/.test(location.hash || "#/")) { /* stay */ }
+    render();
+  });
 })();

@@ -1,0 +1,9 @@
+{
+  "name": "SEO LMS",
+  "short_name": "SEO LMS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#b83227",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

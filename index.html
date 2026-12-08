@@ -2,32 +2,44 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="日本で働きたい人のための無料日本語学習サイト / Free Japanese lessons for working in Japan / जापान में काम के लिए मुफ़्त जापानी पाठ">
-  <meta name="theme-color" content="#c0392b">
-  <title>Japanese for Work | 仕事の日本語</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="SEO LMS - 日本で働きたい人のための無料日本語学習 / Free Japanese for working in Japan / जापान में काम के लिए मुफ़्त जापानी">
+  <meta name="theme-color" content="#b83227">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <title>SEO LMS</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="topbar">
-    <a href="#/" class="brand" id="brand">
-      <span class="logo">日</span>
-      <span id="siteTitle">仕事の日本語</span>
-    </a>
-    <nav class="langs" aria-label="Language">
-      <button data-lang="ja">日本語</button>
-      <button data-lang="en">English</button>
-      <button data-lang="hi">हिन्दी</button>
-    </nav>
+    <a href="#/" class="brand"><span class="logo">S</span><span>SEO LMS</span></a>
+    <nav class="mainnav" id="mainnav"></nav>
+    <div class="top-right">
+      <select id="langSelect" aria-label="Language">
+        <option value="ja">日本語</option>
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+      </select>
+      <div id="userBox"></div>
+    </div>
   </header>
 
   <main id="app" class="container"></main>
 
-  <footer class="footer">
-    <p id="footerText"></p>
-  </footer>
+  <nav class="tabbar" id="tabbar" aria-label="Menu"></nav>
 
+  <footer class="footer"><p id="footerText"></p></footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="config.js"></script>
   <script src="lessons.js"></script>
+  <script src="videos.js"></script>
+  <script src="test.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
