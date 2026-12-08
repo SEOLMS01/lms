@@ -1026,13 +1026,13 @@
   var NEWS_TEXT = {
     ja: { title: "今日のニュース", lead: "インドと日本のニュースの見出しです。タイトルを押すと、ニュースのサイトで読めます。", japan: "今日の日本", india: "今日のインド",
           all: "すべて", updated: "更新", src: "出典", loading: "読み込み中…", none: "ニュースを読み込めませんでした。あとでもう一度見てください。", more: "もっと見る →",
-          easy: "やさしい日本語のニュース（NHK NEWS WEB EASY）", note: "見出しとリンクは各ニュースサイトのRSSから自動で表示しています。記事の権利は各サイトにあります。" },
+          easy: "やさしい日本語のニュース（NHK NEWS WEB EASY）", note: "出典：BBC News。BBC News が無料で提供するRSSを利用し、見出しとリンクを自動で表示しています（営利サイトでも個別契約なしで利用できます）。記事の権利はBBCにあり、BBCのロゴや商標は使用していません。BBCはいつでも配信を停止できるため、表示されなくなることがあります。" },
     en: { title: "Today's news", lead: "Headlines from India and Japan. Tap a title to read it on the news site.", japan: "Today in Japan", india: "Today in India",
           all: "All", updated: "Updated", src: "Source", loading: "Loading…", none: "Could not load the news. Please try again later.", more: "See more →",
-          easy: "News in easy Japanese (NHK NEWS WEB EASY)", note: "Headlines and links come automatically from each site's RSS feed. Articles belong to their publishers." },
+          easy: "News in easy Japanese (NHK NEWS WEB EASY)", note: "Source: BBC News. Headlines and links are shown automatically from the free RSS feeds provided by BBC News. Articles belong to the BBC; no BBC logos or trademarks are used. The BBC may stop the feeds at any time, so news may sometimes not appear." },
     hi: { title: "आज की ख़बरें", lead: "भारत और जापान की ख़बरों की सुर्ख़ियाँ। पूरी ख़बर पढ़ने के लिए शीर्षक दबाएँ।", japan: "आज का जापान", india: "आज का भारत",
           all: "सभी", updated: "अपडेट", src: "स्रोत", loading: "लोड हो रहा है…", none: "ख़बरें लोड नहीं हो सकीं। बाद में फिर देखें।", more: "और देखें →",
-          easy: "आसान जापानी में ख़बरें (NHK NEWS WEB EASY)", note: "सुर्ख़ियाँ और लिंक हर साइट के RSS से अपने-आप आते हैं। लेखों का अधिकार उनके प्रकाशकों का है।" }
+          easy: "आसान जापानी में ख़बरें (NHK NEWS WEB EASY)", note: "स्रोत: BBC News। सुर्ख़ियाँ और लिंक BBC News की मुफ़्त RSS फ़ीड से अपने-आप दिखाए जाते हैं। लेखों का अधिकार BBC का है; BBC का लोगो या ट्रेडमार्क इस्तेमाल नहीं किया गया है। BBC कभी भी फ़ीड बंद कर सकता है, इसलिए कभी-कभी ख़बरें न दिखें।" }
   };
   var LANG_TAG = { ja: "日本語", en: "English", hi: "हिन्दी" };
   function nt(k) { return (NEWS_TEXT[lang] || NEWS_TEXT.en)[k]; }
