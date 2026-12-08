@@ -39,7 +39,7 @@
       reload: "再読み込み", loading: "読み込み中…", saved: "保存しました", saveFailed: "保存に失敗しました（通信を確認してください）",
       noVoice: "この端末では音声が使えません。",
       footer: "SEO LMS ・ 無料の日本語学習サイト",
-      nickname: "ニックネーム", nicknamePh: "例：ラージ", saveNick: "保存", nickHelp: "サイトや管理画面には、この名前が表示されます。空欄にするとGoogleの名前になります。"
+      visitsTotal: "累計アクセス", visitsToday: "今日", nickname: "ニックネーム", nicknamePh: "例：ラージ", saveNick: "保存", nickHelp: "サイトや管理画面には、この名前が表示されます。空欄にするとGoogleの名前になります。"
     },
     en: {
       navHome: "Home", navLessons: "Lessons", navVideos: "Videos", navTest: "Test", navGame: "Games", navMy: "My page", navAdmin: "Admin",
@@ -75,7 +75,7 @@
       reload: "Reload", loading: "Loading…", saved: "Saved", saveFailed: "Could not save (check your connection)",
       noVoice: "Audio is not available on this device.",
       footer: "SEO LMS · Free Japanese learning site",
-      nickname: "Nickname", nicknamePh: "e.g. Raj", saveNick: "Save", nickHelp: "This name is shown on the site and to admins. Leave it empty to use your Google name."
+      visitsTotal: "Total visits", visitsToday: "Today", nickname: "Nickname", nicknamePh: "e.g. Raj", saveNick: "Save", nickHelp: "This name is shown on the site and to admins. Leave it empty to use your Google name."
     },
     hi: {
       navHome: "होम", navLessons: "पाठ", navVideos: "वीडियो", navTest: "टेस्ट", navGame: "गेम", navMy: "मेरा पेज", navAdmin: "एडमिन",
@@ -111,7 +111,7 @@
       reload: "रीलोड", loading: "लोड हो रहा है…", saved: "सेव हो गया", saveFailed: "सेव नहीं हुआ (इंटरनेट जाँचें)",
       noVoice: "इस डिवाइस पर आवाज़ उपलब्ध नहीं है।",
       footer: "SEO LMS · मुफ़्त जापानी सीखने की साइट",
-      nickname: "उपनाम (निकनेम)", nicknamePh: "उदा. राज", saveNick: "सेव करें", nickHelp: "साइट और एडमिन को यही नाम दिखेगा। खाली छोड़ने पर Google वाला नाम दिखेगा।"
+      visitsTotal: "कुल विज़िट", visitsToday: "आज", nickname: "उपनाम (निकनेम)", nicknamePh: "उदा. राज", saveNick: "सेव करें", nickHelp: "साइट और एडमिन को यही नाम दिखेगा। खाली छोड़ने पर Google वाला नाम दिखेगा।"
     }
   };
 
@@ -338,6 +338,7 @@
     document.documentElement.lang = lang;
     document.getElementById("langSelect").value = lang;
     document.getElementById("footerText").textContent = t("footer");
+    renderVisits();
 
     var items = NAV.slice();
     if (Store.isAdmin()) items.push({ r: "admin", ic: "📊", k: "navAdmin" });
@@ -892,6 +893,36 @@
   }
 
   // ======================================================================
+  // Access counter (Firestore: stats/visits {total, today, date})
+  // ======================================================================
+  var visits = null;
+  function jstDate() { return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10); }
+  function renderVisits() {
+    var el = document.getElementById("visitCounter");
+    if (!el || !visits) return;
+    el.innerHTML = "👀 " + esc(t("visitsTotal")) + ": <strong>" + Number(visits.total || 0).toLocaleString() + "</strong>　" +
+      esc(t("visitsToday")) + ": <strong>" + (visits.date === jstDate() ? Number(visits.today || 0).toLocaleString() : 0) + "</strong>";
+  }
+  function initCounter() {
+    if (!USE_FIREBASE) return;
+    var db = firebase.firestore();
+    var ref = db.collection("stats").doc("visits");
+    var counted = false;
+    try { counted = sessionStorage.getItem("seo-lms-counted") === "1"; } catch (e) {}
+    var p = counted ? ref.get().then(function (snap) { return snap.exists ? snap.data() : null; })
+      : db.runTransaction(function (tr) {
+          return tr.get(ref).then(function (snap) {
+            var d = snap.exists ? snap.data() : { total: 0, today: 0, date: "" };
+            var today = jstDate();
+            var nd = { total: (d.total || 0) + 1, today: d.date === today ? (d.today || 0) + 1 : 1, date: today };
+            tr.set(ref, nd);
+            return nd;
+          });
+        }).then(function (nd) { try { sessionStorage.setItem("seo-lms-counted", "1"); } catch (e) {} return nd; });
+    p.then(function (d) { if (d) { visits = d; renderVisits(); } }).catch(function () {});
+  }
+
+  // ======================================================================
   // Router
   // ======================================================================
   var pendingNext = null;
@@ -932,6 +963,7 @@
   window.addEventListener("hashchange", function () { render(); window.scrollTo(0, 0); });
 
   render();
+  initCounter();
   Store.init(function () {
     if (Store.user && pendingNext && /^#\/(login)?$/.test(location.hash || "#/")) { /* stay */ }
     render();

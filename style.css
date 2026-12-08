@@ -213,3 +213,4 @@ input[type=text]:focus { outline: none; border-color: var(--red); }
 @media (min-width: 800px) { .features { grid-template-columns: repeat(5, 1fr); } }
 .game-opt .opt-en { display: block; font-size: 1.05rem; }
 .game-opt .opt-hi { display: block; font-size: 1rem; font-weight: 700; color: var(--muted); }
+.visit-counter { font-size: .9rem; color: var(--text); margin: 0 0 6px; }
