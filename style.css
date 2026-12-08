@@ -1,7 +1,7 @@
 :root {
-  --red: #b83227;
-  --red-dark: #8f251c;
-  --red-soft: #fdf0ee;
+  --red: #2f5949;
+  --red-dark: #274838;
+  --red-soft: #eef3f0;
   --bg: #faf7f2;
   --card: #ffffff;
   --text: #1f1f1f;
@@ -74,7 +74,7 @@ h2 { font-size: 1.2rem; margin: 28px 0 10px; }
 /* ---------- Hero / top page ---------- */
 .hero {
   margin: -16px -16px 0; padding: 40px 20px 36px;
-  background: linear-gradient(135deg, #b83227 0%, #d35400 100%);
+  background: linear-gradient(135deg, #2f5949 0%, #377350 100%);
   color: #fff; text-align: center;
 }
 .hero h1 { font-size: 2rem; margin: 0 0 8px; }
