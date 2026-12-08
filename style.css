@@ -192,3 +192,19 @@ input[type=text]:focus { outline: none; border-color: var(--red); }
 
 .footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 24px 16px; }
 .spinner { text-align: center; padding: 60px 0; color: var(--muted); }
+
+/* ---------- Mini game ---------- */
+.game-hud { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; margin: 8px 0; }
+.game-hud > div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 8px; }
+.game-hud .v { font-size: 1.6rem; font-weight: 900; color: var(--red); line-height: 1.2; }
+.game-q { text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 10px; margin: 14px 0; }
+.game-big { font-size: 5rem; font-weight: 900; line-height: 1.2; }
+.game-big.word { font-size: 2.8rem; }
+.game-q .romaji { color: var(--red); }
+.game-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.game-opt { min-height: 72px; border: 2px solid var(--line); border-radius: 14px; background: #fff; font-size: 1.25rem; font-weight: 800; cursor: pointer; color: var(--text); padding: 8px; }
+.game-opt:active { transform: scale(.97); }
+.game-opt.correct { border-color: var(--ok); background: var(--ok-soft); }
+.game-opt.wrong { border-color: var(--ng); background: var(--ng-soft); animation: shake .3s; }
+@keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+@media (min-width: 800px) { .features { grid-template-columns: repeat(5, 1fr); } }

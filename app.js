@@ -6,12 +6,12 @@
   // ======================================================================
   var UI = {
     ja: {
-      navHome: "ホーム", navLessons: "レッスン", navVideos: "動画", navTest: "テスト", navMy: "マイページ", navAdmin: "管理",
+      navHome: "ホーム", navLessons: "レッスン", navVideos: "動画", navTest: "テスト", navGame: "ゲーム", navMy: "マイページ", navAdmin: "管理",
       heroTitle: "「ナマステ」から「こんにちは」へ！",
       heroLead: "日本語ができれば、日本での仕事も、アニメも、旅も、もっと楽しくなる。1日5分、スマホで楽しく学んで、日本で働く夢をかなえよう！無料・日本語／English／हिन्दी 対応。",
       start: "学習をはじめる", login: "ログイン", logout: "ログアウト", continueLearning: "続きから学ぶ",
       fLessons: "レッスン", fLessonsD: "職場で使うフレーズを音声つきで", fVideos: "動画", fVideosD: "YouTubeの無料動画で学ぶ",
-      fTest: "習熟度テスト", fTestD: "今の日本語レベルがわかる", fMy: "学習記録", fMyD: "レベルと進み具合を管理",
+      fTest: "習熟度テスト", fTestD: "今の日本語レベルがわかる", fGame: "ミニゲーム", fGameD: "60秒で楽しく覚える", fMy: "学習記録", fMyD: "レベルと進み具合を管理",
       howTitle: "使い方", how1: "Googleアカウントでログイン", how2: "習熟度テストで今のレベルを確認", how3: "レッスンと動画で学習し、小テストに合格", how4: "もう一度テストを受けて、成長を確認",
       loginTitle: "ログイン", loginLead: "学習記録を保存するためにログインしてください。",
       loginGoogle: "Googleでログイン", demoNotice: "お試しモードです。記録はこの端末のブラウザだけに保存されます。",
@@ -42,12 +42,12 @@
       nickname: "ニックネーム", nicknamePh: "例：ラージ", saveNick: "保存", nickHelp: "サイトや管理画面には、この名前が表示されます。空欄にするとGoogleの名前になります。"
     },
     en: {
-      navHome: "Home", navLessons: "Lessons", navVideos: "Videos", navTest: "Test", navMy: "My page", navAdmin: "Admin",
+      navHome: "Home", navLessons: "Lessons", navVideos: "Videos", navTest: "Test", navGame: "Games", navMy: "My page", navAdmin: "Admin",
       heroTitle: "From \"Namaste\" to \"Konnichiwa\"!",
       heroLead: "Japanese makes everything more fun: work in Japan, anime, travel and new friends. Learn just 5 minutes a day on your phone and make your Japan dream come true! Free, in Japanese, English and Hindi.",
       start: "Start learning", login: "Log in", logout: "Log out", continueLearning: "Continue learning",
       fLessons: "Lessons", fLessonsD: "Work phrases with audio", fVideos: "Videos", fVideosD: "Learn with free YouTube videos",
-      fTest: "Level test", fTestD: "Find your Japanese level", fMy: "My progress", fMyD: "Track your level and progress",
+      fTest: "Level test", fTestD: "Find your Japanese level", fGame: "Mini games", fGameD: "Learn fast in 60 seconds", fMy: "My progress", fMyD: "Track your level and progress",
       howTitle: "How it works", how1: "Log in with your Google account", how2: "Take the level test to check your level", how3: "Study lessons and videos, then pass the quizzes", how4: "Take the test again to see your growth",
       loginTitle: "Log in", loginLead: "Please log in to save your progress.",
       loginGoogle: "Sign in with Google", demoNotice: "Demo mode: your progress is saved only in this browser.",
@@ -78,12 +78,12 @@
       nickname: "Nickname", nicknamePh: "e.g. Raj", saveNick: "Save", nickHelp: "This name is shown on the site and to admins. Leave it empty to use your Google name."
     },
     hi: {
-      navHome: "होम", navLessons: "पाठ", navVideos: "वीडियो", navTest: "टेस्ट", navMy: "मेरा पेज", navAdmin: "एडमिन",
+      navHome: "होम", navLessons: "पाठ", navVideos: "वीडियो", navTest: "टेस्ट", navGame: "गेम", navMy: "मेरा पेज", navAdmin: "एडमिन",
       heroTitle: "\"नमस्ते\" से \"कोन्निचिवा\" तक!",
       heroLead: "जापानी आती है तो सब कुछ और मज़ेदार हो जाता है: जापान में नौकरी, एनीमे, घूमना और नए दोस्त। रोज़ सिर्फ़ 5 मिनट मोबाइल पर मज़े से सीखें और जापान का सपना पूरा करें! मुफ़्त, जापानी / English / हिन्दी में।",
       start: "सीखना शुरू करें", login: "लॉग इन", logout: "लॉग आउट", continueLearning: "आगे सीखें",
       fLessons: "पाठ", fLessonsD: "आवाज़ के साथ काम के वाक्य", fVideos: "वीडियो", fVideosD: "मुफ़्त YouTube वीडियो से सीखें",
-      fTest: "दक्षता टेस्ट", fTestD: "अपना जापानी स्तर जानें", fMy: "मेरी प्रगति", fMyD: "स्तर और प्रगति देखें",
+      fTest: "दक्षता टेस्ट", fTestD: "अपना जापानी स्तर जानें", fGame: "मिनी गेम", fGameD: "60 सेकंड में मज़े से सीखें", fMy: "मेरी प्रगति", fMyD: "स्तर और प्रगति देखें",
       howTitle: "कैसे इस्तेमाल करें", how1: "Google खाते से लॉग इन करें", how2: "दक्षता टेस्ट से अपना स्तर जानें", how3: "पाठ और वीडियो से सीखें, फिर क्विज़ पास करें", how4: "फिर से टेस्ट देकर अपनी प्रगति देखें",
       loginTitle: "लॉग इन", loginLead: "अपनी प्रगति सेव करने के लिए लॉग इन करें।",
       loginGoogle: "Google से लॉग इन करें", demoNotice: "डेमो मोड: आपकी प्रगति सिर्फ़ इसी ब्राउज़र में सेव होती है।",
@@ -175,7 +175,7 @@
   // ======================================================================
   // Data store (Firebase or this device)
   // ======================================================================
-  function emptyData() { return { scores: {}, watched: {}, tests: [], nickname: "" }; }
+  function emptyData() { return { scores: {}, watched: {}, tests: [], nickname: "", games: {} }; }
 
   var Store = {
     user: null,       // { uid, name, email, photo }
@@ -195,7 +195,7 @@
           Store.user = { uid: u.uid, name: u.displayName || u.email, email: u.email || "", photo: u.photoURL || "" };
           Store.db.collection("users").doc(u.uid).get().then(function (snap) {
             var d = snap.exists ? snap.data() : {};
-            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "" };
+            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "", games: d.games || {} };
           }).catch(function () {
             Store.data = emptyData();
           }).then(function () {
@@ -212,7 +212,7 @@
           if (u && u.name) {
             Store.user = u;
             var d = JSON.parse(localStorage.getItem("seo-lms-data-" + u.uid)) || {};
-            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "" };
+            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "", games: d.games || {} };
           }
         } catch (e) {}
         Store.ready = true;
@@ -238,7 +238,7 @@
       localStorage.setItem("seo-lms-user", JSON.stringify(Store.user));
       try {
         var d = JSON.parse(localStorage.getItem("seo-lms-data-" + uid)) || {};
-        Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "" };
+        Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "", games: d.games || {} };
       } catch (e) { Store.data = emptyData(); }
     },
 
@@ -260,7 +260,7 @@
       var latest = Store.data.tests.length ? Store.data.tests[Store.data.tests.length - 1] : null;
       var doc = {
         name: Store.user.name, nickname: Store.data.nickname || "", email: Store.user.email, photo: Store.user.photo,
-        scores: Store.data.scores, watched: Store.data.watched, tests: Store.data.tests,
+        scores: Store.data.scores, watched: Store.data.watched, tests: Store.data.tests, games: Store.data.games || {},
         lessonsPassed: passedCount(), videosWatched: Object.keys(Store.data.watched).length,
         level: latest ? latest.level : 0, lastScore: latest ? latest.score : null,
         lang: lang, updatedAt: now
@@ -330,6 +330,7 @@
     { r: "lessons", ic: "📘", k: "navLessons" },
     { r: "videos", ic: "🎬", k: "navVideos" },
     { r: "test", ic: "📝", k: "navTest" },
+    { r: "game", ic: "🎮", k: "navGame" },
     { r: "my", ic: "👤", k: "navMy" }
   ];
 
@@ -374,6 +375,7 @@
       { h: "lessons", ic: "📘", t: "fLessons", d: "fLessonsD" },
       { h: "videos", ic: "🎬", t: "fVideos", d: "fVideosD" },
       { h: "test", ic: "📝", t: "fTest", d: "fTestD" },
+      { h: "game", ic: "🎮", t: "fGame", d: "fGameD" },
       { h: "my", ic: "📈", t: "fMy", d: "fMyD" }
     ].map(function (f) {
       return '<a class="feature" href="#/' + f.h + '"><div class="ic">' + f.ic + '</div><div class="t">' + esc(t(f.t)) + '</div><div class="d">' + esc(t(f.d)) + "</div></a>";
@@ -689,6 +691,9 @@
       (lt ? '<div class="panel"><strong>' + esc(t("level")) + ': </strong><span class="level-pill">' + esc(tx(lv.name)) + "</span>" + sectionBars(lt.sections) +
         '<div class="small muted">' + esc(tx(lv.advice)) + "</div></div>" : "") +
       '<div class="panel"><strong>📘 ' + esc(t("navLessons")) + "</strong>" + lessonRows + "</div>" +
+      '<div class="panel"><strong>🎮 ' + esc(g("title")) + "</strong>" + ["kana", "word"].map(function (m) {
+        return '<div class="secrow" style="grid-template-columns:1fr auto"><span>' + esc(g(m)) + '</span><span class="badge red" style="margin:0">🏆 ' + gameBest(m) + "</span></div>";
+      }).join("") + "</div>" +
       "<h2>📝 " + esc(t("testHistory")) + "</h2>" +
       (hist ? '<div class="table-wrap"><table><thead><tr><th>' + esc(t("date")) + "</th><th>" + esc(t("score")) + "</th><th>" + esc(t("level")) + "</th></tr></thead><tbody>" + hist + "</tbody></table></div>"
             : '<p class="muted">' + esc(t("noHistory")) + "</p>");
@@ -701,6 +706,144 @@
     $("#nickBtn").onclick = saveNick;
     $("#nickIn").onkeydown = function (e) { if (e.key === "Enter") saveNick(); };
     $("#logoutBtn").onclick = function () { Store.logout().then(function () { location.hash = "#/"; render(); }); };
+  }
+
+  // ======================================================================
+  // Mini game: 60-second challenge
+  // ======================================================================
+  var GAME_TEXT = {
+    ja: { title: "日本語ミニゲーム", lead: "60秒で何問正解できるかな？連続正解でボーナス点！", kana: "ひらがなチャレンジ", kanaD: "ひらがなの読み方を当てよう", word: "ことばチャレンジ", wordD: "日本語のことばの意味を当てよう",
+          play: "スタート", best: "ベスト", time: "残り", combo: "連続", again: "もう一度", back: "ゲーム一覧", newBest: "自己ベスト更新！", yourScore: "スコア", correct: "正解", howRead: "読み方は？", whatMean: "意味は？",
+          ranks: ["たまご", "見習い", "いちにんまえ", "日本語マスター"] },
+    en: { title: "Japanese Mini Games", lead: "How many can you answer in 60 seconds? Get a streak for bonus points!", kana: "Hiragana Challenge", kanaD: "Guess how to read the hiragana", word: "Word Challenge", wordD: "Guess the meaning of the Japanese word",
+          play: "Start", best: "Best", time: "Time", combo: "Streak", again: "Play again", back: "All games", newBest: "New personal best!", yourScore: "Score", correct: "Correct", howRead: "How do you read it?", whatMean: "What does it mean?",
+          ranks: ["Egg", "Apprentice", "Pro", "Japanese Master"] },
+    hi: { title: "जापानी मिनी गेम", lead: "60 सेकंड में कितने सही जवाब दे सकते हैं? लगातार सही पर बोनस अंक!", kana: "हिरागाना चैलेंज", kanaD: "हिरागाना कैसे पढ़ते हैं, बताइए", word: "शब्द चैलेंज", wordD: "जापानी शब्द का अर्थ बताइए",
+          play: "शुरू करें", best: "सर्वश्रेष्ठ", time: "समय", combo: "लगातार", again: "फिर से खेलें", back: "सभी गेम", newBest: "नया व्यक्तिगत रिकॉर्ड!", yourScore: "स्कोर", correct: "सही", howRead: "इसे कैसे पढ़ते हैं?", whatMean: "इसका अर्थ क्या है?",
+          ranks: ["अंडा", "नौसिखिया", "माहिर", "जापानी मास्टर"] }
+  };
+  function g(k) { return (GAME_TEXT[lang] || GAME_TEXT.en)[k]; }
+
+  var audioCtx = null;
+  function beep(ok) {
+    try {
+      audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+      var o = audioCtx.createOscillator(), gn = audioCtx.createGain();
+      o.type = "sine";
+      o.frequency.value = ok ? 880 : 220;
+      gn.gain.setValueAtTime(0.15, audioCtx.currentTime);
+      gn.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + (ok ? 0.15 : 0.3));
+      o.connect(gn); gn.connect(audioCtx.destination);
+      o.start(); o.stop(audioCtx.currentTime + 0.3);
+    } catch (e) {}
+  }
+
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
+
+  function gameBest(mode) { var gs = Store.data.games || {}; return gs[mode] ? gs[mode].best : 0; }
+
+  function viewGameMenu() {
+    var modes = [{ id: "kana", ic: "あ" }, { id: "word", ic: "🍎" }];
+    app.innerHTML = "<h1>🎮 " + esc(g("title")) + '</h1><p class="lead">' + esc(g("lead")) + "</p>" +
+      '<div class="grid">' + modes.map(function (m) {
+        return '<a class="card" href="#/game/' + m.id + '" style="text-align:center">' +
+          '<div style="font-size:3rem;line-height:1.2">' + m.ic + "</div>" +
+          '<div class="title">' + esc(g(m.id)) + "</div><div class=\"muted small\">" + esc(g(m.id + "D")) + "</div>" +
+          '<span class="badge red">🏆 ' + esc(g("best")) + ": " + gameBest(m.id) + "</span>" +
+          '<div class="actions center" style="margin:12px 0 0"><span class="btn">▶ ' + esc(g("play")) + "</span></div></a>";
+      }).join("") + "</div>";
+  }
+
+  var gameTimer = null;
+  function stopGame() { if (gameTimer) { clearInterval(gameTimer); gameTimer = null; } }
+
+  function viewGamePlay(mode) {
+    var D = window.GAME_DATA;
+    var meaningIdx = lang === "hi" ? 4 : 3;
+    var TOTAL = 60;
+    var left = TOTAL, score = 0, combo = 0, maxCombo = 0, right = 0, busy = false;
+
+    app.innerHTML = '<a class="back" href="#/game">← ' + esc(g("back")) + "</a>" +
+      '<div class="game-hud"><div><div class="small muted">' + esc(g("yourScore")) + '</div><div class="v" id="gScore">0</div></div>' +
+      '<div><div class="small muted">' + esc(g("combo")) + '</div><div class="v" id="gCombo">0</div></div>' +
+      '<div><div class="small muted">' + esc(g("time")) + '</div><div class="v" id="gTime">' + TOTAL + "</div></div></div>" +
+      '<div class="bar red"><span id="gBar" style="width:100%"></span></div>' +
+      '<div id="gArea"></div>';
+
+    function next() {
+      busy = false;
+      var html;
+      if (mode === "kana") {
+        var pool = shuffle(D.hiragana), q = pool[0];
+        var opts = shuffle([q].concat(pool.slice(1, 4)));
+        html = '<div class="game-q"><div class="small muted">' + esc(g("howRead")) + '</div><div class="game-big" lang="ja">' + esc(q[0]) + "</div></div>" +
+          '<div class="game-opts">' + opts.map(function (o) { return '<button class="game-opt" data-ok="' + (o === q ? 1 : 0) + '">' + esc(o[1]) + "</button>"; }).join("") + "</div>";
+        render2(html, q[0]);
+      } else {
+        var wp = shuffle(D.words), w = wp[0];
+        var wo = shuffle([w].concat(wp.slice(1, 4)));
+        html = '<div class="game-q"><div class="small muted">' + esc(g("whatMean")) + '</div><div class="game-big word" lang="ja">' + esc(w[0]) + '</div><div class="romaji">' + esc(w[1]) + "</div></div>" +
+          '<div class="game-opts">' + wo.map(function (o) { return '<button class="game-opt" data-ok="' + (o === w ? 1 : 0) + '"><span style="font-size:1.6rem">' + o[2] + "</span><br>" + esc(o[meaningIdx]) + "</button>"; }).join("") + "</div>";
+        render2(html, w[0]);
+      }
+    }
+
+    function render2(html, ja) {
+      var area = document.getElementById("gArea");
+      if (!area) return;
+      area.innerHTML = html;
+      Array.prototype.forEach.call(area.querySelectorAll(".game-opt"), function (b) {
+        b.onclick = function () {
+          if (busy || left <= 0) return;
+          busy = true;
+          var ok = b.getAttribute("data-ok") === "1";
+          beep(ok);
+          if (ok) {
+            combo++; right++; maxCombo = Math.max(maxCombo, combo);
+            score += 10 + Math.min(combo - 1, 5) * 2;
+            b.classList.add("correct");
+            speak(ja);
+          } else {
+            combo = 0;
+            b.classList.add("wrong");
+            Array.prototype.forEach.call(area.querySelectorAll('.game-opt[data-ok="1"]'), function (x) { x.classList.add("correct"); });
+          }
+          document.getElementById("gScore").textContent = score;
+          var c = document.getElementById("gCombo");
+          c.textContent = combo + (combo >= 3 ? " 🔥" : "");
+          setTimeout(next, ok ? 450 : 900);
+        };
+      });
+    }
+
+    function finish() {
+      stopGame();
+      var area = document.getElementById("gArea");
+      if (!area) return;
+      Store.data.games = Store.data.games || {};
+      var prev = Store.data.games[mode] || { best: 0, plays: 0 };
+      var isBest = score > prev.best;
+      Store.data.games[mode] = { best: Math.max(prev.best, score), plays: (prev.plays || 0) + 1, last: score, at: new Date().toISOString() };
+      Store.save(true);
+      var ranks = g("ranks");
+      var rank = ranks[score >= 200 ? 3 : score >= 120 ? 2 : score >= 60 ? 1 : 0];
+      area.innerHTML = '<div class="result"><div>' + esc(g("yourScore")) + '</div><div class="score">' + score + "</div>" +
+        '<div class="level-pill">' + esc(rank) + "</div>" +
+        (isBest ? '<p style="font-weight:800;color:var(--ok)">🎉 ' + esc(g("newBest")) + "</p>" : '<p class="muted">🏆 ' + esc(g("best")) + ": " + Math.max(prev.best, score) + "</p>") +
+        '<p class="small">' + esc(g("correct")) + ": " + right + " ・ " + esc(g("combo")) + ": " + maxCombo + "</p>" +
+        '<div class="actions center"><a class="btn secondary" href="#/game">' + esc(g("back")) + '</a><button class="btn" id="againBtn">↻ ' + esc(g("again")) + "</button></div></div>";
+      document.getElementById("againBtn").onclick = function () { viewGamePlay(mode); };
+    }
+
+    stopGame();
+    next();
+    gameTimer = setInterval(function () {
+      if (!document.getElementById("gTime")) { stopGame(); return; }
+      left--;
+      document.getElementById("gTime").textContent = Math.max(left, 0);
+      document.getElementById("gBar").style.width = Math.max(left, 0) / TOTAL * 100 + "%";
+      if (left <= 0) finish();
+    }, 1000);
   }
 
   function viewAdmin() {
@@ -759,6 +902,7 @@
     var parts = location.hash.replace(/^#\/?/, "").split("/");
     var route = parts[0] || "";
     renderChrome(route);
+    stopGame();
 
     if (!Store.ready) { app.innerHTML = '<div class="spinner">' + esc(t("loading")) + "</div>"; return; }
 
@@ -772,6 +916,7 @@
       case "quiz": if (idx >= 0) viewQuiz(LESSONS[idx], idx); else viewLessons(); break;
       case "videos": viewVideos(); break;
       case "test": if (parts[1] === "start") viewTestRun(); else viewTestIntro(); break;
+      case "game": if (parts[1] === "kana" || parts[1] === "word") viewGamePlay(parts[1]); else viewGameMenu(); break;
       case "my": viewMy(); break;
       case "admin": viewAdmin(); break;
       default: viewHome();
