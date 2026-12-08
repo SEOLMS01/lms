@@ -11,7 +11,7 @@
       heroLead: "日本語ができれば、日本での仕事も、アニメも、旅も、もっと楽しくなる。1日5分、スマホで楽しく学んで、日本で働く夢をかなえよう！無料・日本語／English／हिन्दी 対応。",
       start: "学習をはじめる", login: "ログイン", logout: "ログアウト", continueLearning: "続きから学ぶ",
       fLessons: "レッスン", fLessonsD: "職場で使うフレーズを音声つきで", fVideos: "動画", fVideosD: "YouTubeの無料動画で学ぶ",
-      fTest: "習熟度テスト", fTestD: "今の日本語レベルがわかる", fManga: "一日一話 四コマ漫画", fMangaD: "忍者とインドで楽しく日本語", fGame: "ミニゲーム", fGameD: "60秒で楽しく覚える", fMy: "学習記録", fMyD: "レベルと進み具合を管理",
+      fTest: "習熟度テスト", fTestD: "今の日本語レベルがわかる", fNews: "今日のニュース", fNewsD: "インドと日本の今日の話題", fManga: "一日一話 四コマ漫画", fMangaD: "忍者とインドで楽しく日本語", fGame: "ミニゲーム", fGameD: "60秒で楽しく覚える", fMy: "学習記録", fMyD: "レベルと進み具合を管理",
       howTitle: "使い方", how1: "Googleアカウントでログイン", how2: "習熟度テストで今のレベルを確認", how3: "レッスンと動画で学習し、小テストに合格", how4: "もう一度テストを受けて、成長を確認",
       loginTitle: "ログイン", loginLead: "学習記録を保存するためにログインしてください。",
       loginGoogle: "Googleでログイン", demoNotice: "お試しモードです。記録はこの端末のブラウザだけに保存されます。",
@@ -47,7 +47,7 @@
       heroLead: "Japanese makes everything more fun: work in Japan, anime, travel and new friends. Learn just 5 minutes a day on your phone and make your Japan dream come true! Free, in Japanese, English and Hindi.",
       start: "Start learning", login: "Log in", logout: "Log out", continueLearning: "Continue learning",
       fLessons: "Lessons", fLessonsD: "Work phrases with audio", fVideos: "Videos", fVideosD: "Learn with free YouTube videos",
-      fTest: "Level test", fTestD: "Find your Japanese level", fManga: "Daily 4-panel comic", fMangaD: "Fun Japanese with a ninja in India", fGame: "Mini games", fGameD: "Learn fast in 60 seconds", fMy: "My progress", fMyD: "Track your level and progress",
+      fTest: "Level test", fTestD: "Find your Japanese level", fNews: "Today's news", fNewsD: "Today in India and Japan", fManga: "Daily 4-panel comic", fMangaD: "Fun Japanese with a ninja in India", fGame: "Mini games", fGameD: "Learn fast in 60 seconds", fMy: "My progress", fMyD: "Track your level and progress",
       howTitle: "How it works", how1: "Log in with your Google account", how2: "Take the level test to check your level", how3: "Study lessons and videos, then pass the quizzes", how4: "Take the test again to see your growth",
       loginTitle: "Log in", loginLead: "Please log in to save your progress.",
       loginGoogle: "Sign in with Google", demoNotice: "Demo mode: your progress is saved only in this browser.",
@@ -83,7 +83,7 @@
       heroLead: "जापानी आती है तो सब कुछ और मज़ेदार हो जाता है: जापान में नौकरी, एनीमे, घूमना और नए दोस्त। रोज़ सिर्फ़ 5 मिनट मोबाइल पर मज़े से सीखें और जापान का सपना पूरा करें! मुफ़्त, जापानी / English / हिन्दी में।",
       start: "सीखना शुरू करें", login: "लॉग इन", logout: "लॉग आउट", continueLearning: "आगे सीखें",
       fLessons: "पाठ", fLessonsD: "आवाज़ के साथ काम के वाक्य", fVideos: "वीडियो", fVideosD: "मुफ़्त YouTube वीडियो से सीखें",
-      fTest: "दक्षता टेस्ट", fTestD: "अपना जापानी स्तर जानें", fManga: "रोज़ एक 4-पैनल कॉमिक", fMangaD: "भारत में निंजा के साथ मज़ेदार जापानी", fGame: "मिनी गेम", fGameD: "60 सेकंड में मज़े से सीखें", fMy: "मेरी प्रगति", fMyD: "स्तर और प्रगति देखें",
+      fTest: "दक्षता टेस्ट", fTestD: "अपना जापानी स्तर जानें", fNews: "आज की ख़बरें", fNewsD: "आज भारत और जापान में", fManga: "रोज़ एक 4-पैनल कॉमिक", fMangaD: "भारत में निंजा के साथ मज़ेदार जापानी", fGame: "मिनी गेम", fGameD: "60 सेकंड में मज़े से सीखें", fMy: "मेरी प्रगति", fMyD: "स्तर और प्रगति देखें",
       howTitle: "कैसे इस्तेमाल करें", how1: "Google खाते से लॉग इन करें", how2: "दक्षता टेस्ट से अपना स्तर जानें", how3: "पाठ और वीडियो से सीखें, फिर क्विज़ पास करें", how4: "फिर से टेस्ट देकर अपनी प्रगति देखें",
       loginTitle: "लॉग इन", loginLead: "अपनी प्रगति सेव करने के लिए लॉग इन करें।",
       loginGoogle: "Google से लॉग इन करें", demoNotice: "डेमो मोड: आपकी प्रगति सिर्फ़ इसी ब्राउज़र में सेव होती है।",
@@ -375,6 +375,7 @@
 
     var feats = [
       { h: "manga", ic: "🥷", t: "fManga", d: "fMangaD" },
+      { h: "news", ic: "📰", t: "fNews", d: "fNewsD" },
       { h: "lessons", ic: "📘", t: "fLessons", d: "fLessonsD" },
       { h: "videos", ic: "🎬", t: "fVideos", d: "fVideosD" },
       { h: "test", ic: "📝", t: "fTest", d: "fTestD" },
@@ -402,7 +403,7 @@
     app.innerHTML =
       '<section class="hero"><h1>' + esc(t("heroTitle")) + "</h1><p>" + esc(t("heroLead")) + "</p>" +
       '<div class="actions center">' + primary + second + "</div></section>" +
-      mine + mangaBanner() +
+      mine + mangaBanner() + newsBox() +
       '<div class="features">' + feats + "</div>" +
       "<h2>" + esc(t("howTitle")) + '</h2><ol class="steps">' +
       ["how1", "how2", "how3", "how4"].map(function (k) { return "<li>" + esc(t(k)) + "</li>"; }).join("") + "</ol>" +
@@ -1018,11 +1019,108 @@
     $all("[data-say]").forEach(function (b) { b.onclick = function () { speak(b.getAttribute("data-say")); }; });
   }
 
+
+  // ======================================================================
+  // 今日のニュース / Today's news (news.json, updated by GitHub Actions)
+  // ======================================================================
+  var NEWS_TEXT = {
+    ja: { title: "今日のニュース", lead: "インドと日本のニュースの見出しです。タイトルを押すと、ニュースのサイトで読めます。", japan: "今日の日本", india: "今日のインド",
+          all: "すべて", updated: "更新", src: "出典", loading: "読み込み中…", none: "ニュースを読み込めませんでした。あとでもう一度見てください。", more: "もっと見る →",
+          easy: "やさしい日本語のニュース（NHK NEWS WEB EASY）", note: "見出しとリンクは各ニュースサイトのRSSから自動で表示しています。記事の権利は各サイトにあります。" },
+    en: { title: "Today's news", lead: "Headlines from India and Japan. Tap a title to read it on the news site.", japan: "Today in Japan", india: "Today in India",
+          all: "All", updated: "Updated", src: "Source", loading: "Loading…", none: "Could not load the news. Please try again later.", more: "See more →",
+          easy: "News in easy Japanese (NHK NEWS WEB EASY)", note: "Headlines and links come automatically from each site's RSS feed. Articles belong to their publishers." },
+    hi: { title: "आज की ख़बरें", lead: "भारत और जापान की ख़बरों की सुर्ख़ियाँ। पूरी ख़बर पढ़ने के लिए शीर्षक दबाएँ।", japan: "आज का जापान", india: "आज का भारत",
+          all: "सभी", updated: "अपडेट", src: "स्रोत", loading: "लोड हो रहा है…", none: "ख़बरें लोड नहीं हो सकीं। बाद में फिर देखें।", more: "और देखें →",
+          easy: "आसान जापानी में ख़बरें (NHK NEWS WEB EASY)", note: "सुर्ख़ियाँ और लिंक हर साइट के RSS से अपने-आप आते हैं। लेखों का अधिकार उनके प्रकाशकों का है।" }
+  };
+  var LANG_TAG = { ja: "日本語", en: "English", hi: "हिन्दी" };
+  function nt(k) { return (NEWS_TEXT[lang] || NEWS_TEXT.en)[k]; }
+
+  var newsData = null, newsLoading = false, newsWaiters = [];
+  function loadNews(cb) {
+    if (newsData) return cb(newsData);
+    newsWaiters.push(cb);
+    if (newsLoading) return;
+    newsLoading = true;
+    var bust = "?t=" + Math.floor(Date.now() / 600000);
+    var urls = ["https://raw.githubusercontent.com/seolms01/lms/main/news.json" + bust, "news.json" + bust];
+    function done(d) { newsData = d; newsLoading = false; var w = newsWaiters; newsWaiters = []; w.forEach(function (f) { f(d); }); }
+    function next(i) {
+      if (i >= urls.length) return done({ japan: [], india: [], failed: true });
+      fetch(urls[i], { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+        .then(function (d) { if (!d || !d.updated) throw 0; done(d); })
+        .catch(function () { next(i + 1); });
+    }
+    next(0);
+  }
+  function safeUrl(u) { return /^https:\/\//.test(u || "") ? u : "#"; }
+  function newsTime(iso) { return iso ? iso.slice(5, 10).replace("-", "/") + " " + iso.slice(11, 16) : ""; }
+  function newsItem(n) {
+    return '<a class="news-item" href="' + esc(safeUrl(n.link)) + '" target="_blank" rel="noopener noreferrer">' +
+      '<span class="news-title" lang="' + esc(n.lang) + '">' + esc(n.title) + "</span>" +
+      '<span class="small muted"><span class="news-lang">' + esc(LANG_TAG[n.lang] || n.lang) + "</span> " + esc(n.source) +
+      (n.date ? " ・ " + esc(newsTime(n.date)) : "") + "</span></a>";
+  }
+  // Show the reader's own language first, then Japanese, then the rest; newest first inside each.
+  function sortNews(list, filter) {
+    var order = [lang, "ja", "en", "hi"];
+    return list.filter(function (n) { return !filter || filter === "all" || n.lang === filter; }).slice().sort(function (a, b) {
+      var oa = order.indexOf(a.lang), ob = order.indexOf(b.lang);
+      if (oa !== ob) return oa - ob;
+      return (b.date || "").localeCompare(a.date || "");
+    });
+  }
+
+  function newsBox() {
+    var box = '<div class="panel news-box" id="newsBox"><div class="news-box-head"><strong>📰 ' + esc(nt("title")) + '</strong><a class="small" href="#/news">' + esc(nt("more")) + "</a></div>" +
+      '<div class="news-cols"><div><div class="news-h">🇮🇳 ' + esc(nt("india")) + '</div><div data-news="india" class="small muted">' + esc(nt("loading")) + "</div></div>" +
+      '<div><div class="news-h">🇯🇵 ' + esc(nt("japan")) + '</div><div data-news="japan" class="small muted">' + esc(nt("loading")) + "</div></div></div></div>";
+    setTimeout(function () {
+      loadNews(function (d) {
+        ["india", "japan"].forEach(function (k) {
+          var el = app.querySelector('#newsBox [data-news="' + k + '"]');
+          if (!el) return;
+          var list = sortNews(d[k] || []).slice(0, 3);
+          el.className = "news-list";
+          el.innerHTML = list.length ? list.map(newsItem).join("") : '<span class="small muted">' + esc(nt("none")) + "</span>";
+        });
+      });
+    }, 0);
+    return box;
+  }
+
+  var newsFilter = "all";
+  function viewNews() {
+    app.innerHTML = "<h1>📰 " + esc(nt("title")) + '</h1><p class="lead">' + esc(nt("lead")) + '</p><div class="spinner">' + esc(nt("loading")) + "</div>";
+    loadNews(function (d) {
+      if (location.hash.indexOf("#/news") !== 0) return;
+      var langs = ["all", "ja", "en", "hi"];
+      var seg = '<div class="seg" role="tablist">' + langs.map(function (l) {
+        return '<button data-nf="' + l + '" class="' + (newsFilter === l ? "on" : "") + '">' + esc(l === "all" ? nt("all") : LANG_TAG[l]) + "</button>";
+      }).join("") + "</div>";
+      function section(k, flag) {
+        var list = sortNews(d[k] || [], newsFilter);
+        return "<h2>" + flag + " " + esc(nt(k)) + '</h2><div class="news-list">' +
+          (list.length ? list.map(newsItem).join("") : '<p class="small muted">' + esc(nt("none")) + "</p>") + "</div>";
+      }
+      var sources = {};
+      (d.india || []).concat(d.japan || []).forEach(function (n) { sources[n.source] = n.home; });
+      var srcHtml = Object.keys(sources).map(function (s) { return '<a href="' + esc(safeUrl(sources[s])) + '" target="_blank" rel="noopener noreferrer">' + esc(s) + "</a>"; }).join(" ・ ");
+      app.innerHTML = "<h1>📰 " + esc(nt("title")) + '</h1><p class="lead">' + esc(nt("lead")) + "</p>" +
+        (d.updated ? '<p class="small muted">' + esc(nt("updated")) + ": " + esc(newsTime(d.updated)) + " (JST)</p>" : "") + seg +
+        section("india", "🇮🇳") + section("japan", "🇯🇵") +
+        '<a class="panel news-easy" href="https://www3.nhk.or.jp/news/easy/" target="_blank" rel="noopener noreferrer">🔰 ' + esc(nt("easy")) + " →</a>" +
+        '<p class="small muted">' + esc(nt("src")) + ": " + srcHtml + "<br>" + esc(nt("note")) + "</p>";
+      $all("[data-nf]").forEach(function (b) { b.onclick = function () { newsFilter = b.getAttribute("data-nf"); viewNews(); }; });
+    });
+  }
+
   // ======================================================================
   // Router
   // ======================================================================
   var pendingNext = null;
-  var PUBLIC = { "": 1, login: 1, manga: 1 };
+  var PUBLIC = { "": 1, login: 1, manga: 1, news: 1 };
 
   function findLesson(id) { for (var i = 0; i < LESSONS.length; i++) if (LESSONS[i].id === id) return i; return -1; }
 
@@ -1045,6 +1143,7 @@
       case "videos": viewVideos(); break;
       case "test": if (parts[1] === "start") viewTestRun(); else viewTestIntro(); break;
       case "manga": viewManga(parts[1]); break;
+      case "news": viewNews(); break;
       case "game": if (parts[1] === "kana" || parts[1] === "word") viewGamePlay(parts[1]); else viewGameMenu(); break;
       case "my": viewMy(); break;
       case "admin": viewAdmin(); break;
