@@ -188,13 +188,15 @@
         Store.db = firebase.firestore();
         Store.auth.getRedirectResult().catch(function () {});
         Store.auth.onAuthStateChanged(function (u) {
-          if (!u) { Store.user = null; Store.data = emptyData(); Store.ready = true; onChange(); return; }
+          if (!u) { Store.user = null; Store.admin = false; Store.data = emptyData(); Store.ready = true; onChange(); return; }
           Store.user = { uid: u.uid, name: u.displayName || u.email, email: u.email || "", photo: u.photoURL || "" };
           Store.db.collection("users").doc(u.uid).get().then(function (snap) {
             var d = snap.exists ? snap.data() : {};
             Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [] };
           }).catch(function () {
             Store.data = emptyData();
+          }).then(function () {
+            return Store.checkAdmin();
           }).then(function () {
             Store.ready = true;
             Store.save(true);
@@ -265,8 +267,18 @@
         .catch(function () { toast(t("saveFailed")); });
     },
 
+    admin: false,
+    // Admin = the Firestore rules allow this account to list all users.
+    // (The admin e-mail lives only in the Firestore rules, not in this public code.)
+    checkAdmin: function () {
+      Store.admin = false;
+      if (!USE_FIREBASE || !Store.user) return Promise.resolve(false);
+      return Store.db.collection("users").limit(1).get()
+        .then(function () { Store.admin = true; return true; })
+        .catch(function () { return false; });
+    },
     isAdmin: function () {
-      return USE_FIREBASE && Store.user && ADMIN_EMAILS.indexOf(String(Store.user.email).toLowerCase()) >= 0;
+      return USE_FIREBASE && !!Store.user && (Store.admin || ADMIN_EMAILS.indexOf(String(Store.user.email).toLowerCase()) >= 0);
     },
 
     allUsers: function () {

@@ -10,7 +10,7 @@ window.SEO_LMS_CONFIG = {
     messagingSenderId: "",
     appId: ""
   },
-  // 管理画面（全受講者の習熟度）を見られる Google アカウントのメールアドレス
-  // Google accounts that can open the admin page
+  // 管理者は Firestore のルール（firestore.rules）で指定します。ここには書かなくて大丈夫です。
+  // Admins are set in the Firestore rules, so no e-mail needs to be written here.
   adminEmails: []
 };
