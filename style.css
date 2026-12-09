@@ -194,6 +194,7 @@ input[type=text]:focus { outline: none; border-color: var(--red); }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
 .footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 24px 16px; }
+.privacy-note { max-width: 640px; margin: 6px auto 0; font-size: .72rem; line-height: 1.5; }
 .spinner { text-align: center; padding: 60px 0; color: var(--muted); }
 
 /* ---------- Mini game ---------- */

@@ -39,7 +39,11 @@
       reload: "再読み込み", loading: "読み込み中…", saved: "保存しました", saveFailed: "保存に失敗しました（通信を確認してください）",
       noVoice: "この端末では音声が使えません。",
       footer: "SEO LMS ・ 無料の日本語学習サイト",
-      visitsTotal: "累計アクセス", visitsToday: "今日", nickname: "ニックネーム", nicknamePh: "例：ラージ", saveNick: "保存", nickHelp: "サイトや管理画面には、この名前が表示されます。空欄にするとGoogleの名前になります。"
+      visitsTotal: "累計アクセス", visitsToday: "今日", nickname: "ニックネーム", nicknamePh: "例：ラージ", saveNick: "保存", nickHelp: "サイトや管理画面には、この名前が表示されます。空欄にするとGoogleの名前になります。",
+      privacy: "このサイトは、利用状況の把握と不正対策のため、アクセス時のIPアドレス・おおよその地域・端末の種類を記録します。記録は管理者だけが見られます。",
+      vlTitle: "訪問履歴（個別のアクセス記録）", vlLead: "新しい順に最大{n}件を表示します。地域・プロバイダーはIPアドレスからの推定です。", vlNone: "まだ記録がありません。",
+      vlErr: "訪問履歴を読み込めませんでした。Firebase のルールに visitLog の設定が入っているか確認してください。", vlCsv: "訪問履歴をCSVでダウンロード",
+      vlTime: "日時", vlIp: "IPアドレス", vlPlace: "地域", vlIsp: "プロバイダー", vlDevice: "端末", vlPage: "最初のページ", vlUser: "ログイン", vlFrom: "参照元", vlGuest: "ゲスト", vlUnique: "IPの種類", vlShown: "表示件数"
     },
     en: {
       navHome: "Home", navLessons: "Lessons", navVideos: "Videos", navTest: "Test", navGame: "Games", navManga: "Comic", navMy: "My page", navAdmin: "Admin",
@@ -75,7 +79,11 @@
       reload: "Reload", loading: "Loading…", saved: "Saved", saveFailed: "Could not save (check your connection)",
       noVoice: "Audio is not available on this device.",
       footer: "SEO LMS · Free Japanese learning site",
-      visitsTotal: "Total visits", visitsToday: "Today", nickname: "Nickname", nicknamePh: "e.g. Raj", saveNick: "Save", nickHelp: "This name is shown on the site and to admins. Leave it empty to use your Google name."
+      visitsTotal: "Total visits", visitsToday: "Today", nickname: "Nickname", nicknamePh: "e.g. Raj", saveNick: "Save", nickHelp: "This name is shown on the site and to admins. Leave it empty to use your Google name.",
+      privacy: "To understand usage and prevent abuse, this site records your IP address, approximate region and device type when you visit. Only administrators can see these records.",
+      vlTitle: "Visit log (individual visits)", vlLead: "Newest first, up to {n} records. Region and provider are estimated from the IP address.", vlNone: "No records yet.",
+      vlErr: "Could not load the visit log. Check that the Firebase rules include the visitLog section.", vlCsv: "Download visit log (CSV)",
+      vlTime: "Time", vlIp: "IP address", vlPlace: "Region", vlIsp: "Provider", vlDevice: "Device", vlPage: "First page", vlUser: "Login", vlFrom: "Referrer", vlGuest: "Guest", vlUnique: "Unique IPs", vlShown: "Shown"
     },
     hi: {
       navHome: "होम", navLessons: "पाठ", navVideos: "वीडियो", navTest: "टेस्ट", navGame: "गेम", navManga: "कॉमिक", navMy: "मेरा पेज", navAdmin: "एडमिन",
@@ -111,7 +119,11 @@
       reload: "रीलोड", loading: "लोड हो रहा है…", saved: "सेव हो गया", saveFailed: "सेव नहीं हुआ (इंटरनेट जाँचें)",
       noVoice: "इस डिवाइस पर आवाज़ उपलब्ध नहीं है।",
       footer: "SEO LMS · मुफ़्त जापानी सीखने की साइट",
-      visitsTotal: "कुल विज़िट", visitsToday: "आज", nickname: "उपनाम (निकनेम)", nicknamePh: "उदा. राज", saveNick: "सेव करें", nickHelp: "साइट और एडमिन को यही नाम दिखेगा। खाली छोड़ने पर Google वाला नाम दिखेगा।"
+      visitsTotal: "कुल विज़िट", visitsToday: "आज", nickname: "उपनाम (निकनेम)", nicknamePh: "उदा. राज", saveNick: "सेव करें", nickHelp: "साइट और एडमिन को यही नाम दिखेगा। खाली छोड़ने पर Google वाला नाम दिखेगा।",
+      privacy: "उपयोग समझने और दुरुपयोग रोकने के लिए, यह साइट विज़िट के समय आपका IP पता, अनुमानित क्षेत्र और डिवाइस का प्रकार दर्ज करती है। ये रिकॉर्ड सिर्फ़ एडमिन देख सकते हैं।",
+      vlTitle: "विज़िट लॉग (हर विज़िट का रिकॉर्ड)", vlLead: "नए पहले, अधिकतम {n} रिकॉर्ड। क्षेत्र और प्रोवाइडर IP पते से अनुमानित हैं।", vlNone: "अभी कोई रिकॉर्ड नहीं है।",
+      vlErr: "विज़िट लॉग लोड नहीं हुआ। जाँचें कि Firebase नियमों में visitLog वाला हिस्सा है।", vlCsv: "विज़िट लॉग डाउनलोड (CSV)",
+      vlTime: "समय", vlIp: "IP पता", vlPlace: "क्षेत्र", vlIsp: "प्रोवाइडर", vlDevice: "डिवाइस", vlPage: "पहला पेज", vlUser: "लॉगिन", vlFrom: "रेफ़रर", vlGuest: "मेहमान", vlUnique: "अलग IP", vlShown: "दिखाए गए"
     }
   };
 
@@ -339,6 +351,7 @@
     document.documentElement.lang = lang;
     document.getElementById("langSelect").value = lang;
     document.getElementById("footerText").textContent = t("footer");
+    var pv = document.getElementById("privacyText"); if (pv) pv.textContent = t("privacy");
     renderVisits();
 
     var items = NAV.slice();
@@ -874,9 +887,11 @@
         '<div class="stat"><div class="v">' + avg + '</div><div class="l">' + esc(t("avgLevel")) + "</div></div></div>" +
         '<div class="actions"><button class="btn secondary" id="reloadBtn">↻ ' + esc(t("reload")) + '</button><button class="btn" id="csvBtn">⬇ ' + esc(t("csv")) + "</button></div>" +
         '<div class="table-wrap"><table><thead><tr><th>' + [t("name"), t("email"), t("level"), t("score"), t("tests"), t("lessonsDone"), t("videosDone"), t("lastActive")].map(esc).join("</th><th>") +
-        "</th></tr></thead><tbody>" + rows + "</tbody></table></div>";
+        "</th></tr></thead><tbody>" + rows + "</tbody></table></div>" +
+        '<h2 id="visitLog">🌐 ' + esc(t("vlTitle")) + '</h2><div id="visitLogBox"><div class="spinner">' + esc(t("loading")) + "</div></div>";
 
       $("#reloadBtn").onclick = viewAdmin;
+      loadVisitLog();
       $("#csvBtn").onclick = function () {
         var head = ["nickname", "google_name", "email", "level", "last_score", "tests", "lessons_passed", "videos_watched", "last_active"];
         var lines = [head.join(",")].concat(list.map(function (u) {
@@ -893,6 +908,107 @@
     }).catch(function (e) {
       app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><div class="notice">' + esc(t("adminOnly")) + '<br><span class="small muted">' + esc(e && e.message) + "</span></div>";
     });
+  }
+
+  // Visit log (Firestore: visitLog/{auto id}) - admin only
+  var VISIT_LOG_LIMIT = 300;
+  function deviceOf(ua) {
+    ua = String(ua || "");
+    var os = /iPhone|iPad|iPod/.test(ua) ? "iOS" : /Android/.test(ua) ? "Android" : /Windows/.test(ua) ? "Windows" : /Mac OS X|Macintosh/.test(ua) ? "Mac" : /CrOS/.test(ua) ? "ChromeOS" : /Linux/.test(ua) ? "Linux" : "?";
+    var br = /Edg\//.test(ua) ? "Edge" : /OPR\/|Opera/.test(ua) ? "Opera" : /SamsungBrowser/.test(ua) ? "Samsung" : /Line\//.test(ua) ? "LINE" : /FBAN|FBAV|Instagram/.test(ua) ? "SNS" :
+      /Chrome\/|CriOS/.test(ua) ? "Chrome" : /Firefox\/|FxiOS/.test(ua) ? "Firefox" : /Safari\//.test(ua) ? "Safari" : "?";
+    var kind = /Mobi|iPhone|Android.*Mobile/.test(ua) ? "📱" : /iPad|Tablet|Android/.test(ua) ? "📱" : "💻";
+    return kind + " " + os + " / " + br;
+  }
+  function loadVisitLog() {
+    var box = document.getElementById("visitLogBox");
+    if (!box) return;
+    Store.db.collection("visitLog").orderBy("at", "desc").limit(VISIT_LOG_LIMIT).get().then(function (qs) {
+      var list = [];
+      qs.forEach(function (d) { var x = d.data(); x.id = d.id; list.push(x); });
+      box = document.getElementById("visitLogBox");
+      if (!box) return;
+      if (!list.length) { box.innerHTML = '<p class="muted">' + esc(t("vlNone")) + "</p>"; return; }
+      var ips = {};
+      list.forEach(function (v) { if (v.ip) ips[v.ip] = 1; });
+      var timeOf = function (v) { return v.at && v.at.toDate ? v.at.toDate().toISOString() : (v.clientAt || ""); };
+      var place = function (v) { return [v.city, v.region, v.country].filter(function (s) { return s; }).join(", "); };
+      var rows = list.map(function (v) {
+        return '<tr><td class="small">' + esc(fmtDate(timeOf(v))) + "</td><td><code>" + esc(v.ip || "-") + '</code></td><td class="small">' + esc(place(v) || "-") +
+          '</td><td class="small">' + esc(v.isp || "-") + '</td><td class="small">' + esc(deviceOf(v.ua)) + '<div class="muted">' + esc(v.lang || "") + (v.screen ? " · " + esc(v.screen) : "") + "</div>" +
+          '</td><td class="small">' + esc(v.page || "#/") + (v.ref ? '<div class="muted">' + esc(t("vlFrom")) + ": " + esc(v.ref) + "</div>" : "") +
+          '</td><td class="small">' + (v.uid ? esc(v.name || "") + '<div class="muted">' + esc(v.email || "") + "</div>" : '<span class="muted">' + esc(t("vlGuest")) + "</span>") + "</td></tr>";
+      }).join("");
+      box.innerHTML = '<p class="small muted">' + esc(t("vlLead").replace("{n}", VISIT_LOG_LIMIT)) + "</p>" +
+        '<div class="stats"><div class="stat"><div class="v">' + list.length + '</div><div class="l">' + esc(t("vlShown")) + '</div></div>' +
+        '<div class="stat"><div class="v">' + Object.keys(ips).length + '</div><div class="l">' + esc(t("vlUnique")) + "</div></div></div>" +
+        '<div class="actions"><button class="btn" id="vlCsvBtn">⬇ ' + esc(t("vlCsv")) + "</button></div>" +
+        '<div class="table-wrap"><table><thead><tr><th>' + [t("vlTime"), t("vlIp"), t("vlPlace"), t("vlIsp"), t("vlDevice"), t("vlPage"), t("vlUser")].map(esc).join("</th><th>") +
+        "</th></tr></thead><tbody>" + rows + "</tbody></table></div>";
+      $("#vlCsvBtn").onclick = function () {
+        var head = ["time", "ip", "country", "region", "city", "isp", "device", "user_agent", "language", "screen", "page", "referrer", "user_name", "user_email"];
+        var lines = [head.join(",")].concat(list.map(function (v) {
+          return [timeOf(v), v.ip, v.country, v.region, v.city, v.isp, deviceOf(v.ua), v.ua, v.lang, v.screen, v.page, v.ref, v.name, v.email]
+            .map(function (x) { return '"' + String(x == null ? "" : x).replace(/"/g, '""') + '"'; }).join(",");
+        }));
+        var blob = new Blob(["\ufeff" + lines.join("\n")], { type: "text/csv" });
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "seo-lms-visits.csv";
+        a.click();
+      };
+    }).catch(function (e) {
+      box = document.getElementById("visitLogBox");
+      if (box) box.innerHTML = '<div class="notice">' + esc(t("vlErr")) + '<br><span class="small muted">' + esc(e && e.message) + "</span></div>";
+    });
+  }
+
+  // Record one visit per browser session: IP + approximate place from a free lookup service.
+  function getJSON(url) {
+    var ctl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    var timer = ctl ? setTimeout(function () { ctl.abort(); }, 5000) : null;
+    return fetch(url, ctl ? { signal: ctl.signal } : {}).then(function (r) { if (timer) clearTimeout(timer); if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  function lookupIp() {
+    var cut = function (s, n) { return String(s == null ? "" : s).slice(0, n); };
+    return getJSON("https://ipapi.co/json/").then(function (j) {
+      if (!j || j.error || !j.ip) throw new Error("ipapi");
+      return { ip: j.ip, country: j.country_name, region: j.region, city: j.city, isp: j.org };
+    }).catch(function () {
+      return getJSON("https://ipwho.is/").then(function (j) {
+        if (!j || j.success === false || !j.ip) throw new Error("ipwho");
+        return { ip: j.ip, country: j.country, region: j.region, city: j.city, isp: j.connection && (j.connection.isp || j.connection.org) };
+      });
+    }).catch(function () {
+      return getJSON("https://api.ipify.org?format=json").then(function (j) { return { ip: j.ip }; });
+    }).catch(function () { return { ip: "" }; }).then(function (g) {
+      return { ip: cut(g.ip, 60), country: cut(g.country, 80), region: cut(g.region, 80), city: cut(g.city, 80), isp: cut(g.isp, 120) };
+    });
+  }
+  function logVisit() {
+    if (!USE_FIREBASE) return;
+    try { if (sessionStorage.getItem("seo-lms-logged") === "1") return; sessionStorage.setItem("seo-lms-logged", "1"); } catch (e) {}
+    var page = String(location.hash || "#/").slice(0, 100);
+    var ref = String(document.referrer || "");
+    if (ref.indexOf(location.origin) === 0) ref = "";
+    // wait for the first login state so a signed-in visitor is linked to their account
+    var authReady = new Promise(function (res) {
+      var off = firebase.auth().onAuthStateChanged(function (u) { off(); res(u); });
+    });
+    Promise.all([lookupIp(), authReady]).then(function (r) {
+      var g = r[0], u = r[1];
+      var rec = {
+        at: firebase.firestore.FieldValue.serverTimestamp(),
+        clientAt: new Date().toISOString(),
+        ip: g.ip, country: g.country, region: g.region, city: g.city, isp: g.isp,
+        ua: String(navigator.userAgent || "").slice(0, 300),
+        lang: String(navigator.language || "").slice(0, 20),
+        screen: (window.screen ? screen.width + "x" + screen.height : "").slice(0, 20),
+        page: page, ref: ref.slice(0, 200),
+        uid: u ? u.uid : "", name: u ? String(u.displayName || "").slice(0, 100) : "", email: u ? String(u.email || "").slice(0, 200) : ""
+      };
+      return firebase.firestore().collection("visitLog").add(rec);
+    }).catch(function () {});
   }
 
   // ======================================================================
@@ -1164,4 +1280,5 @@
     render();
   });
   initCounter();
+  logVisit();
 })();
