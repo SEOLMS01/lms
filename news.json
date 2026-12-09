@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:56+09:00",
+ "updated": "2026-12-10T07:19+09:00",
  "japan": [
   {
    "title": "ドイツ極右政党、州政権を握る 戦後初の「重大な転換点」と首相警告",
@@ -8,6 +8,14 @@
    "lang": "ja",
    "home": "https://www.bbc.com/japanese",
    "date": "2026-12-09T12:38+09:00"
+  },
+  {
+   "title": "日本の航空各社で一時システム障害、復旧後も全国の空港で混乱続く",
+   "link": "https://www.bbc.com/japanese/articles/cmpw4p0lnve1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-09T20:29+09:00"
   },
   {
    "title": "「ドイツのための選択肢（AfD）」が東部で州政府の実権握る 戦後ドイツで初",
@@ -42,23 +50,15 @@
    "date": "2026-12-05T11:47+09:00"
   },
   {
-   "title": "極右政党が政権参加の可能性も、スペイン総選挙",
-   "link": "https://www.bbc.com/japanese/watch/ck9876g43102o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-11-30T16:11+09:00"
+   "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+   "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia",
+   "date": "2026-12-09T23:14+09:00"
   }
  ],
  "india": [
-  {
-   "title": "12年前に消息絶ったマレーシア航空MH370便、捜索を再開 家族は真相解明への望み捨てず",
-   "link": "https://www.bbc.com/japanese/articles/cr868dlw6dleo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-08T16:27+09:00"
-  },
   {
    "title": "A resurgence for the soap that grows on trees",
    "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
@@ -108,6 +108,38 @@
    "date": "2026-12-07T20:11+09:00"
   },
   {
+   "title": "अरुणाचल में सियांग नदी पर बांध बनाने का विरोध, केंद्र सरकार का \"आकर्षक पैकेज\" का वादा",
+   "link": "https://www.bbc.com/hindi/articles/cm9d73el63gyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2026-12-10T00:35+09:00"
+  },
+  {
+   "title": "इसराइल: आइज़नकोट ने सरकार बनाने के लिए अल्ट्रा-ऑर्थोडॉक्स पार्टी के साथ किया समझौता",
+   "link": "https://www.bbc.co.uk/hindi/live/cm5y1xk7xe7pt?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": null
+  },
+  {
+   "title": "चक्रवाती तूफ़ान 'कानी' के गंभीर रूप लेने के आसार, देश के इन हिस्सों में होगी भारी बारिश",
+   "link": "https://www.bbc.com/hindi/articles/cvde1prpg4r2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2026-12-10T01:07+09:00"
+  },
+  {
+   "title": "पाकिस्तान ने हिंदू गुरुमाता हासी देवी की याद में जारी किया 200 रुपये का सिक्का, कौन थीं वो?",
+   "link": "https://www.bbc.com/hindi/articles/cm702778r9r3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2026-12-09T22:58+09:00"
+  },
+  {
    "title": "प्रेमानंद के आश्रम में वर्चस्व की लड़ाई इतनी बदतर क्यों हुई, एक शिष्य की मौत से भी उठे सवाल- ग्राउंड रिपोर्ट",
    "link": "https://www.bbc.com/hindi/articles/cm8x0w9rvnkko?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
@@ -116,44 +148,12 @@
    "date": "2026-12-09T19:35+09:00"
   },
   {
-   "title": "यूक्रेन का दावा आठ दिसंबर को रूसी सेना के साथ 149 बार हुई लड़ाई",
-   "link": "https://www.bbc.co.uk/hindi/live/cm5y1xk7xe7pt?at_medium=RSS&at_campaign=rss",
+   "title": "एक फ़ेक व्हाट्सऐप मैसेज ने कैसे भड़काए इतने ख़ूनी दंगे, 64 लोगों की मौत",
+   "link": "https://www.bbc.com/hindi/articles/ckq6epj49q81o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": null
-  },
-  {
-   "title": "ख़त्म हो रही है भारत-बांग्लादेश की 30 साल पुरानी संधि, फिर कैसे बंटेगा गंगा का पानी?",
-   "link": "https://www.bbc.com/hindi/articles/cj20q2616xgxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-09T18:43+09:00"
-  },
-  {
-   "title": "बाघ कब आदमखोर बन जाता है और यह बात कितनी सच है कि वह घास खाता है?",
-   "link": "https://www.bbc.com/hindi/articles/c63rg2748n9eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-09T17:21+09:00"
-  },
-  {
-   "title": "महाराष्ट्र में सियासी हलचल तेज़, शरद पवार की पार्टी के सरकार में शामिल होने पर आज हो सकता है फ़ैसला",
-   "link": "https://www.bbc.com/hindi/articles/cr894qndeqj5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-09T15:21+09:00"
-  },
-  {
-   "title": "निपाह वायरसः कैसे फैलता है यह संक्रमण, क्या है इलाज",
-   "link": "https://www.bbc.com/hindi/articles/cvj6lpdz3k1wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-09T17:18+09:00"
+   "date": "2026-12-09T21:17+09:00"
   }
  ]
 }
