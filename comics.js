@@ -211,5 +211,51 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 5, date: "2026-12-12",
+    title: { ja: "いくらですか？", en: "How much is it?", hi: "कितने का है?" },
+    key: { ja: "いくらですか", ro: "ikura desu ka", en: "How much is it?", hi: "यह कितने का है?" },
+    point: {
+      ja: "ねだんを きく ときは「いくらですか？」。かう ときは「これ ください」。にほんの おみせでは ふつう ねびきは しません。",
+      en: "To ask the price, say \"Ikura desu ka?\". To buy, say \"Kore kudasai\" (This one, please). In Japanese shops, people usually don't bargain.",
+      hi: "दाम पूछने के लिए \"इकुरा देस का?\" कहिए। कुछ खरीदना हो तो \"कोरे कुदासाई\" (यह दीजिए)। जापान की दुकानों में आमतौर पर मोल-भाव नहीं होता।"
+    },
+    words: [
+      ["いくら", "ikura", "how much", "कितना / कितने का"],
+      ["ください", "kudasai", "please give me", "दीजिए"],
+      ["やすい", "yasui", "cheap", "सस्ता"]
+    ],
+    panels: [
+      {
+        bg: "market",
+        chars: [{ who: "arjun", x: 85, face: "r", pose: "point", mood: "excited", mark: "♥" }, { who: "ninja", x: 225, face: "l", mood: "normal" }],
+        say: [{ to: 0, x: 95, y: 34, ja: "この マンゴー\nかいたい！", ro: "Kono mangō kaitai!", en: "I want to buy this mango!", hi: "मुझे यह आम खरीदना है!", maxEm: 8 }]
+      },
+      {
+        bg: "market",
+        fx: [{ t: "sparkle", x: 260, y: 60 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "think", mood: "normal", mark: "?" }, { who: "ninja", x: 220, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 185, y: 38, ja: "「いくらですか？」\nって きくんだ！", ro: "\"Ikura desu ka?\" tte kikunda!", en: "Ask: \"Ikura desu ka?\"", hi: "पूछो: \"इकुरा देस का?\"", maxEm: 10 }]
+      },
+      {
+        bg: "market",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "bow", mood: "sweat" }, { who: "uncle", x: 220, face: "l", mood: "happy" }],
+        say: [
+          { to: 0, x: 85, y: 34, ja: "いくらですか？", ro: "Ikura desu ka?", en: "How much is it?", hi: "यह कितने का है?", maxEm: 7 },
+          { to: 1, x: 225, y: 62, ja: "ひゃく ルピー\nです。", ro: "Hyaku rupī desu.", en: "100 rupees.", hi: "सौ रुपये।", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "market",
+        fx: [{ t: "sparkle", x: 150, y: 70 }],
+        chars: [{ who: "arjun", x: 85, face: "r", pose: "cheer", mood: "excited" }, { who: "uncle", x: 225, face: "l", pose: "wave", mood: "excited", mark: "♪" }],
+        sfx: [{ text: "ドーン！", x: 150, y: 190, size: 24, rot: -8 }],
+        say: [
+          { to: 0, x: 82, y: 40, ja: "やすい！\nぜんぶ\nください！", ro: "Yasui! Zenbu kudasai!", en: "So cheap! I'll take them all!", hi: "कितना सस्ता! सब दे दीजिए!", shout: true, maxEm: 6 },
+          { to: 1, x: 232, y: 34, ja: "まいど\nあり〜！", ro: "Maido ari~!", en: "Thank you very much~!", hi: "बहुत-बहुत शुक्रिया~!", maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
