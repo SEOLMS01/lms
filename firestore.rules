@@ -18,6 +18,18 @@ service cloud.firestore {
         && ((request.resource.data.date == resource.data.date && request.resource.data.today == resource.data.today + 1)
             || (request.resource.data.date != resource.data.date && request.resource.data.today == 1));
     }
+    // 訪問履歴（IPアドレスなど）。だれでも1件追加だけできる。見る・消すのは管理者だけ。
+    match /visitLog/{id} {
+      allow read, delete: if isAdmin();
+      allow update: if false;
+      allow create: if request.resource.data.keys().hasOnly(['at', 'clientAt', 'ip', 'country', 'region', 'city', 'isp', 'ua', 'lang', 'screen', 'page', 'ref', 'uid', 'name', 'email'])
+        && request.resource.data.at == request.time
+        && request.resource.data.ip is string && request.resource.data.ip.size() <= 60
+        && request.resource.data.ua is string && request.resource.data.ua.size() <= 300
+        && request.resource.data.ref is string && request.resource.data.ref.size() <= 200
+        && request.resource.data.email is string && request.resource.data.email.size() <= 200
+        && (request.resource.data.uid == '' || (request.auth != null && request.resource.data.uid == request.auth.uid));
+    }
     match /users/{uid} {
       allow read: if request.auth != null && (request.auth.uid == uid || isAdmin());
       allow write: if request.auth != null && request.auth.uid == uid;
