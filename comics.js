@@ -257,5 +257,54 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 6, date: "2026-12-13",
+    title: { ja: "おさきに しつれいします", en: "Leaving work first", hi: "काम से पहले निकलना" },
+    key: { ja: "おさきに しつれいします", ro: "osaki ni shitsurei shimasu", en: "Excuse me for leaving before you", hi: "माफ़ कीजिए, मैं आपसे पहले जा रहा हूँ" },
+    point: {
+      ja: "しごとで みんなより さきに かえる ときの あいさつです。のこる ひとは「おつかれさまでした」と こたえます。だまって かえらないように しましょう。",
+      en: "Say this when you leave work before others. People who stay reply \"Otsukaresama deshita\" (thanks for your hard work). Don't leave without saying anything.",
+      hi: "जब आप काम से दूसरों से पहले घर जाएँ, तब यह कहिए। जो लोग रुकते हैं, वे जवाब देते हैं \"ओत्सुकारेसामा देशिता\" (आज की मेहनत के लिए धन्यवाद)। बिना कुछ कहे मत निकलिए।"
+    },
+    words: [
+      ["さき", "saki", "before / ahead", "पहले"],
+      ["かえる", "kaeru", "to go home", "घर जाना"],
+      ["しごと", "shigoto", "work", "काम"]
+    ],
+    panels: [
+      {
+        bg: "night",
+        chars: [{ who: "arjun", x: 85, face: "r", pose: "cheer", mood: "happy", mark: "♪" }, { who: "ninja", x: 225, face: "l", pose: "shock", mood: "surprised", mark: "!" }],
+        say: [
+          { to: 0, x: 92, y: 42, ja: "しごと\nおわった！\nかえろう♪", ro: "Shigoto owatta! Kaerō♪", en: "Work's done! Home time♪", hi: "काम ख़त्म! चलो घर चलें♪", maxEm: 6 },
+          { to: 1, x: 235, y: 56, ja: "まって！", ro: "Matte!", en: "Wait!", hi: "रुको!", shout: true, maxEm: 5 }
+        ]
+      },
+      {
+        bg: "night",
+        fx: [{ t: "sparkle", x: 260, y: 60 }],
+        chars: [{ who: "arjun", x: 80, face: "r", mood: "surprised", mark: "?" }, { who: "ninja", x: 220, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 175, y: 40, ja: "かえる ときは\n「おさきに\nしつれいします」！", ro: "Kaeru toki wa \"Osaki ni shitsurei shimasu\"!", en: "When you leave, say \"Osaki ni shitsurei shimasu\"!", hi: "जाते समय कहो: \"ओसाकी नि शित्सुरेई शिमास\"!", maxEm: 10 }]
+      },
+      {
+        bg: "night",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "bow", mood: "happy" }, { who: "priya", x: 220, face: "l", pose: "point", mood: "happy" }],
+        say: [
+          { to: 1, x: 205, y: 40, ja: "のこる ひとは\n「おつかれさま\nでした」って\nこたえるのよ。", ro: "Nokoru hito wa \"Otsukaresama deshita\" tte kotaeru no yo.", en: "People who stay answer \"Otsukaresama deshita\".", hi: "जो रुकते हैं, वे कहते हैं: \"ओत्सुकारेसामा देशिता\"।", maxEm: 8 },
+          { to: 0, x: 62, y: 46, ja: "なるほど！", ro: "Naruhodo!", en: "I see!", hi: "अच्छा, समझ गया!", maxEm: 5 }
+        ]
+      },
+      {
+        bg: "night",
+        fx: [{ t: "smoke", x: 230, y: 160, front: true }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "shock", mood: "surprised", mark: "!?" }, { who: "ninja", x: 230, face: "l", pose: "run", mood: "excited", s: 0.85 }],
+        sfx: [{ text: "ドロン！", x: 235, y: 205, size: 24, rot: -8 }],
+        say: [
+          { to: 1, x: 222, y: 34, ja: "おさきに\nしつれい\nします〜！", ro: "Osaki ni shitsurei shimasu~!", en: "Excuse me for leaving first~!", hi: "मैं पहले चला~!", shout: true, maxEm: 6 },
+          { to: 0, x: 80, y: 40, ja: "ハヤテが\nいちばんに\nかえった！", ro: "Hayate ga ichiban ni kaetta!", en: "Hayate left first of all!", hi: "हयाते तो सबसे पहले भाग गया!", maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
