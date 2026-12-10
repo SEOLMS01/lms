@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-10T07:19+09:00",
+ "updated": "2026-12-10T19:53+09:00",
  "japan": [
   {
-   "title": "ドイツ極右政党、州政権を握る 戦後初の「重大な転換点」と首相警告",
-   "link": "https://www.bbc.com/japanese/articles/cq39g2d77reno?at_medium=RSS&at_campaign=rss",
+   "title": "イスラエルのアイゼンコット氏、超正統派政党とも連立合意 信任投票を前に足場固める",
+   "link": "https://www.bbc.com/japanese/articles/c3zxv2x24nlro?at_medium=RSS&at_campaign=rss",
    "source": "BBC News Japan",
    "lang": "ja",
    "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-09T12:38+09:00"
+   "date": "2026-12-10T11:24+09:00"
+  },
+  {
+   "title": "独メルツ首相に議会の批判集中 極右政党AfDの州政権掌握で",
+   "link": "https://www.bbc.com/japanese/articles/c6evrly0x0djo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-10T15:20+09:00"
   },
   {
    "title": "日本の航空各社で一時システム障害、復旧後も全国の空港で混乱続く",
@@ -18,20 +26,12 @@
    "date": "2026-12-09T20:29+09:00"
   },
   {
-   "title": "「ドイツのための選択肢（AfD）」が東部で州政府の実権握る 戦後ドイツで初",
-   "link": "https://www.bbc.com/japanese/watch/cqp9dp7klgpgo?at_medium=RSS&at_campaign=rss",
+   "title": "ドイツ極右政党、州政権を握る 戦後初の「重大な転換点」と首相警告",
+   "link": "https://www.bbc.com/japanese/articles/cq39g2d77reno?at_medium=RSS&at_campaign=rss",
    "source": "BBC News Japan",
    "lang": "ja",
    "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-09T13:06+09:00"
-  },
-  {
-   "title": "バーナム氏、ウクライナへのミサイル追加供与を発表 ゼレンスキー氏は訪英し皇太子とも面会",
-   "link": "https://www.bbc.com/japanese/articles/ckd61l9d82xyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-08T10:54+09:00"
+   "date": "2026-12-09T12:38+09:00"
   },
   {
    "title": "アイゼンコット氏、イスラエル新政権樹立の準備整ったと大統領に報告",
@@ -42,12 +42,12 @@
    "date": "2026-12-07T12:08+09:00"
   },
   {
-   "title": "英仏首脳の偽の電話記録、日本語で浮上 ロシアはなぜ大ごとにしているのか",
-   "link": "https://www.bbc.com/japanese/articles/c6qx5ylyv0g5o?at_medium=RSS&at_campaign=rss",
+   "title": "バーナム氏、ウクライナへのミサイル追加供与を発表 ゼレンスキー氏は訪英し皇太子とも面会",
+   "link": "https://www.bbc.com/japanese/articles/ckd61l9d82xyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News Japan",
    "lang": "ja",
    "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-05T11:47+09:00"
+   "date": "2026-12-08T10:54+09:00"
   },
   {
    "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
@@ -59,6 +59,22 @@
   }
  ],
  "india": [
+  {
+   "title": "Elephants join search for Indian tiger on the loose for six days",
+   "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-10T18:53+09:00"
+  },
+  {
+   "title": "Indian state races to fight spread of deadly Nipah virus",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-10T16:08+09:00"
+  },
   {
    "title": "A resurgence for the soap that grows on trees",
    "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
@@ -92,68 +108,52 @@
    "date": "2026-12-08T09:20+09:00"
   },
   {
-   "title": "India wants to be a chip powerhouse. What's standing in its way?",
-   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-07T09:28+09:00"
-  },
-  {
-   "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-   "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-07T20:11+09:00"
-  },
-  {
-   "title": "अरुणाचल में सियांग नदी पर बांध बनाने का विरोध, केंद्र सरकार का \"आकर्षक पैकेज\" का वादा",
-   "link": "https://www.bbc.com/hindi/articles/cm9d73el63gyo?at_medium=RSS&at_campaign=rss",
+   "title": "तिरुपरनकुंद्रम: सुप्रीम कोर्ट ने उर्स आयोजित करने की दी इजाज़त, लेकिन विवादित जगह पर झंडा फ़हराने और मांस ले जाने पर रोक",
+   "link": "https://www.bbc.com/hindi/articles/cmvg2ze7qzq4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-10T00:35+09:00"
+   "date": "2026-12-10T19:25+09:00"
   },
   {
-   "title": "इसराइल: आइज़नकोट ने सरकार बनाने के लिए अल्ट्रा-ऑर्थोडॉक्स पार्टी के साथ किया समझौता",
-   "link": "https://www.bbc.co.uk/hindi/live/cm5y1xk7xe7pt?at_medium=RSS&at_campaign=rss",
+   "title": "पश्चिम बंगाल विधानसभा में राज्य का नाम 'पश्चिमबंग' करने का प्रस्ताव सर्वसम्मति से पास",
+   "link": "https://www.bbc.co.uk/hindi/live/c5rmg0w0mkget?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
    "date": null
   },
   {
-   "title": "चक्रवाती तूफ़ान 'कानी' के गंभीर रूप लेने के आसार, देश के इन हिस्सों में होगी भारी बारिश",
-   "link": "https://www.bbc.com/hindi/articles/cvde1prpg4r2o?at_medium=RSS&at_campaign=rss",
+   "title": "ख़ान सर सड़क हादसे में घायल, अब तक क्या पता है",
+   "link": "https://www.bbc.com/hindi/articles/cqp83l225n6po?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-10T01:07+09:00"
+   "date": "2026-12-10T16:26+09:00"
   },
   {
-   "title": "पाकिस्तान ने हिंदू गुरुमाता हासी देवी की याद में जारी किया 200 रुपये का सिक्का, कौन थीं वो?",
-   "link": "https://www.bbc.com/hindi/articles/cm702778r9r3o?at_medium=RSS&at_campaign=rss",
+   "title": "'वह मेरी तरफ़ दौड़ा': वंडलूर में जब महिला के सामने आ गया था आदमख़ोर टाइगर",
+   "link": "https://www.bbc.com/hindi/articles/c8y5xv3y3e32o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-09T22:58+09:00"
+   "date": "2026-12-10T15:49+09:00"
   },
   {
-   "title": "प्रेमानंद के आश्रम में वर्चस्व की लड़ाई इतनी बदतर क्यों हुई, एक शिष्य की मौत से भी उठे सवाल- ग्राउंड रिपोर्ट",
-   "link": "https://www.bbc.com/hindi/articles/cm8x0w9rvnkko?at_medium=RSS&at_campaign=rss",
+   "title": "छह महीने पहले मर गया था बेटा, अनजान मां जेल में भेजती रही खाना",
+   "link": "https://www.bbc.com/hindi/articles/c6dj1k31kgxvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-09T19:35+09:00"
+   "date": "2026-12-10T14:35+09:00"
   },
   {
-   "title": "एक फ़ेक व्हाट्सऐप मैसेज ने कैसे भड़काए इतने ख़ूनी दंगे, 64 लोगों की मौत",
-   "link": "https://www.bbc.com/hindi/articles/ckq6epj49q81o?at_medium=RSS&at_campaign=rss",
+   "title": "इसराइल : आइज़नकोट आज साबित करेंगे बहुमत, क्या अब ईरान युद्ध थमेगा",
+   "link": "https://www.bbc.com/hindi/articles/cmkgv49q2z7yo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-09T21:17+09:00"
+   "date": "2026-12-10T12:26+09:00"
   }
  ]
 }
