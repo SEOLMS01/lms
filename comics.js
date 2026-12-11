@@ -306,5 +306,52 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 7, date: "2026-12-14",
+    title: { ja: "いただきます！", en: "Itadakimasu!", hi: "इतादाकिमास!" },
+    key: { ja: "いただきます", ro: "itadakimasu", en: "Let's eat (said before a meal)", hi: "खाने से पहले कहा जाने वाला शब्द" },
+    point: {
+      ja: "たべる まえに「いただきます」、たべた あとに「ごちそうさまでした」と 言います。しょくどうや おべんとうの ときも 言えます。つくった 人への ありがとうの きもちです。",
+      en: "Say \"Itadakimasu\" before eating and \"Gochisōsama deshita\" after. You can say them at the canteen or with your lunch box too. They show thanks to the people who made the food.",
+      hi: "खाने से पहले \"इतादाकिमास\" और खाने के बाद \"गोचिसोसामा देशिता\" कहते हैं। कैंटीन में या टिफ़िन खाते समय भी कह सकते हैं। इससे खाना बनाने वालों का शुक्रिया अदा होता है।"
+    },
+    words: [
+      ["たべる", "taberu", "to eat", "खाना"],
+      ["まえ", "mae", "before", "पहले"],
+      ["あと", "ato", "after", "बाद में"]
+    ],
+    panels: [
+      {
+        bg: "home",
+        fx: [{ t: "steam", x: 150, y: 150 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "cheer", mood: "excited", mark: "♥" }, { who: "ninja", x: 225, face: "l", pose: "shock", mood: "surprised", mark: "!" }],
+        say: [{ to: 0, x: 92, y: 38, ja: "カレーだ！\nすぐ たべよう！", ro: "Karē da! Sugu tabeyō!", en: "Curry! Let's eat right now!", hi: "करी! चलो अभी खाते हैं!", maxEm: 8 }]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "sparkle", x: 260, y: 60 }],
+        chars: [{ who: "arjun", x: 80, face: "r", mood: "surprised", mark: "?" }, { who: "ninja", x: 220, face: "l", pose: "namaste", mood: "happy" }],
+        say: [{ to: 1, x: 180, y: 40, ja: "たべる まえは\n「いただきます」！", ro: "Taberu mae wa \"itadakimasu\"!", en: "Before eating, say \"Itadakimasu\"!", hi: "खाने से पहले \"इतादाकिमास\" कहो!", maxEm: 10 }]
+      },
+      {
+        bg: "home",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "namaste", mood: "happy" }, { who: "priya", x: 220, face: "l", pose: "point", mood: "happy" }],
+        say: [
+          { to: 1, x: 205, y: 40, ja: "たべた あとは\n「ごちそうさま\nでした」よ。", ro: "Tabeta ato wa \"gochisōsama deshita\" yo.", en: "After eating, say \"Gochisōsama deshita\".", hi: "खाने के बाद \"गोचिसोसामा देशिता\" कहते हैं।", maxEm: 8 },
+          { to: 0, x: 62, y: 46, ja: "はーい！", ro: "Hāi!", en: "Got it!", hi: "ठीक है!", maxEm: 5 }
+        ]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "smoke", x: 230, y: 160, front: true }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "shock", mood: "surprised", mark: "!?" }, { who: "ninja", x: 230, face: "l", pose: "bow", mood: "happy", s: 0.85 }],
+        sfx: [{ text: "ペロリ", x: 235, y: 205, size: 22, rot: -8 }],
+        say: [
+          { to: 1, x: 208, y: 40, ja: "ごちそうさま\nでした〜！", ro: "Gochisōsama deshita~!", en: "Thanks for the meal~!", hi: "खाना बहुत अच्छा था~!", shout: true, maxEm: 6 },
+          { to: 0, x: 80, y: 40, ja: "ぼくの\nカレーが\nない！", ro: "Boku no karē ga nai!", en: "My curry is gone!", hi: "मेरी करी कहाँ गई?!", maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
