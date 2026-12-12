@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:30+09:00",
+ "updated": "2026-12-13T07:20+09:00",
  "japan": [
   {
    "title": "ハリー英王子夫妻や元英首相らのパスポート情報が流出か……各国の入管システムの欠陥を米研究者が指摘",
@@ -124,12 +124,44 @@
    "date": "2026-12-09T09:00+09:00"
   },
   {
-   "title": "सर्बिया में विस्फोटक बनाने वाली फ़ैक्ट्री में भीषण धमाका, 700 से अधिक घायल, कई लोगों की मौत की आशंका",
-   "link": "https://www.bbc.com/hindi/articles/cqglrjneyd25o?at_medium=RSS&at_campaign=rss",
+   "title": "विमान हादसे में मां की मौत के बाद अमेज़न के जंगल में 40 दिनों तक ऐसे ज़िंदा रहे चार बच्चे",
+   "link": "https://www.bbc.com/hindi/articles/c699e290x7jno?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-12T18:41+09:00"
+   "date": "2026-12-13T01:07+09:00"
+  },
+  {
+   "title": "योगी का तीन करोड़ महिलाओं को 20 हज़ार रुपये देने का वादा, यूपी के ख़ज़ाने पर कितना बढ़ेगा बोझ?",
+   "link": "https://www.bbc.com/hindi/articles/ck98728j7jv2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2026-12-12T19:58+09:00"
+  },
+  {
+   "title": "यमन के अदन में तीन धमाके, हूती विद्रोहियों पर लगे आरोप",
+   "link": "https://www.bbc.co.uk/hindi/live/cknv4nq6708nt?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": null
+  },
+  {
+   "title": "भारत की 5 हजार साल पुरानी कहानी, दुनिया के इस सबसे बड़े म्यूज़ियम में कैसे दिखाई जाएगी?",
+   "link": "https://www.bbc.com/hindi/articles/cr0qjv7q55yzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2026-12-12T23:22+09:00"
+  },
+  {
+   "title": "भारत-कनाडा: रिश्तों का रीसेट या कूटनीतिक मजबूरी?- द लेंस",
+   "link": "https://www.bbc.com/hindi/watch/cqj6l3xdkx09o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2026-12-12T21:12+09:00"
   },
   {
    "title": "एक कार, कई दावेदार और बदलते नियम: मुज़फ़्फ़रपुर के 'टच द कार चैलेंज' की पूरी कहानी",
@@ -138,38 +170,6 @@
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
    "date": "2026-12-12T17:21+09:00"
-  },
-  {
-   "title": "माली की सेना का दावा, तीन दिनों की कार्रवाई में 40 चरमपंथी मारे गए",
-   "link": "https://www.bbc.co.uk/hindi/live/cknv4nq6708nt?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": null
-  },
-  {
-   "title": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
-   "link": "https://www.bbc.com/hindi/articles/cmy0x7ylpdelo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-12T15:54+09:00"
-  },
-  {
-   "title": "सक़लैन मुश्ताक़: 150 रुपये महीने में ट्यूशन पढ़ाने वाले क्रिकेटर ने कैसे ईजाद किया 'दूसरा'?",
-   "link": "https://www.bbc.com/hindi/articles/cm9d72znj5nzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-12T13:05+09:00"
-  },
-  {
-   "title": "किलर साइकेट्रिस्ट जो अपनी बेटी के कपड़े पहन जेल से फ़रार हो गई",
-   "link": "https://www.bbc.com/hindi/articles/c6kgd4rx28ndo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-12T15:48+09:00"
   }
  ]
 }
