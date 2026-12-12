@@ -353,5 +353,51 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 8, date: "2026-12-15",
+    title: { ja: "よろしく おねがいします", en: "Nice to meet you!", hi: "योरोशिकु ओनेगाई शिमास" },
+    key: { ja: "よろしく おねがいします", ro: "yoroshiku onegai shimasu", en: "Nice to meet you / I look forward to working with you", hi: "आपसे मिलकर खुशी हुई / साथ काम करने के लिए उत्सुक हूँ" },
+    point: {
+      ja: "はじめての しごとの ひや、じこしょうかいの さいごに 言います。「〇〇です。よろしく おねがいします」と 言って、かるく おじぎを します。メールの さいごにも つかいます。",
+      en: "Say it at the end of a self-introduction, for example on your first day at work: \"I'm ___. Yoroshiku onegai shimasu.\" Bow lightly as you say it. It's also used at the end of emails.",
+      hi: "काम के पहले दिन या अपना परिचय देते समय अंत में यह कहते हैं: \"मैं ___ हूँ। योरोशिकु ओनेगाई शिमास।\" कहते समय हल्का-सा झुकें। ईमेल के अंत में भी इसका इस्तेमाल होता है।"
+    },
+    words: [
+      ["しごと", "shigoto", "work / job", "काम"],
+      ["じこしょうかい", "jikoshōkai", "self-introduction", "अपना परिचय"],
+      ["おじぎ", "ojigi", "bow", "झुककर अभिवादन"]
+    ],
+    panels: [
+      {
+        bg: "street",
+        chars: [{ who: "arjun", x: 90, face: "r", pose: "think", mood: "sweat", mark: "💦" }, { who: "ninja", x: 230, face: "l", pose: "stand", mood: "normal" }],
+        fx: [{ t: "smoke", x: 262, y: 200 }],
+        say: [{ to: 0, x: 95, y: 46, ja: "あしたから\nしごと！\nドキドキ…", ro: "Ashita kara shigoto! Dokidoki...", en: "Work starts tomorrow! So nervous...", hi: "कल से काम शुरू! बहुत घबराहट हो रही है…", maxEm: 6 }]
+      },
+      {
+        bg: "street",
+        fx: [{ t: "sparkle", x: 265, y: 60 }],
+        chars: [{ who: "arjun", x: 80, face: "r", mood: "surprised", mark: "?" }, { who: "ninja", x: 220, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 170, y: 36, ja: "さいごに\n「よろしく\nおねがいします」！", ro: "Saigo ni \"yoroshiku onegai shimasu\"!", en: "End your self-intro with \"Yoroshiku onegai shimasu\"!", hi: "अपने परिचय के अंत में \"योरोशिकु ओनेगाई शिमास\" कहो!", maxEm: 10 }]
+      },
+      {
+        bg: "japan",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "bow", mood: "happy" }, { who: "priya", x: 240, face: "l", pose: "point", mood: "happy" }],
+        say: [
+          { to: 1, x: 250, y: 40, ja: "おじぎ\nしてね。", ro: "Ojigi shite ne.", en: "Bow as you say it.", hi: "झुककर कहना।", maxEm: 5 },
+          { to: 0, x: 105, y: 44, ja: "アルジュンです。\nよろしく\nおねがいします！", ro: "Arujun desu. Yoroshiku onegai shimasu!", en: "I'm Arjun. Nice to meet you!", hi: "मैं अर्जुन हूँ। आपसे मिलकर खुशी हुई!", maxEm: 8 }
+        ]
+      },
+      {
+        bg: "japan",
+        chars: [{ who: "arjun", x: 92, face: "r", pose: "bow", mood: "dizzy" }, { who: "ninja", x: 212, face: "l", pose: "bow", mood: "dizzy" }],
+        sfx: [{ text: "ゴツン！", x: 165, y: 98, size: 24, rot: -8 }],
+        say: [
+          { to: 0, x: 78, y: 48, ja: "よろしく\nおねがい\nします！", ro: "Yoroshiku onegai shimasu!", en: "Nice to meet you!", hi: "आपसे मिलकर खुशी हुई!", shout: true, maxEm: 6 },
+          { to: 1, x: 228, y: 44, ja: "おじぎ\nふかすぎ…", ro: "Ojigi fukasugi...", en: "Your bow is too deep...", hi: "इतना ज़्यादा मत झुको…", maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
