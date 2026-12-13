@@ -399,5 +399,56 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 9, date: "2026-12-16",
+    title: { ja: "コンビニで だいじょうぶです", en: "Daijōbu desu at the konbini", hi: "कोनबिनी में दाइजोबु देस" },
+    key: { ja: "だいじょうぶです", ro: "daijōbu desu", en: "I'm fine / No, thank you (I don't need it)", hi: "मैं ठीक हूँ / नहीं, धन्यवाद (ज़रूरत नहीं)" },
+    point: {
+      ja: "「だいじょうぶです」は「いりません」を ていねいに いう ことばです。コンビニで「ふくろ いりますか？」と きかれたら、いらない ときは「だいじょうぶです」。「だいじょうぶ？」は「げんき？ けがは ない？」と いう いみにも なります。",
+      en: "\"Daijōbu desu\" is a polite way to say \"I don't need it.\" When a convenience-store clerk asks \"Fukuro irimasu ka?\" (Do you need a bag?), answer \"Daijōbu desu\" if you don't. \"Daijōbu?\" also means \"Are you OK?\"",
+      hi: "\"दाइजोबु देस\" का मतलब है विनम्रता से \"मुझे ज़रूरत नहीं\" कहना। कोनबिनी (सुविधा स्टोर) में जब पूछा जाए \"फ़ुकुरो इरिमास का?\" (थैली चाहिए?), और ज़रूरत न हो, तो \"दाइजोबु देस\" कहिए। \"दाइजोबु?\" का मतलब \"तुम ठीक हो?\" भी होता है।"
+    },
+    words: [
+      ["ふくろ", "fukuro", "bag", "थैली"],
+      ["いります", "irimasu", "need", "चाहिए"],
+      ["いりません", "irimasen", "don't need", "नहीं चाहिए"]
+    ],
+    panels: [
+      {
+        bg: "japan",
+        fx: [{ t: "sign", x: 150, y: 28, text: "コンビニ", w: 96 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "hold", mood: "surprised" }, { who: "priya", x: 232, face: "l", pose: "point", mood: "happy" }],
+        say: [
+          { to: 1, x: 236, y: 72, ja: "ふくろ\nいりますか？", ro: "Fukuro irimasu ka?", en: "Do you need a bag?", hi: "थैली चाहिए?", maxEm: 6 },
+          { to: 0, x: 66, y: 72, ja: "ふくろ…？", ro: "Fukuro...?", en: "Fuku... ro?", hi: "फ़ुकुरो…?", think: true, maxEm: 5 }
+        ]
+      },
+      {
+        bg: "japan",
+        fx: [{ t: "smoke", x: 228, y: 200 }, { t: "sparkle", x: 268, y: 60 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "hold", mood: "surprised" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 175, y: 40, ja: "いらない ときは\n「だいじょうぶです」！", ro: "Iranai toki wa \"daijōbu desu\"!", en: "If you don't need one, say \"Daijōbu desu\"!", hi: "ज़रूरत न हो तो \"दाइजोबु देस\" कहो!", maxEm: 10 }]
+      },
+      {
+        bg: "japan",
+        fx: [{ t: "cup", x: 120, y: 120 }, { t: "cup", x: 132, y: 104 }, { t: "cup", x: 112, y: 96 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "cheer", mood: "excited", mark: "♪" }, { who: "priya", x: 236, face: "l", pose: "bow", mood: "happy" }],
+        say: [
+          { to: 0, x: 82, y: 40, ja: "だいじょうぶ\nです！", ro: "Daijōbu desu!", en: "No thanks, I'm fine!", hi: "नहीं, धन्यवाद, ठीक है!", maxEm: 6 },
+          { to: 1, x: 238, y: 46, ja: "はーい、\nどうぞ。", ro: "Hāi, dōzo.", en: "Okay, here you go.", hi: "ठीक है, लीजिए।", maxEm: 5 }
+        ]
+      },
+      {
+        bg: "street",
+        fx: [{ t: "cup", x: 40, y: 192 }, { t: "cup", x: 130, y: 196 }, { t: "cup", x: 150, y: 176 }, { t: "lines" }],
+        chars: [{ who: "arjun", x: 88, face: "r", pose: "shock", mood: "dizzy", mark: "💦" }, { who: "ninja", x: 248, face: "l", pose: "stand", mood: "surprised", s: 0.85 }],
+        sfx: [{ text: "ドサドサッ", x: 100, y: 205, size: 20, rot: -6 }],
+        say: [
+          { to: 1, x: 246, y: 74, ja: "え！\nだいじょうぶ？", ro: "E! Daijōbu?", en: "Whoa! Are you OK?", hi: "अरे! तुम ठीक हो?", maxEm: 7 },
+          { to: 0, x: 84, y: 42, ja: "だいじょうぶ\nじゃない〜！", ro: "Daijōbu ja nai~!", en: "I'm NOT okay~!", hi: "बिल्कुल ठीक नहीं~!", shout: true, maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
