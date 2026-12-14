@@ -450,5 +450,52 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 10, date: "2026-12-17",
+    title: { ja: "トイレは どこですか？", en: "Where is the toilet?", hi: "टॉयलेट कहाँ है?" },
+    key: { ja: "〜は どこですか", ro: "~ wa doko desu ka", en: "Where is ~?", hi: "~ कहाँ है?" },
+    point: {
+      ja: "さがしている ものの あとに「は どこですか」を つけます。「トイレは どこですか」「えきは どこですか」。さいしょに「すみません」と 言うと もっと ていねいです。こたえの「あそこ」「こちら」も おぼえましょう。",
+      en: "Put the place you are looking for before \"wa doko desu ka\": \"Toire wa doko desu ka?\" (Where is the toilet?), \"Eki wa doko desu ka?\" (Where is the station?). Start with \"Sumimasen\" to be more polite. Also learn the answers \"asoko\" (over there) and \"kochira\" (this way).",
+      hi: "जो जगह ढूँढ रहे हैं, उसके बाद \"वा दोको देस का\" लगाइए: \"तोइरे वा दोको देस का?\" (टॉयलेट कहाँ है?), \"एकी वा दोको देस का?\" (स्टेशन कहाँ है?)। पहले \"सुमिमासेन\" कहें तो और विनम्र लगता है। जवाब में आने वाले शब्द \"असोको\" (वहाँ) और \"कोचिरा\" (इस तरफ़) भी याद कर लीजिए।"
+    },
+    words: [
+      ["どこ", "doko", "where", "कहाँ"],
+      ["あそこ", "asoko", "over there", "वहाँ"],
+      ["そうじちゅう", "sōji-chū", "being cleaned", "सफ़ाई चल रही है"]
+    ],
+    panels: [
+      {
+        bg: "station",
+        chars: [{ who: "arjun", x: 85, face: "r", pose: "shock", mood: "sweat", mark: "💦" }, { who: "ninja", x: 230, face: "l", pose: "stand", mood: "surprised" }],
+        sfx: [{ text: "モジモジ", x: 70, y: 205, size: 18, rot: -6 }],
+        say: [{ to: 0, x: 92, y: 40, ja: "トイレに\nいきたい！\nでも どこ…？", ro: "Toire ni ikitai! Demo doko...?", en: "I need the toilet! But where...?", hi: "मुझे टॉयलेट जाना है! पर कहाँ…?", maxEm: 7 }]
+      },
+      {
+        bg: "station",
+        fx: [{ t: "sparkle", x: 268, y: 60 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "stand", mood: "sweat", mark: "?" }, { who: "ninja", x: 222, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 188, y: 38, ja: "「トイレは\nどこですか？」\nって きこう！", ro: "\"Toire wa doko desu ka?\" tte kikō!", en: "Ask \"Toire wa doko desu ka?\"!", hi: "पूछो: \"तोइरे वा दोको देस का?\"", maxEm: 9 }]
+      },
+      {
+        bg: "station",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "bow", mood: "sweat" }, { who: "uncle", x: 225, face: "l", pose: "point", mood: "happy" }],
+        say: [
+          { to: 0, x: 88, y: 38, ja: "すみません、\nトイレは\nどこですか？", ro: "Sumimasen, toire wa doko desu ka?", en: "Excuse me, where is the toilet?", hi: "माफ़ कीजिए, टॉयलेट कहाँ है?", maxEm: 7 },
+          { to: 1, x: 240, y: 44, ja: "あそこ\nですよ。", ro: "Asoko desu yo.", en: "It's over there.", hi: "वहाँ है।", maxEm: 5 }
+        ]
+      },
+      {
+        bg: "japan",
+        fx: [{ t: "sign", x: 226, y: 28, text: "そうじちゅう", w: 110 }, { t: "lines" }],
+        chars: [{ who: "arjun", x: 82, face: "r", pose: "shock", mood: "dizzy", mark: "💦" }, { who: "uncle", x: 232, face: "l", pose: "bow", mood: "sweat", s: 0.9 }],
+        sfx: [{ text: "ガーン！", x: 150, y: 205, size: 22, rot: -8 }],
+        say: [
+          { to: 1, x: 240, y: 92, ja: "いま\nそうじ\nちゅう…", ro: "Ima sōji-chū...", en: "We're cleaning it now...", hi: "अभी सफ़ाई चल रही है…", maxEm: 6 },
+          { to: 0, x: 82, y: 50, ja: "つぎの\nトイレは\nどこ〜！？", ro: "Tsugi no toire wa doko~!?", en: "Where's the NEXT toilet~!?", hi: "अगला टॉयलेट कहाँ है~!?", shout: true, maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
