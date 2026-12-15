@@ -497,5 +497,54 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 11, date: "2026-12-18",
+    title: { ja: "おつかれさまです", en: "Otsukaresama desu", hi: "ओत्सुकारेसामा देस" },
+    key: { ja: "おつかれさまです", ro: "otsukaresama desu", en: "Thanks for your hard work (greeting at work)", hi: "आपकी मेहनत के लिए शुक्रिया (काम पर अभिवादन)" },
+    point: {
+      ja: "「おつかれさまです」は しごとの あいさつです。「つかれましたか？」と きいて いるのでは ありません。しごとの あと、ろうかで あった とき、メールの さいしょにも つかいます。うえの ひとにも つかえます。",
+      en: "\"Otsukaresama desu\" is a greeting at work. It does not ask \"Are you tired?\" Use it after work, when you pass a coworker in the hallway, and even at the start of an email. It is fine to say it to your boss too.",
+      hi: "\"ओत्सुकारेसामा देस\" काम की जगह का अभिवादन है। इसका मतलब \"क्या तुम थक गए?\" पूछना नहीं है। काम के बाद, गलियारे में किसी सहकर्मी से मिलने पर, और ईमेल की शुरुआत में भी इसे बोलते हैं। अपने बॉस से भी कह सकते हैं।"
+    },
+    words: [
+      ["しごと", "shigoto", "work / job", "काम"],
+      ["つかれた", "tsukareta", "tired", "थक गया"],
+      ["ねる", "neru", "to sleep", "सोना"]
+    ],
+    panels: [
+      {
+        bg: "street",
+        chars: [{ who: "uncle", x: 225, face: "l", pose: "bow", mood: "happy" }, { who: "arjun", x: 80, face: "r", pose: "stand", mood: "surprised", mark: "?" }],
+        say: [
+          { to: 0, x: 232, y: 44, ja: "おつかれさま\nです！", ro: "Otsukaresama desu!", en: "Otsukaresama desu!", hi: "ओत्सुकारेसामा देस!", maxEm: 6 },
+          { to: 1, x: 76, y: 44, ja: "つかれて\nないよ…？", ro: "Tsukarete nai yo...?", en: "But I'm not tired...?", hi: "पर मैं थका नहीं हूँ…?", think: true, maxEm: 5 }
+        ]
+      },
+      {
+        bg: "street",
+        fx: [{ t: "smoke", x: 228, y: 200 }, { t: "sparkle", x: 268, y: 60 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "stand", mood: "surprised" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 178, y: 40, ja: "それは しごとの\nあいさつ だよ！", ro: "Sore wa shigoto no aisatsu da yo!", en: "That's a greeting at work!", hi: "यह काम का अभिवादन है!", maxEm: 9 }]
+      },
+      {
+        bg: "street",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "bow", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "bow", mood: "happy" }],
+        say: [
+          { to: 0, x: 84, y: 40, ja: "おつかれさま\nでした！", ro: "Otsukaresama deshita!", en: "Thanks for today's work!", hi: "आज की मेहनत के लिए शुक्रिया!", maxEm: 6 },
+          { to: 1, x: 236, y: 46, ja: "おつかれ\nさま！", ro: "Otsukaresama!", en: "Good work!", hi: "शाबाश!", maxEm: 5 }
+        ]
+      },
+      {
+        bg: "park",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "arjun", x: 70, face: "r", pose: "bow", mood: "excited", mark: "♪" }, { who: "cow", x: 200, face: "l", pose: "stand", mood: "happy", s: 0.85 }, { who: "ninja", x: 272, face: "l", pose: "stand", mood: "sweat", s: 0.75 }],
+        sfx: [{ text: "Zzz", x: 196, y: 98, size: 18, rot: -8, color: "#2e86c1" }],
+        say: [
+          { to: 0, x: 84, y: 38, ja: "モーさんも\nおつかれさま\nです！", ro: "Mō-san mo otsukaresama desu!", en: "Good work today, Mo-san!", hi: "मो-सान, आपकी मेहनत के लिए शुक्रिया!", maxEm: 6 },
+          { to: 2, x: 234, y: 40, ja: "きょうは\nずっと\nねてた だけ…", ro: "Kyō wa zutto neteta dake...", en: "Mo-san just slept all day...", hi: "मो-सान तो आज बस सोती रही…", maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
