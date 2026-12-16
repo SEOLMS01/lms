@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16T07:22+09:00",
+ "updated": "2026-12-16T18:59+09:00",
  "japan": [
+  {
+   "title": "バーナム英首相、ウクライナめぐる英の対ロ政策は不変と主張 「戦略的敗北」発言が国内で物議",
+   "link": "https://www.bbc.com/japanese/articles/cvde18gde97xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-16T11:28+09:00"
+  },
+  {
+   "title": "米ロ首脳の「友情」が戦争終結の妨げと……駐米英大使の文書流出、首相官邸が調査",
+   "link": "https://www.bbc.com/japanese/articles/c60qjk5q9w33o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-16T14:05+09:00"
+  },
+  {
+   "title": "独極右AfD、ザクセン・アンハルト州で「再移住」事務所の開設を計画",
+   "link": "https://www.bbc.com/japanese/articles/c68x0zyyjegyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-16T15:46+09:00"
+  },
   {
    "title": "プーチン氏、ウクライナでの戦争は侵攻ではないとG20サミットで主張 バーナム氏は「殺りくをやめる」よう要求",
    "link": "https://www.bbc.com/japanese/articles/cwn83m3r27jdo?at_medium=RSS&at_campaign=rss",
@@ -26,30 +50,6 @@
    "date": "2026-12-15T14:37+09:00"
   },
   {
-   "title": "バーナム英首相「プーチン氏にしかできないことを求める」 G20サミット初日",
-   "link": "https://www.bbc.com/japanese/watch/cqe9ke9xmkdzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-15T12:20+09:00"
-  },
-  {
-   "title": "バーナム英首相、G20サミットでプーチン氏を非難すると リモートで参加なら",
-   "link": "https://www.bbc.com/japanese/articles/cwn704d8012yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-14T13:12+09:00"
-  },
-  {
-   "title": "中国北西部でM5.8の地震、少なくとも61人死亡＝国営メディア",
-   "link": "https://www.bbc.com/japanese/articles/cm0ev39gglzvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-14T16:20+09:00"
-  },
-  {
    "title": "Japan crime boss sentenced to death for directing 'Luffy' robberies while detained",
    "link": "https://www.bbc.co.uk/news/articles/cqx2xzx1lx9ro?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -68,12 +68,28 @@
  ],
  "india": [
   {
-   "title": "US signs trade deals with Vietnam and India at G20",
-   "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+   "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+   "link": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "lang": "en",
    "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-15T13:05+09:00"
+   "date": "2026-12-16T09:42+09:00"
+  },
+  {
+   "title": "Watch: Massive search operation after mine explosion in West Bengal",
+   "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-15T20:15+09:00"
+  },
+  {
+   "title": "PSL's big-money offers have 'rocked foundations' - Fleming",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-15T21:06+09:00"
   },
   {
    "title": "Top court asks for Air India crash report to be submitted confidentially",
@@ -84,12 +100,12 @@
    "date": "2026-12-15T20:29+09:00"
   },
   {
-   "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-   "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+   "title": "Should India's bank customers be worried about their money?",
+   "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "lang": "en",
    "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-15T16:53+09:00"
+   "date": "2026-12-14T08:34+09:00"
   },
   {
    "title": "How India became the world's 'protest capital'",
@@ -100,68 +116,52 @@
    "date": "2026-12-15T09:31+09:00"
   },
   {
-   "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-14T16:54+09:00"
-  },
-  {
-   "title": "Should India's bank customers be worried about their money?",
-   "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-14T08:34+09:00"
-  },
-  {
-   "title": "अमेरिका और भारत की ट्रेड डील में बातें साफ़ क्यों नहीं हैं?",
-   "link": "https://www.bbc.com/hindi/articles/c8vg2xd0q4kro?at_medium=RSS&at_campaign=rss",
+   "title": "कोयला खदानों से निकलने वाली मीथेन गैस क्या है, और यह कितनी ख़तरनाक है? जानिए हर ज़रूरी सवाल का जवाब",
+   "link": "https://www.bbc.com/hindi/articles/cv5y1nw5r34do?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-15T23:20+09:00"
+   "date": "2026-12-16T17:14+09:00"
   },
   {
-   "title": "छत्तीसगढ़ विधानसभा में कार्यवाही के बीच सुरक्षाकर्मियों को धक्का देकर घुसे प्रदर्शनकारी, सामने आईं तस्वीरें",
-   "link": "https://www.bbc.com/hindi/articles/ck4gn17nx69eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-15T21:53+09:00"
-  },
-  {
-   "title": "जी20 समिट: रूस पर ट्रंप के बयान से असहमति जताते हुए ब्रिटेन क्या बोला?",
-   "link": "https://www.bbc.co.uk/hindi/live/c820q7q7z0kpt?at_medium=RSS&at_campaign=rss",
+   "title": "सऊदी अरब का दावा- 'हूती विद्रोहियों की क्रूज़ मिसाइल गिराई'",
+   "link": "https://www.bbc.co.uk/hindi/live/cv702p96l466t?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
    "date": null
   },
   {
-   "title": "पश्चिम बंगाल: ज़हरीली गैस और दमघोंटू हालात के बीच 40 घंटे से खदान में फंसे 57 मज़दूर",
-   "link": "https://www.bbc.com/hindi/articles/cx30ged37p79o?at_medium=RSS&at_campaign=rss",
+   "title": "क्या पाकिस्तान सुपर लीग IPL की बादशाहत को चुनौती दे पाएगी?",
+   "link": "https://www.bbc.com/hindi/articles/cqx2x8d74pr2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-15T21:29+09:00"
+   "date": "2026-12-16T16:21+09:00"
   },
   {
-   "title": "ट्रेन की रफ़्तार से बिजली बनाने की हो रही है कोशिश",
-   "link": "https://www.bbc.com/hindi/watch/crq5vngpnxzno?at_medium=RSS&at_campaign=rss",
+   "title": "मथीशा पथिराना: आईपीएल के इतिहास में सबसे महंगे बिकने वाले खिलाड़ी कौन हैं?",
+   "link": "https://www.bbc.com/hindi/articles/c63egl0dyk75o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-15T21:33+09:00"
+   "date": "2026-12-16T16:47+09:00"
   },
   {
-   "title": "'ऐसा किसी के साथ भी हो सकता है': पत्नी को बेहोश कर बार-बार करता रहा रेप, अनजान लोगों को भी शाम‍िल क‍िया",
-   "link": "https://www.bbc.com/hindi/articles/cmn50dpvlrl3o?at_medium=RSS&at_campaign=rss",
+   "title": "व‍िनेश फोगाट को ट्रायल में लगा झटका, अदालत के दख़ल के बाद मिला था मौक़ा, क्‍या है पूरा विवाद",
+   "link": "https://www.bbc.com/hindi/articles/cmp86glp9w1jo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-15T20:01+09:00"
+   "date": "2026-12-16T13:47+09:00"
+  },
+  {
+   "title": "कानपुर के अखरी गाँव के अनिरुद्ध पांडे कैसे बने प्रेमानंद, परिवार और गाँव वालों ने क्या बताया- ग्राउंड रिपोर्ट",
+   "link": "https://www.bbc.com/hindi/articles/cvde10y5l71do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2026-12-16T10:20+09:00"
   }
  ]
 }
