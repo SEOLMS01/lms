@@ -546,5 +546,54 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 12, date: "2026-12-19",
+    title: { ja: "ちょっと まって ください", en: "Wait a moment, please!", hi: "चोत्तो मात्ते कुदासाई" },
+    key: { ja: "ちょっと まって ください", ro: "chotto matte kudasai", en: "Please wait a moment", hi: "कृपया एक मिनट रुकिए" },
+    point: {
+      ja: "「ちょっと まって ください」は ていねいな 言い方です。友だちには「ちょっと まって！」で OK。おみせや しごとでは「しょうしょう おまち ください」という もっと ていねいな 言い方も よく 聞きます。",
+      en: "\"Chotto matte kudasai\" is the polite way to ask someone to wait. With friends, \"Chotto matte!\" is fine. In shops and at work you will also often hear the very polite \"Shōshō omachi kudasai\".",
+      hi: "\"चोत्तो मात्ते कुदासाई\" किसी से रुकने को कहने का विनम्र तरीका है। दोस्तों से सिर्फ़ \"चोत्तो मात्ते!\" कहना ठीक है। दुकानों और काम पर आप और भी विनम्र \"शोशो ओमाचि कुदासाई\" भी अक्सर सुनेंगे।"
+    },
+    words: [
+      ["まつ", "matsu", "to wait", "इंतज़ार करना"],
+      ["はやい", "hayai", "fast", "तेज़"],
+      ["おかね", "okane", "money", "पैसे"]
+    ],
+    panels: [
+      {
+        bg: "street",
+        fx: [{ t: "speed" }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "run", mood: "sweat" }, { who: "ninja", x: 250, face: "r", pose: "run", mood: "happy", s: 0.8 }],
+        say: [{ to: 0, x: 100, y: 46, ja: "ハヤテ、\nはやすぎ〜！", ro: "Hayate, hayasugi~!", en: "Hayate, you're too fast!", hi: "हयाते, तुम बहुत तेज़ हो!", shout: true, maxEm: 6 }]
+      },
+      {
+        bg: "street",
+        fx: [{ t: "smoke", x: 226, y: 200 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "stand", mood: "sweat", mark: "💦" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [
+          { to: 1, x: 200, y: 42, ja: "そんな ときは\n「ちょっと まって\nください」！", ro: "Sonna toki wa \"chotto matte kudasai\"!", en: "Then say \"Chotto matte kudasai!\"", hi: "ऐसे में कहो \"चोत्तो मात्ते कुदासाई!\"", maxEm: 9 }
+        ]
+      },
+      {
+        bg: "chai",
+        chars: [{ who: "arjun", x: 74, face: "r", pose: "think", mood: "sweat" }, { who: "uncle", x: 232, face: "l", pose: "hold", mood: "happy" }],
+        say: [
+          { to: 1, x: 232, y: 40, ja: "チャイ\nどうぞ！", ro: "Chai, dōzo!", en: "Here's your chai!", hi: "लीजिए, चाय!", maxEm: 5 },
+          { to: 0, x: 98, y: 36, ja: "ちょっと まって\nください！\nおかねが…", ro: "Chotto matte kudasai! Okane ga...", en: "One moment, please! My money...", hi: "एक मिनट रुकिए! मेरे पैसे…", maxEm: 8 }
+        ]
+      },
+      {
+        bg: "chai",
+        fx: [{ t: "cup", x: 150, y: 176, front: true }],
+        chars: [{ who: "arjun", x: 66, face: "r", pose: "shock", mood: "surprised", mark: "!" }, { who: "cow", x: 196, face: "l", pose: "stand", mood: "happy", s: 0.85 }, { who: "ninja", x: 276, face: "l", pose: "stand", mood: "sweat", s: 0.75 }],
+        sfx: [{ text: "ゴクゴク", x: 200, y: 104, size: 18, rot: -8, color: "#c0392b" }],
+        say: [
+          { to: 0, x: 82, y: 40, ja: "モーさん！\nまって〜！", ro: "Mō-san! Matte~!", en: "Mo-san! Wait!", hi: "मो-सान! रुको!", shout: true, maxEm: 6 },
+          { to: 2, x: 242, y: 40, ja: "もう\nのんじゃった…", ro: "Mō nonjatta...", en: "She already drank it...", hi: "वो तो पी भी चुकी…", maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
