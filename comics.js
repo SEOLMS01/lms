@@ -595,5 +595,54 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 13, date: "2026-12-20",
+    title: { ja: "わかりました！", en: "Wakarimashita! (Got it!)", hi: "वाकारिमाशिता!" },
+    key: { ja: "わかりました", ro: "wakarimashita", en: "I understand / Got it (polite)", hi: "मैं समझ गया / जी, ठीक है (विनम्र)" },
+    point: {
+      ja: "「わかりました」は「りかい しました」の いみです。しごとで なにか たのまれたら、こう こたえます。わからない ときは「わかりません。もう いちど おねがいします」と いいましょう。わからないのに「わかりました」と いうのは きけん！ おきゃくさんや うえの ひとには「かしこまりました」も つかいます。",
+      en: "\"Wakarimashita\" means \"I understand / Got it.\" Use it to answer when someone asks you to do something at work. If you don't understand, say \"Wakarimasen. Mō ichido onegai shimasu\" (I don't understand. Once more, please). Saying \"wakarimashita\" when you didn't understand is dangerous! With customers and bosses you will also hear the very polite \"Kashikomarimashita\".",
+      hi: "\"वाकारिमाशिता\" का मतलब है \"मैं समझ गया\"। काम पर कोई आपसे कुछ करने को कहे तो ऐसे जवाब दें। अगर समझ न आए तो कहें \"वाकारिमासेन। मो इचिदो ओनेगाई शिमास\" (समझ नहीं आया, कृपया एक बार फिर कहिए)। बिना समझे \"वाकारिमाशिता\" कहना ख़तरनाक है! ग्राहकों और बॉस से और भी विनम्र \"काशिकोमारिमाशिता\" भी बोला जाता है।"
+    },
+    words: [
+      ["わかる", "wakaru", "to understand", "समझना"],
+      ["あした", "ashita", "tomorrow", "कल (आने वाला)"],
+      ["〜じ", "~ji", "~ o'clock", "~ बजे"]
+    ],
+    panels: [
+      {
+        bg: "market",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "think", mood: "sweat", mark: "?" }, { who: "uncle", x: 228, face: "l", pose: "point", mood: "happy" }],
+        say: [
+          { to: 1, x: 232, y: 42, ja: "あした 8じに\nきてね！", ro: "Ashita hachi-ji ni kite ne!", en: "Come at 8 tomorrow!", hi: "कल 8 बजे आना!", maxEm: 7 },
+          { to: 0, x: 78, y: 46, ja: "8じ…？\nなんて\nいえば…", ro: "Hachi-ji...? Nante ieba...", en: "8...? What do I say...?", hi: "8 बजे…? अब क्या बोलूँ…?", think: true, maxEm: 6 }
+        ]
+      },
+      {
+        bg: "market",
+        fx: [{ t: "smoke", x: 226, y: 200 }, { t: "sparkle", x: 268, y: 60 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "stand", mood: "surprised" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 190, y: 42, ja: "わかったら\n「わかりました」\nだよ！", ro: "Wakattara \"wakarimashita\" da yo!", en: "Got it? Then say \"Wakarimashita!\"", hi: "समझ गए? तो कहो \"वाकारिमाशिता!\"", maxEm: 8 }]
+      },
+      {
+        bg: "market",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "bow", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "happy" }],
+        say: [
+          { to: 0, x: 88, y: 40, ja: "わかりました！\n8じ ですね！", ro: "Wakarimashita! Hachi-ji desu ne!", en: "Got it! 8 o'clock, right?", hi: "जी, समझ गया! 8 बजे, ठीक है?", maxEm: 7 },
+          { to: 1, x: 240, y: 46, ja: "そう！\nたのむよ！", ro: "Sō! Tanomu yo!", en: "Yes! Count on you!", hi: "हाँ! तुम पर भरोसा है!", maxEm: 5 }
+        ]
+      },
+      {
+        bg: "park",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "arjun", x: 70, face: "r", pose: "cheer", mood: "excited" }, { who: "cow", x: 200, face: "l", pose: "stand", mood: "happy", s: 0.85 }, { who: "ninja", x: 272, face: "l", pose: "stand", mood: "sweat", s: 0.75 }],
+        sfx: [{ text: "モ〜", x: 196, y: 100, size: 20, rot: -8, color: "#8e44ad" }],
+        say: [
+          { to: 0, x: 74, y: 40, ja: "はい！\nわかり\nました！", ro: "Hai! Wakarimashita!", en: "Yes! Got it!", hi: "जी! समझ गया!", maxEm: 7 },
+          { to: 2, x: 240, y: 40, ja: "なにが\nわかった\nの…？", ro: "Nani ga wakatta no...?", en: "Got WHAT, exactly...?", hi: "आख़िर समझा क्या…?", maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
