@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-18T06:44+09:00",
+ "updated": "2026-12-18T18:54+09:00",
  "japan": [
   {
-   "title": "独極右AfD、ザクセン・アンハルト州で「再移住」事務所の開設を計画",
-   "link": "https://www.bbc.com/japanese/articles/c68x0zyyjegyo?at_medium=RSS&at_campaign=rss",
+   "title": "バーナム氏、貴族院の廃止を10カ年計画で発表 王室は詳細について確約求める",
+   "link": "https://www.bbc.com/japanese/articles/cm2l55w4l1kjo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News Japan",
    "lang": "ja",
    "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-16T15:46+09:00"
+   "date": "2026-12-18T15:32+09:00"
+  },
+  {
+   "title": "【解説】 バーナム氏、10カ年計画を発表 どんな内容なのか",
+   "link": "https://www.bbc.com/japanese/articles/cqm2550n2555o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-18T15:49+09:00"
   },
   {
    "title": "モロッコ、初の駐イスラエル大使を任命 アイゼンコット首相のルーツ歓迎",
@@ -42,15 +50,23 @@
    "date": "2026-12-16T14:05+09:00"
   },
   {
-   "title": "6月のサイバー攻撃、「ほぼ確実」にロシアが関与と英首相 エネルギー部門が標的に",
-   "link": "https://www.bbc.com/japanese/articles/c52e897k3jpno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-15T16:12+09:00"
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia",
+   "date": "2026-12-18T17:12+09:00"
   }
  ],
  "india": [
+  {
+   "title": "India mine blast toll rises to 42 as search for missing workers continues",
+   "link": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-18T15:13+09:00"
+  },
   {
    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
@@ -60,7 +76,7 @@
    "date": "2026-12-17T15:22+09:00"
   },
   {
-   "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+   "title": "Two Indian sailors missing after fire breaks out on tanker off Djibouti's coast",
    "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "lang": "en",
@@ -92,60 +108,52 @@
    "date": "2026-12-16T09:42+09:00"
   },
   {
-   "title": "Watch: Massive search operation after mine explosion in West Bengal",
-   "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-15T20:15+09:00"
-  },
-  {
-   "title": "एपस्टीन फ़ाइल: ट्रंप को झटका, वीटो के ख़िलाफ़ 415 वोट, राष्ट्रपति के समर्थन में पड़े सिर्फ़ 5 वोट",
-   "link": "https://www.bbc.com/hindi/articles/c8lyddk6pz6go?at_medium=RSS&at_campaign=rss",
+   "title": "यूक्रेनी सैनिकों को ज़हर देने के लिए नाबालिग लड़कियों को कैसे जाल में फंसा रहा है रूस?",
+   "link": "https://www.bbc.com/hindi/articles/cj20qq9v759wo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-18T01:08+09:00"
+   "date": "2026-12-18T18:38+09:00"
   },
   {
-   "title": "एकता कपूर के दफ़्तर के बाहर फ़ायरिंग मामले में मुख्य शूटर समेत दो हिरासत में",
-   "link": "https://www.bbc.co.uk/hindi/live/c8zx99v4zzdxt?at_medium=RSS&at_campaign=rss",
+   "title": "मोहन भागवत बोले- हिंदू होने पर क्यों मांगें माफ़ी, गर्व से कहें- हम हिंदू हैं",
+   "link": "https://www.bbc.co.uk/hindi/live/cqdr11pj0473t?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
    "date": null
   },
   {
-   "title": "आसनसोल खदान हादसा: धनबाद के इन परिवारों के लोग लापता",
-   "link": "https://www.bbc.com/hindi/watch/c6pw44v5yxy1o?at_medium=RSS&at_campaign=rss",
+   "title": "आईपीएल छोड़कर पीएसएल जाने वालों पर सख़्त बीसीसीआई, पाकिस्तान में हो रही हैं ये बातें",
+   "link": "https://www.bbc.com/hindi/articles/cmdx1176d03vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-18T01:17+09:00"
+   "date": "2026-12-18T17:03+09:00"
   },
   {
-   "title": "जिन्ना विवाद पर राहुल गांधी का बीजेपी पर पलटवार- 'आडवाणी जी ने तो जिन्ना की कब्र पर हाथ जोड़े'",
-   "link": "https://www.bbc.com/hindi/articles/cme3ddjg1wvgo?at_medium=RSS&at_campaign=rss",
+   "title": "आसनसोल खदान हादसा: किसी को पिता तो किसी को पति का इंतज़ार",
+   "link": "https://www.bbc.com/hindi/articles/cq98xx7pnpgeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-17T23:07+09:00"
+   "date": "2026-12-18T14:28+09:00"
   },
   {
-   "title": "इन ख़तरनाक और ज़हरीले सांपों को हाथ से कैसे पकड़ लेता है ये शख़्स",
-   "link": "https://www.bbc.com/hindi/articles/cmglrrzdr97go?at_medium=RSS&at_campaign=rss",
+   "title": "तमिलनाडु: हाई कोर्ट ने दी राष्ट्रपति शासन लगाने की चेतावनी, क्या उसके पास है यह अधिकार है?",
+   "link": "https://www.bbc.com/hindi/articles/c98r77868g4xo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-18T00:05+09:00"
+   "date": "2026-12-18T13:10+09:00"
   },
   {
-   "title": "'कैसे भी हो, मेरे पापा को लाकर दे दीजिए', पश्चिम बंगाल की कोयला खदान में फंसे मज़दूरों के परिवारों का क्या है हाल",
-   "link": "https://www.bbc.com/hindi/articles/cwvg22d957k5o?at_medium=RSS&at_campaign=rss",
+   "title": "एपस्टीन फ़ाइल्स पर ट्रंप क्यों घिरे, विधेयक में क्या है और कब जारी होंगे नए दस्तावेज़?",
+   "link": "https://www.bbc.com/hindi/articles/cq074429lpkjo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-17T20:32+09:00"
+   "date": "2026-12-18T11:32+09:00"
   }
  ]
 }
