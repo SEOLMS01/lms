@@ -644,5 +644,55 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 14, date: "2026-12-21",
+    title: { ja: "これは からいですか？", en: "Is this spicy?", hi: "क्या यह तीखा है?" },
+    key: { ja: "これは からいですか", ro: "kore wa karai desu ka", en: "Is this spicy?", hi: "क्या यह तीखा है?" },
+    point: {
+      ja: "「からい」は「スパイシー」の いみです。たべる まえに「これは からいですか？」と きけます。からい ものが にがてな ときは「からく ない もの は ありますか？」。にほんの カレーには「あまくち・ちゅうから・からくち」が あります。インドの 人には「からくち」でも あまいかも！",
+      en: "\"Karai\" means \"spicy\". Before eating, you can ask \"Kore wa karai desu ka?\" (Is this spicy?). If you can't handle spicy food, ask \"Karakunai mono wa arimasu ka?\" (Do you have something not spicy?). Japanese curry comes in \"amakuchi\" (mild), \"chūkara\" (medium) and \"karakuchi\" (hot). For many Indians, even \"karakuchi\" may taste mild!",
+      hi: "\"कराई\" का मतलब है \"तीखा\"। खाने से पहले आप पूछ सकते हैं \"कोरे वा कराई देस का?\" (क्या यह तीखा है?)। अगर आपको तीखा पसंद नहीं, तो पूछें \"कराकुनाई मोनो वा अरिमास का?\" (कुछ ऐसा है जो तीखा न हो?)। जापानी करी तीन तरह की होती है: \"अमाकुचि\" (हल्की), \"चूकारा\" (मध्यम) और \"कराकुचि\" (तीखी)। बहुत से भारतीयों को \"कराकुचि\" भी हल्की लग सकती है!"
+    },
+    words: [
+      ["からい", "karai", "spicy", "तीखा"],
+      ["あまい", "amai", "sweet / mild", "मीठा / हल्का"],
+      ["みず", "mizu", "water", "पानी"]
+    ],
+    panels: [
+      {
+        bg: "home",
+        fx: [{ t: "steam", x: 262, y: 110 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "think", mood: "sweat", mark: "?" }, { who: "priya", x: 228, face: "l", pose: "hold", mood: "happy" }],
+        say: [
+          { to: 1, x: 232, y: 40, ja: "にほんの\nカレー\nどうぞ！", ro: "Nihon no karē, dōzo!", en: "Try Japanese curry!", hi: "लो, जापानी करी खाओ!", maxEm: 6 },
+          { to: 0, x: 80, y: 46, ja: "からい\nかな…？", ro: "Karai kana...?", en: "Is it spicy...?", hi: "तीखी होगी क्या…?", think: true, maxEm: 6 }
+        ]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "smoke", x: 226, y: 200 }, { t: "sparkle", x: 268, y: 60 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "stand", mood: "surprised" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 190, y: 42, ja: "そんな ときは\n「これは\nからいですか？」", ro: "Sonna toki wa \"Kore wa karai desu ka?\"", en: "Ask \"Kore wa karai desu ka?\"", hi: "तो पूछो \"कोरे वा कराई देस का?\"", maxEm: 9 }]
+      },
+      {
+        bg: "home",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "point", mood: "happy" }, { who: "priya", x: 228, face: "l", pose: "hold", mood: "excited" }],
+        say: [
+          { to: 0, x: 84, y: 40, ja: "これは\nからいですか？", ro: "Kore wa karai desu ka?", en: "Is this spicy?", hi: "क्या यह तीखी है?", maxEm: 7 },
+          { to: 1, x: 236, y: 42, ja: "うん！\nとっても\nからいよ！", ro: "Un! Tottemo karai yo!", en: "Yes! Super spicy!", hi: "हाँ! बहुत तीखी!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "lines" }, { t: "steam", x: 236, y: 96 }],
+        chars: [{ who: "arjun", x: 74, face: "r", pose: "cheer", mood: "excited" }, { who: "ninja", x: 236, face: "l", pose: "shock", mood: "dizzy", mark: "💦" }],
+        sfx: [{ text: "ヒ〜ッ!!", x: 170, y: 120, size: 20, rot: -10, color: "#c0392b" }],
+        say: [
+          { to: 0, x: 80, y: 40, ja: "ぜんぜん\nからくない！\nおかわり！", ro: "Zenzen karakunai! Okawari!", en: "Not spicy at all! More, please!", hi: "ज़रा भी तीखी नहीं! और दो!", maxEm: 7 },
+          { to: 1, x: 224, y: 40, ja: "からい〜！\nみず〜！", ro: "Karai~! Mizu~!", en: "Too spicy! Water!", hi: "बहुत तीखी! पानी!", shout: true, maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
