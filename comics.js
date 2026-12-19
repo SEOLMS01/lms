@@ -694,5 +694,57 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 15, date: "2026-12-22",
+    title: { ja: "よるでも おはようございます？", en: "Ohayō gozaimasu at night?", hi: "रात में भी ओहायो गोज़ाइमास?" },
+    key: { ja: "おはようございます", ro: "ohayō gozaimasu", en: "Good morning (also used at the start of a work shift)", hi: "सुप्रभात (काम की शिफ़्ट शुरू होने पर भी)" },
+    point: {
+      ja: "「おはようございます」は あさの あいさつです。でも にほんの しごとばでは、その日 はじめて あう とき、ひるでも よるでも「おはようございます」と いう ことが あります（よるの シフト、おみせ、テレビの しごとなど）。しごとが おわったら「おつかれさまです」。いえでは よる「こんばんは」「おやすみなさい」です。",
+      en: "\"Ohayō gozaimasu\" is the morning greeting. But at many Japanese workplaces, people say it when they first meet that day, even in the afternoon or at night (night shifts, shops, TV work, etc.). When work ends, say \"Otsukaresama desu\". At home in the evening, use \"Konbanwa\" (good evening) and \"Oyasumi nasai\" (good night).",
+      hi: "\"ओहायो गोज़ाइमास\" सुबह का अभिवादन है। लेकिन जापान में कई कामकाजी जगहों पर उस दिन पहली बार मिलने पर दोपहर या रात में भी यही कहा जाता है (रात की शिफ़्ट, दुकानें, टीवी का काम वगैरह)। काम ख़त्म होने पर कहें \"ओत्सुकारेसामा देस\"। घर पर शाम को \"कोनबानवा\" (शुभ संध्या) और सोते समय \"ओयासुमी नासाई\" (शुभ रात्रि) कहें।"
+    },
+    words: [
+      ["あさ", "asa", "morning", "सुबह"],
+      ["よる", "yoru", "night", "रात"],
+      ["シフト", "shifuto", "work shift", "शिफ़्ट"]
+    ],
+    panels: [
+      {
+        bg: "night",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "wave", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "wave", mood: "happy" }],
+        say: [
+          { to: 0, x: 86, y: 40, ja: "こんばんは！\nシフトに\nきました！", ro: "Konbanwa! Shifuto ni kimashita!", en: "Good evening! I'm here for my shift!", hi: "नमस्ते! शिफ़्ट के लिए आ गया!", maxEm: 7 },
+          { to: 1, x: 236, y: 44, ja: "おはよう！", ro: "Ohayō!", en: "Good morning!", hi: "गुड मॉर्निंग!", maxEm: 6 }
+        ]
+      },
+      {
+        bg: "night",
+        fx: [{ t: "smoke", x: 226, y: 200 }, { t: "sparkle", x: 268, y: 60 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "think", mood: "sweat", mark: "?" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [
+          { to: 0, x: 72, y: 40, ja: "よる\nなのに…？", ro: "Yoru na noni...?", en: "But it's night...?", hi: "पर रात है ना…?", think: true, maxEm: 5 },
+          { to: 1, x: 206, y: 42, ja: "しごとの\nはじめは\n「おはよう\nございます」！", ro: "Shigoto no hajime wa \"ohayō gozaimasu\"!", en: "Start of work? Say \"Ohayō gozaimasu\"!", hi: "काम की शुरुआत में कहो \"ओहायो गोज़ाइमास\"!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "night",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "bow", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "excited" }],
+        say: [
+          { to: 0, x: 88, y: 40, ja: "おはよう\nございます！", ro: "Ohayō gozaimasu!", en: "Good morning!", hi: "ओहायो गोज़ाइमास!", maxEm: 7 },
+          { to: 1, x: 236, y: 44, ja: "いいね！\nきょうも\nよろしく！", ro: "Ii ne! Kyō mo yoroshiku!", en: "Great! Let's work hard today!", hi: "बढ़िया! आज भी अच्छे से काम करना!", maxEm: 6 }
+        ]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "arjun", x: 70, face: "r", pose: "cheer", mood: "excited" }, { who: "priya", x: 196, face: "l", pose: "stand", mood: "sweat" }, { who: "cow", x: 268, face: "l", pose: "stand", mood: "normal", s: 0.7 }],
+        sfx: [{ text: "Zzz…", x: 268, y: 112, size: 18, rot: -8, color: "#5b6abf" }],
+        say: [
+          { to: 0, x: 76, y: 40, ja: "おはよう\nございます！", ro: "Ohayō gozaimasu!", en: "Good morning!", hi: "ओहायो गोज़ाइमास!", maxEm: 7 },
+          { to: 1, x: 220, y: 38, ja: "いまから\nねるの！\nおやすみ！", ro: "Ima kara neru no! Oyasumi!", en: "Going to bed! Good night!", hi: "मैं सोने जा रही हूँ! शुभ रात्रि!", shout: true, maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
