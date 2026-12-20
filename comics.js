@@ -746,5 +746,53 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 16, date: "2026-12-23",
+    title: { ja: "すみません、おくれます", en: "Sorry, I'll be late", hi: "माफ़ कीजिए, देर हो जाएगी" },
+    key: { ja: "すみません、おくれます", ro: "sumimasen, okuremasu", en: "Sorry, I'll be late", hi: "माफ़ कीजिए, मुझे देर हो जाएगी" },
+    point: {
+      ja: "「おくれます」は「じかんに まにあいません」の いみです。しごとや やくそくに おくれそうな ときは、はじまる まえに でんわか メッセージで「すみません、10ぷん おくれます」と つたえましょう。にほんでは じかんを まもる ことが とても だいじです。でんしゃが おくれた ときは、えきで「ちえん しょうめいしょ」（おくれた しょうめい）が もらえます。",
+      en: "\"Okuremasu\" means \"I'll be late\". If you might be late for work or an appointment, call or message before it starts: \"Sumimasen, juppun okuremasu\" (Sorry, I'll be 10 minutes late). Being on time is very important in Japan. When a train is delayed, stations give out a \"chien shōmeisho\" (delay certificate) you can show at work.",
+      hi: "\"ओकुरेमास\" का मतलब है \"मुझे देर हो जाएगी\"। अगर काम या मुलाक़ात पर देर होने वाली हो, तो शुरू होने से पहले फ़ोन या मैसेज करके बताएँ: \"सुमिमासेन, जुप्पुन ओकुरेमास\" (माफ़ कीजिए, मैं 10 मिनट देर से आऊँगा)। जापान में समय पर पहुँचना बहुत ज़रूरी है। ट्रेन लेट होने पर स्टेशन से \"चिएन शोमेइशो\" (देरी का प्रमाणपत्र) मिलता है, जिसे आप काम पर दिखा सकते हैं।"
+    },
+    words: [
+      ["おくれます", "okuremasu", "I'll be late", "देर हो जाएगी"],
+      ["でんしゃ", "densha", "train", "ट्रेन"],
+      ["でんわ", "denwa", "phone call", "फ़ोन"]
+    ],
+    panels: [
+      {
+        bg: "station",
+        chars: [{ who: "arjun", x: 76, face: "r", pose: "shock", mood: "sweat", mark: "!?" }],
+        sfx: [{ text: "ストップ…", x: 236, y: 150, size: 18, rot: -8, color: "#5b6abf" }],
+        say: [{ to: 0, x: 206, y: 46, ja: "でんしゃが\nとまった！\nちこくだ〜！", ro: "Densha ga tomatta! Chikoku da~!", en: "The train stopped! I'll be late!", hi: "ट्रेन रुक गई! मुझे देर हो जाएगी!", shout: true, maxEm: 7 }]
+      },
+      {
+        bg: "station",
+        fx: [{ t: "smoke", x: 226, y: 200 }, { t: "sparkle", x: 268, y: 60 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "think", mood: "sweat", mark: "?" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 190, y: 44, ja: "すぐ でんわ！\n「すみません、\nおくれます」", ro: "Sugu denwa! \"Sumimasen, okuremasu\"", en: "Call now! Say \"Sumimasen, okuremasu\"!", hi: "अभी फ़ोन करो! कहो \"सुमिमासेन, ओकुरेमास\"!", maxEm: 8 }]
+      },
+      {
+        bg: "plain",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "bow", mood: "sweat" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "happy" }],
+        say: [
+          { to: 0, x: 82, y: 42, ja: "すみません、\n10ぷん\nおくれます！", ro: "Sumimasen, juppun okuremasu!", en: "Sorry, I'll be 10 minutes late!", hi: "माफ़ कीजिए, मैं 10 मिनट देर से आऊँगा!", maxEm: 7 },
+          { to: 1, x: 234, y: 44, ja: "わかった！\nきを つけて！", ro: "Wakatta! Ki o tsukete!", en: "Got it! Take care!", hi: "ठीक है! ध्यान से आना!", maxEm: 6 }
+        ]
+      },
+      {
+        bg: "japan",
+        fx: [{ t: "speed", x: 80, y: 170 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "run", mood: "excited" }, { who: "uncle", x: 232, face: "l", pose: "shock", mood: "surprised" }],
+        sfx: [{ text: "ダダダッ!!", x: 150, y: 128, size: 18, rot: -10, color: "#c0392b" }],
+        say: [
+          { to: 0, x: 78, y: 40, ja: "おくれて\nすみません！", ro: "Okurete sumimasen!", en: "Sorry I'm late!", hi: "देर के लिए माफ़ कीजिए!", shout: true, maxEm: 6 },
+          { to: 1, x: 228, y: 42, ja: "え？\nまだ 5ふん\nまえだよ！", ro: "E? Mada gofun mae da yo!", en: "Huh? You're 5 minutes early!", hi: "अरे? तुम तो 5 मिनट पहले आ गए!", maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
