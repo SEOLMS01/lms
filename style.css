@@ -254,3 +254,7 @@ svg.koma { display: block; width: 100%; height: auto; background: #fff; }
 .em-form label { display: block; font-weight: 700; margin: 10px 0 6px; }
 .em-msg { color: var(--ng); min-height: 1.4em; }
 .linkbtn { display: block; width: 100%; min-height: 44px; margin-top: 6px; padding: 8px; background: none; border: none; color: var(--red); font: inherit; font-size: .92rem; font-weight: 700; text-decoration: underline; cursor: pointer; }
+
+/* Administrator entrance */
+.admin-login { border-top: 6px solid #274838; }
+a.linkbtn { box-sizing: border-box; text-align: center; }

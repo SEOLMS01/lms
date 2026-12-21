@@ -38,6 +38,9 @@
       emSendFail: "メールを送れませんでした。しばらく待ってから再送してください。",
       emNotYet: "まだ確認できていません。メールのリンクを押してください。",
       emOther: "別のアカウントでログイン",
+      adLoginTitle: "管理者ログイン", adLoginLead: "管理者専用の入口です。会社から案内されたアカウントで登録・ログインしてください。",
+      adToRegister: "はじめての方：管理者アカウントを登録", adLearner: "受講者の方はこちら",
+      adNotTitle: "管理者として登録されていません", adNotLead: "{e} には管理画面を見る権限がありません。管理者の方は、担当者に権限の追加を依頼してください。",
       loginTitle: "ログイン", loginLead: "学習記録を保存するためにログインしてください。",
       loginGoogle: "Googleでログイン", demoNotice: "お試しモードです。記録はこの端末のブラウザだけに保存されます。",
       yourName: "お名前", namePh: "例：Raj Kumar", enter: "はじめる", nameRequired: "お名前を入力してください。",
@@ -107,6 +110,9 @@
       emSendFail: "Could not send the e-mail. Please wait and resend it.",
       emNotYet: "Not confirmed yet. Please open the link in the e-mail.",
       emOther: "Use another account",
+      adLoginTitle: "Administrator login", adLoginLead: "This entrance is for administrators only. Please register or log in with the account your company told you to use.",
+      adToRegister: "First time? Register an administrator account", adLearner: "Learners: go here",
+      adNotTitle: "Not registered as an administrator", adNotLead: "{e} does not have permission to view the admin page. If you are an administrator, please ask the person in charge to add your access.",
       loginTitle: "Log in", loginLead: "Please log in to save your progress.",
       loginGoogle: "Sign in with Google", demoNotice: "Demo mode: your progress is saved only in this browser.",
       yourName: "Your name", namePh: "e.g. Raj Kumar", enter: "Start", nameRequired: "Please enter your name.",
@@ -176,6 +182,9 @@
       emSendFail: "ईमेल नहीं भेजा जा सका। थोड़ी देर बाद फिर भेजें।",
       emNotYet: "अभी पुष्टि नहीं हुई है। ईमेल का लिंक खोलें।",
       emOther: "दूसरे खाते से लॉग इन करें",
+      adLoginTitle: "एडमिन लॉग इन", adLoginLead: "यह प्रवेश केवल एडमिन के लिए है। कंपनी द्वारा बताए गए खाते से रजिस्टर या लॉग इन करें।",
+      adToRegister: "पहली बार? एडमिन खाता रजिस्टर करें", adLearner: "छात्र यहाँ जाएँ",
+      adNotTitle: "एडमिन के रूप में पंजीकृत नहीं", adNotLead: "{e} को एडमिन पेज देखने की अनुमति नहीं है। अगर आप एडमिन हैं, तो ज़िम्मेदार व्यक्ति से अनुमति जोड़ने को कहें।",
       loginTitle: "लॉग इन", loginLead: "अपनी प्रगति सेव करने के लिए लॉग इन करें।",
       loginGoogle: "Google से लॉग इन करें", demoNotice: "डेमो मोड: आपकी प्रगति सिर्फ़ इसी ब्राउज़र में सेव होती है।",
       yourName: "आपका नाम", namePh: "उदा. Raj Kumar", enter: "शुरू करें", nameRequired: "कृपया अपना नाम लिखें।",
@@ -581,7 +590,7 @@
   }
 
   // E-mail form: mode is "login", "register" or "reset"
-  function emailForm(mode, email) {
+  function emailForm(mode, email, admin) {
     var box = $("#emBox");
     if (!box) return;
     var field = function (id, type, label, ac, extra) {
@@ -595,9 +604,9 @@
       (mode === "register" ? '<p class="small muted">' + esc(t("emPassHelp")) + "</p>" : "") +
       '<p id="emMsg" class="small em-msg" role="alert"></p>' +
       '<button class="btn block" id="emBtn" type="submit">' + esc(t(mode === "login" ? "emLogin" : mode === "register" ? "emRegister" : "emReset")) + "</button></form>" +
-      (mode === "login" ? link("register", "emToRegister") + link("reset", "emForgot") : link("login", "emToLogin"));
+      (mode === "login" ? link("register", admin ? "adToRegister" : "emToRegister") + link("reset", "emForgot") : link("login", "emToLogin"));
     $("#emEmail").value = email || "";
-    $all("[data-em]").forEach(function (b) { b.onclick = function () { emailForm(b.getAttribute("data-em"), $("#emEmail").value); }; });
+    $all("[data-em]").forEach(function (b) { b.onclick = function () { emailForm(b.getAttribute("data-em"), $("#emEmail").value, admin); }; });
     $("#emForm").onsubmit = function (ev) {
       ev.preventDefault();
       var msg = $("#emMsg"), btn = $("#emBtn");
@@ -624,7 +633,7 @@
 
   function viewLogin(next) {
     if (USE_FIREBASE && Store.unverified) { viewVerify(); return; }
-    var body;
+    var body, admin = USE_FIREBASE && next === "admin"; // administrators have their own entrance (#/admin)
     if (USE_FIREBASE) {
       body = '<button class="btn google block" id="gBtn">' +
         '<svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>' +
@@ -636,7 +645,9 @@
         '<p id="loginMsg" class="small" style="color:var(--ng)"></p>' +
         '<button class="btn block" id="localBtn">' + esc(t("enter")) + "</button>";
     }
-    app.innerHTML = '<div class="login-box panel"><div style="font-size:2.4rem">🔐</div><h1>' + esc(t("loginTitle")) + '</h1><p class="lead">' + esc(t("loginLead")) + "</p>" + body + "</div>";
+    app.innerHTML = '<div class="login-box panel' + (admin ? " admin-login" : "") + '"><div style="font-size:2.4rem">' + (admin ? "🛡️" : "🔐") + "</div><h1>" + esc(t(admin ? "adLoginTitle" : "loginTitle")) +
+      '</h1><p class="lead">' + esc(t(admin ? "adLoginLead" : "loginLead")) + "</p>" + body +
+      (admin ? '<a class="linkbtn" href="#/login">' + esc(t("adLearner")) + "</a>" : "") + "</div>";
 
     var go = function () { var h = "#/" + (next || "my"); if (location.hash === h) render(); else location.hash = h; };
     if (USE_FIREBASE) {
@@ -647,7 +658,7 @@
           .catch(function () { btn.disabled = false; toast(t("loginFailed")); });
       };
       pendingNext = next;
-      emailForm("login", "");
+      emailForm("login", "", admin);
     } else {
       var submit = function () {
         var name = $("#nameIn").value.trim();
@@ -1067,7 +1078,13 @@
 
   function viewAdmin() {
     if (!USE_FIREBASE) { app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><div class="notice">' + esc(t("adminDemo")) + "</div>"; return; }
-    if (!Store.isAdmin()) { app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><div class="notice">' + esc(t("adminOnly")) + "</div>"; return; }
+    if (!Store.isAdmin()) {
+      app.innerHTML = '<div class="login-box panel admin-login"><div style="font-size:2.4rem">🛡️</div><h1>' + esc(t("adNotTitle")) + '</h1><p class="lead">' +
+        esc(t("adNotLead")).replace("{e}", function () { return "<b>" + esc(Store.user.email || Store.user.name) + "</b>"; }) + "</p>" +
+        '<button class="btn block" id="otBtn">' + esc(t("emOther")) + '</button><a class="linkbtn" href="#/my">' + esc(t("adLearner")) + "</a></div>";
+      $("#otBtn").onclick = function () { this.disabled = true; Store.logout(); };
+      return;
+    }
     app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><p class="lead">' + esc(t("adminLead")) + '</p><div class="spinner">' + esc(t("loading")) + "</div>";
 
     Store.allUsers().then(function (list) {
