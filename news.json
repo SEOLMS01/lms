@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T06:52+09:00",
+ "updated": "2026-12-21T19:08+09:00",
  "japan": [
+  {
+   "title": "イスラエル、新政権への抗議デモ相次ぐ 暴力に「屈しない」とアイゼンコット首相",
+   "link": "https://www.bbc.com/japanese/articles/c61kk30mwlnko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-21T14:14+09:00"
+  },
   {
    "title": "日本が防衛費を大幅増額 「強い危機感の下」で決定と高市首相",
    "link": "https://www.bbc.com/japanese/articles/cm9303yzn59lo?at_medium=RSS&at_campaign=rss",
@@ -24,14 +32,6 @@
    "lang": "ja",
    "home": "https://www.bbc.com/japanese",
    "date": "2026-12-18T15:32+09:00"
-  },
-  {
-   "title": "【解説】 バーナム氏、10カ年計画を発表 どんな内容なのか",
-   "link": "https://www.bbc.com/japanese/articles/cqm2550n2555o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-18T15:49+09:00"
   },
   {
    "title": "モロッコ、初の駐イスラエル大使を任命 アイゼンコット首相のルーツ歓迎",
@@ -68,12 +68,28 @@
  ],
  "india": [
   {
+   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-21T09:12+09:00"
+  },
+  {
    "title": "India mine blast toll rises to 42 as search for missing workers continues",
    "link": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "lang": "en",
    "home": "https://www.bbc.com/news/world/asia/india",
    "date": "2026-12-18T15:13+09:00"
+  },
+  {
+   "title": "A little boy's thank you letter takes this Indian film to Oscars",
+   "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-19T09:01+09:00"
   },
   {
    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
@@ -100,68 +116,52 @@
    "date": "2026-12-17T10:42+09:00"
   },
   {
-   "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-17T17:47+09:00"
-  },
-  {
-   "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
-   "link": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-16T09:42+09:00"
-  },
-  {
-   "title": "बांग्लादेश में और उग्र हुआ अवामी लीग समर्थकों का प्रदर्शन, झड़पों में आठ की मौत",
-   "link": "https://www.bbc.com/hindi/articles/cqwyy5pe61nko?at_medium=RSS&at_campaign=rss",
+   "title": "बिग बॉस 20: क़ाज़ी तौक़ीर की हार पर क्या बोले उमर अब्दुल्लाह और महबूबा मुफ़्ती, सलमान ख़ान क्यों हुए ट्रोल",
+   "link": "https://www.bbc.com/hindi/articles/cqlyyg3l3jk2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-21T00:49+09:00"
+   "date": "2026-12-21T16:53+09:00"
   },
   {
-   "title": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का समर्थन,आइज़नकोट के सामने कितनी बड़ी चुनौती",
-   "link": "https://www.bbc.com/hindi/articles/c6d99d8y187lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-20T22:13+09:00"
-  },
-  {
-   "title": "लेबनान सरकार और हिज़्बुल्लाह के बीच बढ़ा तनाव, सड़कों पर उतरे डेढ़ लाख से ज़्यादा समर्थक",
-   "link": "https://www.bbc.co.uk/hindi/live/cmlywye08wpet?at_medium=RSS&at_campaign=rss",
+   "title": "'हैट्रिक ऑफ़ एफटीए', ट्रेड डील पर संसद में और क्या बोले विदेश मंत्री एस जयशंकर?",
+   "link": "https://www.bbc.co.uk/hindi/live/cvwyy58kk27dt?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
    "date": null
   },
   {
-   "title": "बिजनौर: आठ साल के बच्चे की नाक से आ रही थी बदबू, जांच हुई तो अंदर मिली दो सेंटीमीटर लंबी बैटरी",
-   "link": "https://www.bbc.com/hindi/articles/cmd77350ynx8o?at_medium=RSS&at_campaign=rss",
+   "title": "आसनसोल खदान में धमाके से पहले उठे थे सुरक्षा पर सवाल, ईसीएल को कार्रवाई के लिए लिखा गया था पत्र",
+   "link": "https://www.bbc.com/hindi/articles/crn8871v8qnyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-20T23:39+09:00"
+   "date": "2026-12-21T14:44+09:00"
   },
   {
-   "title": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक,भारत के युवा क्यों सुन रहे हैं पड़ोसी मुल्क पाकिस्तान के गाने",
-   "link": "https://www.bbc.com/hindi/articles/c9zr5rkrrzevo?at_medium=RSS&at_campaign=rss",
+   "title": "'मेल मेनोपॉज़' से जूझ रहे पुरुषों की शिकायत, 'लक्षणों को नज़रअंदाज़ कर दिया जाता है'",
+   "link": "https://www.bbc.com/hindi/articles/cwlyynly579ro?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-20T22:57+09:00"
+   "date": "2026-12-21T16:11+09:00"
   },
   {
-   "title": "असम में 'बेदख़ली अभियान' : क्या निशाने पर सिर्फ़ 'मियां मुसलमान' हैं - ग्राउंड रिपोर्ट",
-   "link": "https://www.bbc.com/hindi/articles/cq5y1ydgle7mo?at_medium=RSS&at_campaign=rss",
+   "title": "पाकिस्तान ने कहा किसान, भारत ने बताया घुसपैठिया- एक शख़्स की मौत पर दोनों देशों के बीच तकरार",
+   "link": "https://www.bbc.com/hindi/articles/c6eqq50lw12zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-20T20:05+09:00"
+   "date": "2026-12-21T12:12+09:00"
+  },
+  {
+   "title": "पाकिस्तान: कराची का राम बाग़ कब और क्यों बना आराम बाग़? जहां होती थी रामलीला, गांधी ने भी की थी सभा",
+   "link": "https://www.bbc.com/hindi/articles/cvwy0089999go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2026-12-21T11:17+09:00"
   }
  ]
 }
