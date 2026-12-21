@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:08+09:00",
+ "updated": "2026-12-22T06:46+09:00",
  "japan": [
   {
    "title": "イスラエル、新政権への抗議デモ相次ぐ 暴力に「屈しない」とアイゼンコット首相",
@@ -64,6 +64,14 @@
    "lang": "en",
    "home": "https://www.bbc.com/news/world/asia",
    "date": "2026-12-18T17:12+09:00"
+  },
+  {
+   "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+   "link": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world",
+   "date": "2026-12-21T21:15+09:00"
   }
  ],
  "india": [
@@ -116,15 +124,15 @@
    "date": "2026-12-17T10:42+09:00"
   },
   {
-   "title": "बिग बॉस 20: क़ाज़ी तौक़ीर की हार पर क्या बोले उमर अब्दुल्लाह और महबूबा मुफ़्ती, सलमान ख़ान क्यों हुए ट्रोल",
-   "link": "https://www.bbc.com/hindi/articles/cqlyyg3l3jk2o?at_medium=RSS&at_campaign=rss",
+   "title": "क्या रूस अंतरिक्ष में परमाणु हथियार तैनात करने की तैयारी कर रहा है?",
+   "link": "https://www.bbc.com/hindi/articles/cv1jjld66y0ro?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-21T16:53+09:00"
+   "date": "2026-12-22T00:53+09:00"
   },
   {
-   "title": "'हैट्रिक ऑफ़ एफटीए', ट्रेड डील पर संसद में और क्या बोले विदेश मंत्री एस जयशंकर?",
+   "title": "लोकसभा में कल्याण बनर्जी और यूसुफ़ पठान के बीच तीखी बहस क्यों हुई?",
    "link": "https://www.bbc.co.uk/hindi/live/cvwyy58kk27dt?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
@@ -132,36 +140,36 @@
    "date": null
   },
   {
-   "title": "आसनसोल खदान में धमाके से पहले उठे थे सुरक्षा पर सवाल, ईसीएल को कार्रवाई के लिए लिखा गया था पत्र",
-   "link": "https://www.bbc.com/hindi/articles/crn8871v8qnyo?at_medium=RSS&at_campaign=rss",
+   "title": "बांग्लादेश: शेख़ हसीना का समर्थन करने पर गिरफ़्तार हुईं एक्ट्रेस माहिया माही कौन हैं?",
+   "link": "https://www.bbc.com/hindi/articles/cm04492qr47go?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-21T14:44+09:00"
+   "date": "2026-12-21T22:55+09:00"
   },
   {
-   "title": "'मेल मेनोपॉज़' से जूझ रहे पुरुषों की शिकायत, 'लक्षणों को नज़रअंदाज़ कर दिया जाता है'",
-   "link": "https://www.bbc.com/hindi/articles/cwlyynly579ro?at_medium=RSS&at_campaign=rss",
+   "title": "लंदन में बलात्कार के आरोपों के बाद दो सऊदी राजनयिक देश छोड़कर भागे, सऊदी अरब को ब्रिटेन की चेतावनी",
+   "link": "https://www.bbc.com/hindi/articles/cwm22n00z37eo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-21T16:11+09:00"
+   "date": "2026-12-21T23:35+09:00"
   },
   {
-   "title": "पाकिस्तान ने कहा किसान, भारत ने बताया घुसपैठिया- एक शख़्स की मौत पर दोनों देशों के बीच तकरार",
-   "link": "https://www.bbc.com/hindi/articles/c6eqq50lw12zo?at_medium=RSS&at_campaign=rss",
+   "title": "बिग बॉस में क़ाज़ी तौक़ीर के विनर नहीं बनने से जम्मू-कश्मीर में उनके फैंस हुए मायूस",
+   "link": "https://www.bbc.com/hindi/watch/cwjddk4xrn9ro?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-21T12:12+09:00"
+   "date": "2026-12-22T00:11+09:00"
   },
   {
-   "title": "पाकिस्तान: कराची का राम बाग़ कब और क्यों बना आराम बाग़? जहां होती थी रामलीला, गांधी ने भी की थी सभा",
-   "link": "https://www.bbc.com/hindi/articles/cvwy0089999go?at_medium=RSS&at_campaign=rss",
+   "title": "केरल का 'वीरप्पन': वन विभाग के लिए 35 साल तक चुनौती बना रहा शख़्स कैसे हुआ गिरफ़्तार?",
+   "link": "https://www.bbc.com/hindi/articles/ck62245gd3j1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-21T11:17+09:00"
+   "date": "2026-12-21T21:17+09:00"
   }
  ]
 }
