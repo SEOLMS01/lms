@@ -43,7 +43,11 @@
       privacy: "このサイトは、利用状況の把握と不正対策のため、アクセス時のIPアドレス・おおよその地域・端末の種類を記録します。記録は管理者だけが見られます。",
       vlTitle: "訪問履歴（個別のアクセス記録）", vlLead: "新しい順に最大{n}件を表示します。地域・プロバイダーはIPアドレスからの推定です。", vlNone: "まだ記録がありません。",
       vlErr: "訪問履歴を読み込めませんでした。Firebase のルールに visitLog の設定が入っているか確認してください。", vlCsv: "訪問履歴をCSVでダウンロード",
-      vlTime: "日時", vlIp: "IPアドレス", vlPlace: "地域", vlIsp: "プロバイダー", vlDevice: "端末", vlPage: "最初のページ", vlUser: "ログイン", vlFrom: "参照元", vlGuest: "ゲスト", vlUnique: "IPの種類", vlShown: "表示件数"
+      vlTime: "日時", vlIp: "IPアドレス", vlPlace: "地域", vlIsp: "プロバイダー", vlDevice: "端末", vlPage: "最初のページ", vlUser: "ログイン", vlFrom: "参照元", vlGuest: "ゲスト", vlUnique: "IPの種類", vlShown: "表示件数",
+      llTitle: "ログイン履歴（だれがログインしたか）", llLead: "Googleでログインしている人がサイトを開いたときの記録です。新しい順に最大{n}件を表示します。",
+      llNone: "まだログインの記録がありません。", llErr: "ログイン履歴を読み込めませんでした。Firebase のルールに loginLog の設定が入っているか確認してください。",
+      llCsv: "ログイン履歴をCSVでダウンロード", llKind: "種類", llNew: "新しくログイン", llCont: "ログイン中で来訪", llPeople: "ログインした人数", llToday: "今日ログインした人",
+      lastLogin: "最終ログイン", loginCount: "ログイン回数"
     },
     en: {
       navHome: "Home", navLessons: "Lessons", navVideos: "Videos", navTest: "Test", navGame: "Games", navManga: "Comic", navMy: "My page", navAdmin: "Admin",
@@ -83,7 +87,11 @@
       privacy: "To understand usage and prevent abuse, this site records your IP address, approximate region and device type when you visit. Only administrators can see these records.",
       vlTitle: "Visit log (individual visits)", vlLead: "Newest first, up to {n} records. Region and provider are estimated from the IP address.", vlNone: "No records yet.",
       vlErr: "Could not load the visit log. Check that the Firebase rules include the visitLog section.", vlCsv: "Download visit log (CSV)",
-      vlTime: "Time", vlIp: "IP address", vlPlace: "Region", vlIsp: "Provider", vlDevice: "Device", vlPage: "First page", vlUser: "Login", vlFrom: "Referrer", vlGuest: "Guest", vlUnique: "Unique IPs", vlShown: "Shown"
+      vlTime: "Time", vlIp: "IP address", vlPlace: "Region", vlIsp: "Provider", vlDevice: "Device", vlPage: "First page", vlUser: "Login", vlFrom: "Referrer", vlGuest: "Guest", vlUnique: "Unique IPs", vlShown: "Shown",
+      llTitle: "Login history (who signed in)", llLead: "Recorded when a Google-signed-in person opens the site. Newest first, up to {n} records.",
+      llNone: "No login records yet.", llErr: "Could not load the login history. Check that the Firebase rules include the loginLog section.",
+      llCsv: "Download login history (CSV)", llKind: "Type", llNew: "New sign-in", llCont: "Visit while signed in", llPeople: "People signed in", llToday: "Signed in today",
+      lastLogin: "Last login", loginCount: "Logins"
     },
     hi: {
       navHome: "होम", navLessons: "पाठ", navVideos: "वीडियो", navTest: "टेस्ट", navGame: "गेम", navManga: "कॉमिक", navMy: "मेरा पेज", navAdmin: "एडमिन",
@@ -123,7 +131,11 @@
       privacy: "उपयोग समझने और दुरुपयोग रोकने के लिए, यह साइट विज़िट के समय आपका IP पता, अनुमानित क्षेत्र और डिवाइस का प्रकार दर्ज करती है। ये रिकॉर्ड सिर्फ़ एडमिन देख सकते हैं।",
       vlTitle: "विज़िट लॉग (हर विज़िट का रिकॉर्ड)", vlLead: "नए पहले, अधिकतम {n} रिकॉर्ड। क्षेत्र और प्रोवाइडर IP पते से अनुमानित हैं।", vlNone: "अभी कोई रिकॉर्ड नहीं है।",
       vlErr: "विज़िट लॉग लोड नहीं हुआ। जाँचें कि Firebase नियमों में visitLog वाला हिस्सा है।", vlCsv: "विज़िट लॉग डाउनलोड (CSV)",
-      vlTime: "समय", vlIp: "IP पता", vlPlace: "क्षेत्र", vlIsp: "प्रोवाइडर", vlDevice: "डिवाइस", vlPage: "पहला पेज", vlUser: "लॉगिन", vlFrom: "रेफ़रर", vlGuest: "मेहमान", vlUnique: "अलग IP", vlShown: "दिखाए गए"
+      vlTime: "समय", vlIp: "IP पता", vlPlace: "क्षेत्र", vlIsp: "प्रोवाइडर", vlDevice: "डिवाइस", vlPage: "पहला पेज", vlUser: "लॉगिन", vlFrom: "रेफ़रर", vlGuest: "मेहमान", vlUnique: "अलग IP", vlShown: "दिखाए गए",
+      llTitle: "लॉगिन इतिहास (किसने लॉगिन किया)", llLead: "जब Google से लॉगिन किया हुआ व्यक्ति साइट खोलता है, तब रिकॉर्ड होता है। नए पहले, अधिकतम {n} रिकॉर्ड।",
+      llNone: "अभी कोई लॉगिन रिकॉर्ड नहीं है।", llErr: "लॉगिन इतिहास लोड नहीं हुआ। जाँचें कि Firebase नियमों में loginLog वाला हिस्सा है।",
+      llCsv: "लॉगिन इतिहास डाउनलोड (CSV)", llKind: "प्रकार", llNew: "नया लॉगिन", llCont: "लॉगिन रहते हुए विज़िट", llPeople: "लॉगिन करने वाले लोग", llToday: "आज लॉगिन किया",
+      lastLogin: "आख़िरी लॉगिन", loginCount: "लॉगिन संख्या"
     }
   };
 
@@ -215,6 +227,7 @@
           }).then(function () {
             Store.ready = true;
             Store.save(true);
+            logLogin(u);
             onChange();
           });
         });
@@ -235,10 +248,12 @@
     loginGoogle: function () {
       var provider = new firebase.auth.GoogleAuthProvider();
       provider.setCustomParameters({ prompt: "select_account" });
+      try { sessionStorage.setItem("seo-lms-login-pending", "1"); } catch (e) {}
       return Store.auth.signInWithPopup(provider).catch(function (err) {
         if (err && (err.code === "auth/popup-blocked" || err.code === "auth/operation-not-supported-in-this-environment")) {
           return Store.auth.signInWithRedirect(provider);
         }
+        try { sessionStorage.removeItem("seo-lms-login-pending"); } catch (e) {}
         if (err && err.code === "auth/popup-closed-by-user") return;
         throw err;
       });
@@ -879,24 +894,26 @@
         return "<tr><td>" + esc(u.nickname || u.name) + (u.nickname ? '<div class="small muted">' + esc(u.name) + "</div>" : "") + '</td><td class="small">' + esc(u.email) + "</td><td>" + (lv ? '<span class="badge red">' + esc(tx(lv.name)) + "</span>" : '<span class="badge">' + esc(t("noTest")) + "</span>") +
           "</td><td>" + (lt ? lt.score + "/" + lt.total : "-") + "</td><td>" + (u.tests ? u.tests.length : 0) +
           "</td><td>" + passedCount(u.scores || {}) + "/" + LESSONS.length + "</td><td>" + Object.keys(u.watched || {}).length + "/" + VIDEOS.length +
-          '</td><td class="small">' + esc(fmtDate(u.updatedAt)) + "</td></tr>";
+          '</td><td class="small">' + esc(fmtDate(u.updatedAt)) + '</td><td class="small">' + esc(fmtDate(u.lastLoginAt)) + "</td><td>" + (u.loginCount || 0) + "</td></tr>";
       }).join("");
       app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><p class="lead">' + esc(t("adminLead")) + "</p>" +
         '<div class="stats"><div class="stat"><div class="v">' + list.length + '</div><div class="l">' + esc(t("learners")) + '</div></div>' +
         '<div class="stat"><div class="v">' + tested.length + '</div><div class="l">' + esc(t("tests")) + '</div></div>' +
         '<div class="stat"><div class="v">' + avg + '</div><div class="l">' + esc(t("avgLevel")) + "</div></div></div>" +
         '<div class="actions"><button class="btn secondary" id="reloadBtn">↻ ' + esc(t("reload")) + '</button><button class="btn" id="csvBtn">⬇ ' + esc(t("csv")) + "</button></div>" +
-        '<div class="table-wrap"><table><thead><tr><th>' + [t("name"), t("email"), t("level"), t("score"), t("tests"), t("lessonsDone"), t("videosDone"), t("lastActive")].map(esc).join("</th><th>") +
+        '<div class="table-wrap"><table><thead><tr><th>' + [t("name"), t("email"), t("level"), t("score"), t("tests"), t("lessonsDone"), t("videosDone"), t("lastActive"), t("lastLogin"), t("loginCount")].map(esc).join("</th><th>") +
         "</th></tr></thead><tbody>" + rows + "</tbody></table></div>" +
+        '<h2 id="loginLog">🔑 ' + esc(t("llTitle")) + '</h2><div id="loginLogBox"><div class="spinner">' + esc(t("loading")) + "</div></div>" +
         '<h2 id="visitLog">🌐 ' + esc(t("vlTitle")) + '</h2><div id="visitLogBox"><div class="spinner">' + esc(t("loading")) + "</div></div>";
 
       $("#reloadBtn").onclick = viewAdmin;
+      loadLoginLog();
       loadVisitLog();
       $("#csvBtn").onclick = function () {
-        var head = ["nickname", "google_name", "email", "level", "last_score", "tests", "lessons_passed", "videos_watched", "last_active"];
+        var head = ["nickname", "google_name", "email", "level", "last_score", "tests", "lessons_passed", "videos_watched", "last_active", "last_login", "login_count"];
         var lines = [head.join(",")].concat(list.map(function (u) {
           var lt = latestTest(u.tests || []);
-          return [u.nickname || "", u.name, u.email, u.level || "", lt ? lt.score + "/" + lt.total : "", (u.tests || []).length, passedCount(u.scores || {}), Object.keys(u.watched || {}).length, u.updatedAt || ""]
+          return [u.nickname || "", u.name, u.email, u.level || "", lt ? lt.score + "/" + lt.total : "", (u.tests || []).length, passedCount(u.scores || {}), Object.keys(u.watched || {}).length, u.updatedAt || "", u.lastLoginAt || "", u.loginCount || 0]
             .map(function (v) { return '"' + String(v).replace(/"/g, '""') + '"'; }).join(",");
         }));
         var blob = new Blob(["﻿" + lines.join("\n")], { type: "text/csv" });
@@ -963,6 +980,80 @@
     });
   }
 
+  // Login log (Firestore: loginLog/{auto id}) - admin only
+  var LOGIN_LOG_LIMIT = 300;
+  function loadLoginLog() {
+    var box = document.getElementById("loginLogBox");
+    if (!box) return;
+    Store.db.collection("loginLog").orderBy("at", "desc").limit(LOGIN_LOG_LIMIT).get().then(function (qs) {
+      var list = [];
+      qs.forEach(function (d) { list.push(d.data()); });
+      box = document.getElementById("loginLogBox");
+      if (!box) return;
+      if (!list.length) { box.innerHTML = '<p class="muted">' + esc(t("llNone")) + "</p>"; return; }
+      var timeOf = function (v) { return v.at && v.at.toDate ? v.at.toDate().toISOString() : (v.clientAt || ""); };
+      var people = {}, today = {}, td = jstDate();
+      list.forEach(function (v) {
+        people[v.uid] = 1;
+        var iso = timeOf(v);
+        if (iso && new Date(new Date(iso).getTime() + 9 * 3600 * 1000).toISOString().slice(0, 10) === td) today[v.uid] = 1;
+      });
+      var place = function (v) { return [v.city, v.country].filter(function (s) { return s; }).join(", "); };
+      var rows = list.map(function (v) {
+        return '<tr><td class="small">' + esc(fmtDate(timeOf(v))) + "</td><td>" + esc(v.nickname || v.name || "-") + ((v.nickname && v.name) ? '<div class="small muted">' + esc(v.name) + "</div>" : "") +
+          '</td><td class="small">' + esc(v.email || "-") + "</td><td>" + (v.kind === "login" ? '<span class="badge red">' + esc(t("llNew")) + "</span>" : '<span class="badge">' + esc(t("llCont")) + "</span>") +
+          '</td><td class="small">' + esc(deviceOf(v.ua)) + '</td><td class="small"><code>' + esc(v.ip || "-") + "</code>" + (place(v) ? '<div class="muted">' + esc(place(v)) + "</div>" : "") + "</td></tr>";
+      }).join("");
+      box.innerHTML = '<p class="small muted">' + esc(t("llLead").replace("{n}", LOGIN_LOG_LIMIT)) + "</p>" +
+        '<div class="stats"><div class="stat"><div class="v">' + Object.keys(people).length + '</div><div class="l">' + esc(t("llPeople")) + '</div></div>' +
+        '<div class="stat"><div class="v">' + Object.keys(today).length + '</div><div class="l">' + esc(t("llToday")) + "</div></div></div>" +
+        '<div class="actions"><button class="btn" id="llCsvBtn">⬇ ' + esc(t("llCsv")) + "</button></div>" +
+        '<div class="table-wrap"><table><thead><tr><th>' + [t("vlTime"), t("name"), t("email"), t("llKind"), t("vlDevice"), t("vlIp")].map(esc).join("</th><th>") +
+        "</th></tr></thead><tbody>" + rows + "</tbody></table></div>";
+      $("#llCsvBtn").onclick = function () {
+        var head = ["time", "nickname", "google_name", "email", "type", "device", "user_agent", "ip", "country", "city"];
+        var lines = [head.join(",")].concat(list.map(function (v) {
+          return [timeOf(v), v.nickname, v.name, v.email, v.kind === "login" ? "new_sign_in" : "visit_signed_in", deviceOf(v.ua), v.ua, v.ip, v.country, v.city]
+            .map(function (x) { return '"' + String(x == null ? "" : x).replace(/"/g, '""') + '"'; }).join(",");
+        }));
+        var blob = new Blob(["\ufeff" + lines.join("\n")], { type: "text/csv" });
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "seo-lms-logins.csv";
+        a.click();
+      };
+    }).catch(function (e) {
+      box = document.getElementById("loginLogBox");
+      if (box) box.innerHTML = '<div class="notice">' + esc(t("llErr")) + '<br><span class="small muted">' + esc(e && e.message) + "</span></div>";
+    });
+  }
+
+  // Record a login: once per browser session per account, plus every fresh Google sign-in.
+  function logLogin(u) {
+    if (!USE_FIREBASE || !u) return;
+    var fresh = false, key = "seo-lms-loginlog-" + u.uid;
+    try {
+      fresh = sessionStorage.getItem("seo-lms-login-pending") === "1";
+      sessionStorage.removeItem("seo-lms-login-pending");
+      if (!fresh && sessionStorage.getItem(key) === "1") return;
+      sessionStorage.setItem(key, "1");
+    } catch (e) {}
+    var cut = function (x, n) { return String(x == null ? "" : x).slice(0, n); };
+    Store.db.collection("users").doc(u.uid).set({
+      lastLoginAt: new Date().toISOString(),
+      loginCount: firebase.firestore.FieldValue.increment(1)
+    }, { merge: true }).catch(function () {});
+    lookupIpOnce().then(function (g) {
+      return Store.db.collection("loginLog").add({
+        at: firebase.firestore.FieldValue.serverTimestamp(),
+        clientAt: new Date().toISOString(),
+        uid: u.uid, kind: fresh ? "login" : "session",
+        name: cut(u.displayName, 100), nickname: cut(Store.data && Store.data.nickname, 100), email: cut(u.email, 200),
+        ua: cut(navigator.userAgent, 300), ip: g.ip, country: g.country, city: g.city
+      });
+    }).catch(function () {});
+  }
+
   // Record one visit per browser session: IP + approximate place from a free lookup service.
   function getJSON(url) {
     var ctl = typeof AbortController !== "undefined" ? new AbortController() : null;
@@ -985,6 +1076,8 @@
       return { ip: cut(g.ip, 60), country: cut(g.country, 80), region: cut(g.region, 80), city: cut(g.city, 80), isp: cut(g.isp, 120) };
     });
   }
+  var ipPromise = null;
+  function lookupIpOnce() { if (!ipPromise) ipPromise = lookupIp(); return ipPromise; }
   function logVisit() {
     if (!USE_FIREBASE) return;
     try { if (sessionStorage.getItem("seo-lms-logged") === "1") return; sessionStorage.setItem("seo-lms-logged", "1"); } catch (e) {}
@@ -995,7 +1088,7 @@
     var authReady = new Promise(function (res) {
       var off = firebase.auth().onAuthStateChanged(function (u) { off(); res(u); });
     });
-    Promise.all([lookupIp(), authReady]).then(function (r) {
+    Promise.all([lookupIpOnce(), authReady]).then(function (r) {
       var g = r[0], u = r[1];
       var rec = {
         at: firebase.firestore.FieldValue.serverTimestamp(),
