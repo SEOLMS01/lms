@@ -4,6 +4,17 @@
 // To use your own video, just change youtubeId.
 window.VIDEOS = [
   {
+    youtubeId: "hNF9y2fsbXI",
+    channel: "SEO LMS オリジナル",
+    lesson: null,
+    title: { ja: "N4への道 第1話：ひらがな あ〜こ", en: "Road to N4 Ep.1: Hiragana a–ko", hi: "N4 की राह भाग 1: हिरागाना अ से को" },
+    desc: {
+      ja: "ヒンディー語の説明で、ひらがな あ行・か行と、かんたんな単語を学びます。",
+      en: "Learn hiragana a-row and ka-row with easy words, explained in Hindi.",
+      hi: "हिंदी में समझाकर हिरागाना あ और か वर्ग तथा आसान शब्द सीखें।"
+    }
+  },
+  {
     youtubeId: "3K7lBvqDm5o",
     channel: "Alice's Story",
     lesson: "greetings",
