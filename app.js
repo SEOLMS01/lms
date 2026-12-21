@@ -12,7 +12,32 @@
       start: "学習をはじめる", login: "ログイン", logout: "ログアウト", continueLearning: "続きから学ぶ",
       fLessons: "レッスン", fLessonsD: "職場で使うフレーズを音声つきで", fVideos: "動画", fVideosD: "YouTubeの無料動画で学ぶ",
       fTest: "習熟度テスト", fTestD: "今の日本語レベルがわかる", fNews: "今日のニュース", fNewsD: "インドと日本の今日の話題", fManga: "一日一話 四コマ漫画", fMangaD: "忍者とインドで楽しく日本語", fGame: "ミニゲーム", fGameD: "60秒で楽しく覚える", fMy: "学習記録", fMyD: "レベルと進み具合を管理",
-      howTitle: "使い方", how1: "Googleアカウントでログイン", how2: "習熟度テストで今のレベルを確認", how3: "レッスンと動画で学習し、小テストに合格", how4: "もう一度テストを受けて、成長を確認",
+      howTitle: "使い方", how1: "Googleアカウントまたはメールアドレスでログイン", how2: "習熟度テストで今のレベルを確認", how3: "レッスンと動画で学習し、小テストに合格", how4: "もう一度テストを受けて、成長を確認",
+      emOr: "または",
+      emEmail: "メールアドレス",
+      emPass: "パスワード",
+      emPassHelp: "8文字以上。ほかのサービスとは別のパスワードにしてください。",
+      emLogin: "メールアドレスでログイン",
+      emRegister: "登録して確認メールを受け取る",
+      emToRegister: "はじめての方：メールアドレスで新規登録",
+      emToLogin: "登録済みの方：ログイン",
+      emForgot: "パスワードを忘れた方",
+      emReset: "再設定メールを送る",
+      emResetSent: "登録があるアドレスの場合、パスワード再設定のメールが届きます。",
+      emBadEmail: "メールアドレスを正しく入力してください。",
+      emWeak: "パスワードは8文字以上にしてください。",
+      emBadLogin: "メールアドレスまたはパスワードが違います。はじめての方は新規登録をしてください。",
+      emInUse: "このメールアドレスは登録済みです。ログインするか、パスワードを再設定してください。",
+      emTooMany: "試行回数が多すぎます。しばらく待ってからお試しください。",
+      emOff: "メールアドレスでのログインは現在使えません。",
+      emVerifyTitle: "メールをご確認ください",
+      emVerifyLead: "{e} に確認メールを送りました。メールのリンクを押したあと、この画面に戻って下のボタンを押してください。届かない場合は迷惑メールフォルダもご確認ください。",
+      emVerified: "リンクを押しました（続ける）",
+      emResend: "確認メールを再送する",
+      emSent: "確認メールを送りました。",
+      emSendFail: "メールを送れませんでした。しばらく待ってから再送してください。",
+      emNotYet: "まだ確認できていません。メールのリンクを押してください。",
+      emOther: "別のアカウントでログイン",
       loginTitle: "ログイン", loginLead: "学習記録を保存するためにログインしてください。",
       loginGoogle: "Googleでログイン", demoNotice: "お試しモードです。記録はこの端末のブラウザだけに保存されます。",
       yourName: "お名前", namePh: "例：Raj Kumar", enter: "はじめる", nameRequired: "お名前を入力してください。",
@@ -56,7 +81,32 @@
       start: "Start learning", login: "Log in", logout: "Log out", continueLearning: "Continue learning",
       fLessons: "Lessons", fLessonsD: "Work phrases with audio", fVideos: "Videos", fVideosD: "Learn with free YouTube videos",
       fTest: "Level test", fTestD: "Find your Japanese level", fNews: "Today's news", fNewsD: "Today in India and Japan", fManga: "Daily 4-panel comic", fMangaD: "Fun Japanese with a ninja in India", fGame: "Mini games", fGameD: "Learn fast in 60 seconds", fMy: "My progress", fMyD: "Track your level and progress",
-      howTitle: "How it works", how1: "Log in with your Google account", how2: "Take the level test to check your level", how3: "Study lessons and videos, then pass the quizzes", how4: "Take the test again to see your growth",
+      howTitle: "How it works", how1: "Log in with Google or your e-mail address", how2: "Take the level test to check your level", how3: "Study lessons and videos, then pass the quizzes", how4: "Take the test again to see your growth",
+      emOr: "or",
+      emEmail: "E-mail address",
+      emPass: "Password",
+      emPassHelp: "At least 8 characters. Do not reuse a password from another service.",
+      emLogin: "Log in with e-mail",
+      emRegister: "Register and get a confirmation e-mail",
+      emToRegister: "New here? Register with e-mail",
+      emToLogin: "Already registered? Log in",
+      emForgot: "Forgot your password?",
+      emReset: "Send reset e-mail",
+      emResetSent: "If this address is registered, you will receive a password reset e-mail.",
+      emBadEmail: "Please enter a valid e-mail address.",
+      emWeak: "The password must be at least 8 characters.",
+      emBadLogin: "Wrong e-mail or password. If you are new, please register first.",
+      emInUse: "This e-mail is already registered. Log in or reset your password.",
+      emTooMany: "Too many attempts. Please wait and try again.",
+      emOff: "E-mail login is not available right now.",
+      emVerifyTitle: "Check your e-mail",
+      emVerifyLead: "We sent a confirmation e-mail to {e}. Open the link in it, then come back here and press the button below. If you cannot find it, check your spam folder.",
+      emVerified: "I opened the link (continue)",
+      emResend: "Resend the e-mail",
+      emSent: "Confirmation e-mail sent.",
+      emSendFail: "Could not send the e-mail. Please wait and resend it.",
+      emNotYet: "Not confirmed yet. Please open the link in the e-mail.",
+      emOther: "Use another account",
       loginTitle: "Log in", loginLead: "Please log in to save your progress.",
       loginGoogle: "Sign in with Google", demoNotice: "Demo mode: your progress is saved only in this browser.",
       yourName: "Your name", namePh: "e.g. Raj Kumar", enter: "Start", nameRequired: "Please enter your name.",
@@ -100,7 +150,32 @@
       start: "सीखना शुरू करें", login: "लॉग इन", logout: "लॉग आउट", continueLearning: "आगे सीखें",
       fLessons: "पाठ", fLessonsD: "आवाज़ के साथ काम के वाक्य", fVideos: "वीडियो", fVideosD: "मुफ़्त YouTube वीडियो से सीखें",
       fTest: "दक्षता टेस्ट", fTestD: "अपना जापानी स्तर जानें", fNews: "आज की ख़बरें", fNewsD: "आज भारत और जापान में", fManga: "रोज़ एक 4-पैनल कॉमिक", fMangaD: "भारत में निंजा के साथ मज़ेदार जापानी", fGame: "मिनी गेम", fGameD: "60 सेकंड में मज़े से सीखें", fMy: "मेरी प्रगति", fMyD: "स्तर और प्रगति देखें",
-      howTitle: "कैसे इस्तेमाल करें", how1: "Google खाते से लॉग इन करें", how2: "दक्षता टेस्ट से अपना स्तर जानें", how3: "पाठ और वीडियो से सीखें, फिर क्विज़ पास करें", how4: "फिर से टेस्ट देकर अपनी प्रगति देखें",
+      howTitle: "कैसे इस्तेमाल करें", how1: "Google खाते या ईमेल से लॉग इन करें", how2: "दक्षता टेस्ट से अपना स्तर जानें", how3: "पाठ और वीडियो से सीखें, फिर क्विज़ पास करें", how4: "फिर से टेस्ट देकर अपनी प्रगति देखें",
+      emOr: "या",
+      emEmail: "ईमेल पता",
+      emPass: "पासवर्ड",
+      emPassHelp: "कम से कम 8 अक्षर। किसी दूसरी सेवा का पासवर्ड इस्तेमाल न करें।",
+      emLogin: "ईमेल से लॉग इन करें",
+      emRegister: "रजिस्टर करें और पुष्टि ईमेल पाएँ",
+      emToRegister: "नए हैं? ईमेल से रजिस्टर करें",
+      emToLogin: "पहले से रजिस्टर हैं? लॉग इन करें",
+      emForgot: "पासवर्ड भूल गए?",
+      emReset: "रीसेट ईमेल भेजें",
+      emResetSent: "अगर यह पता रजिस्टर है, तो पासवर्ड रीसेट का ईमेल आएगा।",
+      emBadEmail: "कृपया सही ईमेल पता लिखें।",
+      emWeak: "पासवर्ड कम से कम 8 अक्षरों का होना चाहिए।",
+      emBadLogin: "ईमेल या पासवर्ड गलत है। नए हैं तो पहले रजिस्टर करें।",
+      emInUse: "यह ईमेल पहले से रजिस्टर है। लॉग इन करें या पासवर्ड रीसेट करें।",
+      emTooMany: "बहुत ज़्यादा कोशिशें हुईं। थोड़ी देर बाद फिर कोशिश करें।",
+      emOff: "ईमेल लॉग इन अभी उपलब्ध नहीं है।",
+      emVerifyTitle: "अपना ईमेल देखें",
+      emVerifyLead: "हमने {e} पर पुष्टि ईमेल भेजा है। उसका लिंक खोलें, फिर यहाँ वापस आकर नीचे का बटन दबाएँ। न मिले तो स्पैम फ़ोल्डर देखें।",
+      emVerified: "मैंने लिंक खोल लिया (आगे बढ़ें)",
+      emResend: "ईमेल फिर से भेजें",
+      emSent: "पुष्टि ईमेल भेज दिया गया।",
+      emSendFail: "ईमेल नहीं भेजा जा सका। थोड़ी देर बाद फिर भेजें।",
+      emNotYet: "अभी पुष्टि नहीं हुई है। ईमेल का लिंक खोलें।",
+      emOther: "दूसरे खाते से लॉग इन करें",
       loginTitle: "लॉग इन", loginLead: "अपनी प्रगति सेव करने के लिए लॉग इन करें।",
       loginGoogle: "Google से लॉग इन करें", demoNotice: "डेमो मोड: आपकी प्रगति सिर्फ़ इसी ब्राउज़र में सेव होती है।",
       yourName: "आपका नाम", namePh: "उदा. Raj Kumar", enter: "शुरू करें", nameRequired: "कृपया अपना नाम लिखें।",
@@ -214,7 +289,17 @@
         Store.auth = firebase.auth();
         Store.db = firebase.firestore();
         Store.auth.getRedirectResult().catch(function () {});
-        Store.auth.onAuthStateChanged(function (u) {
+        var onUser = function (u) {
+          Store.unverified = null;
+          if (u && !u.emailVerified) {
+            // E-mail accounts must confirm their address before they can use the site.
+            u.reload().catch(function () {}).then(function () {
+              if (u.emailVerified) return u.getIdToken(true).then(function () { onUser(u); });
+              Store.user = null; Store.admin = false; Store.data = emptyData();
+              Store.unverified = u; Store.ready = true; onChange();
+            }).catch(function () { Store.unverified = u; Store.ready = true; onChange(); });
+            return;
+          }
           if (!u) { Store.user = null; Store.admin = false; Store.data = emptyData(); Store.ready = true; onChange(); return; }
           Store.user = { uid: u.uid, name: u.displayName || u.email, email: u.email || "", photo: u.photoURL || "" };
           Store.db.collection("users").doc(u.uid).get().then(function (snap) {
@@ -230,7 +315,9 @@
             logLogin(u);
             onChange();
           });
-        });
+        };
+        Store.recheck = function () { onUser(Store.auth.currentUser); };
+        Store.auth.onAuthStateChanged(onUser);
       } else {
         try {
           var u = JSON.parse(localStorage.getItem("seo-lms-user"));
@@ -257,6 +344,32 @@
         if (err && err.code === "auth/popup-closed-by-user") return;
         throw err;
       });
+    },
+
+    unverified: null, // signed-in e-mail account whose address is not confirmed yet
+    recheck: function () {},
+    mailSettings: function () { return { url: location.origin + location.pathname }; },
+    loginEmail: function (email, pass) {
+      try { sessionStorage.setItem("seo-lms-login-pending", "1"); } catch (e) {}
+      return Store.auth.signInWithEmailAndPassword(email, pass).catch(function (err) {
+        try { sessionStorage.removeItem("seo-lms-login-pending"); } catch (e) {}
+        throw err;
+      });
+    },
+    registerEmail: function (name, email, pass) {
+      return Store.auth.createUserWithEmailAndPassword(email, pass).then(function (c) {
+        try { sessionStorage.setItem("seo-lms-login-pending", "1"); } catch (e) {}
+        return c.user.updateProfile({ displayName: name }).catch(function () {}).then(function () { return Store.sendVerify(c.user); });
+      });
+    },
+    sendVerify: function (u) {
+      Store.auth.languageCode = lang;
+      return u.sendEmailVerification(Store.mailSettings())
+        .then(function () { toast(t("emSent")); }, function () { toast(t("emSendFail")); });
+    },
+    resetPassword: function (email) {
+      Store.auth.languageCode = lang;
+      return Store.auth.sendPasswordResetEmail(email, Store.mailSettings());
     },
 
     loginLocal: function (name) {
@@ -438,12 +551,84 @@
       "<h2>🎬 " + esc(t("videosTitle")) + '</h2><div class="grid three">' + thumbs + "</div>";
   }
 
+  function emailError(err) {
+    var c = (err && err.code) || "";
+    if (c === "auth/invalid-email" || c === "auth/missing-email") return t("emBadEmail");
+    if (c === "auth/weak-password" || c === "auth/password-does-not-meet-requirements") return t("emWeak");
+    if (c === "auth/email-already-in-use") return t("emInUse");
+    if (c === "auth/too-many-requests") return t("emTooMany");
+    if (c === "auth/operation-not-allowed") return t("emOff");
+    if (/^auth\/(invalid-credential|invalid-login-credentials|wrong-password|user-not-found)$/.test(c)) return t("emBadLogin");
+    return t("loginFailed");
+  }
+
+  function viewVerify() {
+    var u = Store.unverified;
+    app.innerHTML = '<div class="login-box panel"><div style="font-size:2.4rem">📩</div><h1>' + esc(t("emVerifyTitle")) + '</h1><p class="lead">' +
+      esc(t("emVerifyLead")).replace("{e}", function () { return "<b>" + esc(u.email) + "</b>"; }) + "</p>" +
+      '<p id="emMsg" class="small em-msg" role="alert"></p>' +
+      '<button class="btn block" id="vfBtn">' + esc(t("emVerified")) + "</button>" +
+      '<button class="linkbtn" id="rsBtn">' + esc(t("emResend")) + '</button><button class="linkbtn" id="otBtn">' + esc(t("emOther")) + "</button></div>";
+    $("#vfBtn").onclick = function () {
+      var btn = this; btn.disabled = true;
+      u.reload().then(function () {
+        if (u.emailVerified) { Store.recheck(); return; }
+        btn.disabled = false; $("#emMsg").textContent = t("emNotYet");
+      }).catch(function (e) { btn.disabled = false; $("#emMsg").textContent = emailError(e); });
+    };
+    $("#rsBtn").onclick = function () { var btn = this; btn.disabled = true; Store.sendVerify(u).then(function () { btn.disabled = false; }); };
+    $("#otBtn").onclick = function () { Store.logout(); };
+  }
+
+  // E-mail form: mode is "login", "register" or "reset"
+  function emailForm(mode, email) {
+    var box = $("#emBox");
+    if (!box) return;
+    var field = function (id, type, label, ac, extra) {
+      return '<label for="' + id + '">' + esc(label) + '</label><input type="' + type + '" id="' + id + '" autocomplete="' + ac + '"' + (extra || "") + ">";
+    };
+    var link = function (m, k) { return '<button type="button" class="linkbtn" data-em="' + m + '">' + esc(t(k)) + "</button>"; };
+    box.innerHTML = '<form id="emForm" class="em-form" novalidate>' +
+      (mode === "register" ? field("emName", "text", t("yourName"), "name", ' maxlength="40" placeholder="' + esc(t("namePh")) + '"') : "") +
+      field("emEmail", "email", t("emEmail"), "email", ' maxlength="200" inputmode="email"') +
+      (mode !== "reset" ? field("emPass", "password", t("emPass"), mode === "register" ? "new-password" : "current-password") : "") +
+      (mode === "register" ? '<p class="small muted">' + esc(t("emPassHelp")) + "</p>" : "") +
+      '<p id="emMsg" class="small em-msg" role="alert"></p>' +
+      '<button class="btn block" id="emBtn" type="submit">' + esc(t(mode === "login" ? "emLogin" : mode === "register" ? "emRegister" : "emReset")) + "</button></form>" +
+      (mode === "login" ? link("register", "emToRegister") + link("reset", "emForgot") : link("login", "emToLogin"));
+    $("#emEmail").value = email || "";
+    $all("[data-em]").forEach(function (b) { b.onclick = function () { emailForm(b.getAttribute("data-em"), $("#emEmail").value); }; });
+    $("#emForm").onsubmit = function (ev) {
+      ev.preventDefault();
+      var msg = $("#emMsg"), btn = $("#emBtn");
+      var fail = function (m) { btn.disabled = false; msg.textContent = m; };
+      var name = mode === "register" ? $("#emName").value.trim() : "";
+      var mail = $("#emEmail").value.trim();
+      var pass = mode === "reset" ? "" : $("#emPass").value;
+      msg.textContent = "";
+      if (mode === "register" && !name) return fail(t("nameRequired"));
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) return fail(t("emBadEmail"));
+      if (mode === "register" && pass.length < 8) return fail(t("emWeak"));
+      if (mode === "login" && !pass) return fail(t("emBadLogin"));
+      btn.disabled = true;
+      if (mode === "reset") {
+        Store.resetPassword(mail).then(function () { fail(t("emResetSent")); }, function (e) {
+          fail(e && e.code === "auth/user-not-found" ? t("emResetSent") : emailError(e));
+        });
+        return;
+      }
+      // On success the auth listener re-renders the page.
+      (mode === "register" ? Store.registerEmail(name, mail, pass) : Store.loginEmail(mail, pass)).catch(function (e) { fail(emailError(e)); });
+    };
+  }
+
   function viewLogin(next) {
+    if (USE_FIREBASE && Store.unverified) { viewVerify(); return; }
     var body;
     if (USE_FIREBASE) {
       body = '<button class="btn google block" id="gBtn">' +
         '<svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>' +
-        esc(t("loginGoogle")) + "</button>";
+        esc(t("loginGoogle")) + '</button><div class="or"><span>' + esc(t("emOr")) + '</span></div><div id="emBox"></div>';
     } else {
       body = '<div class="notice">' + esc(t("demoNotice")) + "</div>" +
         '<label for="nameIn" style="display:block;text-align:left;font-weight:700;margin-bottom:6px">' + esc(t("yourName")) + "</label>" +
@@ -462,6 +647,7 @@
           .catch(function () { btn.disabled = false; toast(t("loginFailed")); });
       };
       pendingNext = next;
+      emailForm("login", "");
     } else {
       var submit = function () {
         var name = $("#nameIn").value.trim();
@@ -1028,7 +1214,7 @@
     });
   }
 
-  // Record a login: once per browser session per account, plus every fresh Google sign-in.
+  // Record a login: once per browser session per account, plus every fresh sign-in.
   function logLogin(u) {
     if (!USE_FIREBASE || !u) return;
     var fresh = false, key = "seo-lms-loginlog-" + u.uid;
