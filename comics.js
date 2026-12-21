@@ -794,5 +794,56 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 17, date: "2026-12-24",
+    title: { ja: "くつを ぬいで ください", en: "Please take off your shoes", hi: "कृपया जूते उतारिए" },
+    key: { ja: "くつを ぬいで ください", ro: "kutsu o nuide kudasai", en: "Please take off your shoes", hi: "कृपया जूते उतारिए" },
+    point: {
+      ja: "「ぬいで ください」は「ぬぐ」の ていねいな おねがいです。にほんの いえでは、げんかんで くつを ぬいでから はいります。りょかんや びょういん、いざかやでも ぬぐ ことが あります。ぬいだ くつは、つまさきを ドアの ほうに むけて そろえると とても ていねいです。ひとの いえに はいる ときは「おじゃまします」と いいましょう。",
+      en: "\"Nuide kudasai\" is a polite request from \"nugu\" (to take off). In Japanese homes, you take off your shoes at the entrance (\"genkan\") before going in. Some inns, clinics and izakaya pubs ask you to do this too. It is very polite to line your shoes up with the toes facing the door. When you enter someone's home, say \"Ojama shimasu\".",
+      hi: "\"नुइदे कुदासाई\" क्रिया \"नुगु\" (उतारना) से बना विनम्र अनुरोध है। जापानी घरों में प्रवेश-द्वार (\"गेनकान\") पर जूते उतारकर ही अंदर जाते हैं। कुछ पारंपरिक होटलों, क्लिनिकों और इज़ाकाया (जापानी पब) में भी जूते उतारने होते हैं। उतारे हुए जूतों को दरवाज़े की ओर मुँह करके सीधा रखना बहुत शिष्ट माना जाता है। किसी के घर में जाते समय कहें \"ओजामा शिमास\"।"
+    },
+    words: [
+      ["くつ", "kutsu", "shoes", "जूते"],
+      ["げんかん", "genkan", "entrance (of a home)", "घर का प्रवेश-द्वार"],
+      ["あし", "ashi", "foot / leg", "पैर"]
+    ],
+    panels: [
+      {
+        bg: "home",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "wave", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "shock", mood: "surprised" }],
+        say: [
+          { to: 0, x: 82, y: 42, ja: "おじゃま\nします！", ro: "Ojama shimasu!", en: "Thanks for having me!", hi: "नमस्ते! अंदर आ रहा हूँ!", maxEm: 7 },
+          { to: 1, x: 230, y: 44, ja: "あっ！\nくつ！", ro: "A! Kutsu!", en: "Ah! Shoes!", hi: "अरे! जूते!", shout: true, maxEm: 6 }
+        ]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "smoke", x: 226, y: 200 }, { t: "sparkle", x: 268, y: 60 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "think", mood: "sweat" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [
+          { to: 0, x: 58, y: 44, ja: "くつ…？", ro: "Kutsu...?", en: "Shoes...?", hi: "जूते…?", think: true, maxEm: 5 },
+          { to: 1, x: 206, y: 42, ja: "「くつを\nぬいで ください」\nの いみだよ！", ro: "\"Kutsu o nuide kudasai\" no imi da yo!", en: "He means \"Please take off your shoes\"!", hi: "मतलब है \"कृपया जूते उतारिए\"!", maxEm: 9 }
+        ]
+      },
+      {
+        bg: "home",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "bow", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "excited" }],
+        say: [
+          { to: 0, x: 95, y: 42, ja: "ぬぎました！\nインドと\nおなじ！", ro: "Nugimashita! Indo to onaji!", en: "Shoes off! Same as in India!", hi: "उतार दिए! भारत जैसा ही है!", maxEm: 7 },
+          { to: 1, x: 232, y: 42, ja: "ありがとう！\nさあ、\nどうぞ！", ro: "Arigatō! Sā, dōzo!", en: "Thank you! Come on in!", hi: "शुक्रिया! आओ, अंदर आओ!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "uncle", x: 66, face: "r", pose: "point", mood: "happy" }, { who: "cow", x: 238, face: "l", pose: "stand", mood: "surprised" }],
+        say: [
+          { to: 0, x: 98, y: 44, ja: "モーさんも\nくつを ぬいで\nください！", ro: "Mō-san mo kutsu o nuide kudasai!", en: "Mo-san, shoes off too, please!", hi: "मो-सान, आप भी जूते उतारिए!", maxEm: 7 },
+          { to: 1, x: 236, y: 42, ja: "モ〜！\nこれは\nあしです！", ro: "Mō! Kore wa ashi desu!", en: "Moo! These are my feet!", hi: "मूँ! ये तो मेरे पैर हैं!", maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
