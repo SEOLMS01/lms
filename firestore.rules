@@ -30,6 +30,19 @@ service cloud.firestore {
         && request.resource.data.email is string && request.resource.data.email.size() <= 200
         && (request.resource.data.uid == '' || (request.auth != null && request.resource.data.uid == request.auth.uid));
     }
+    // ログイン履歴。ログインした本人が自分の分を1件追加だけできる。見る・消すのは管理者だけ。
+    match /loginLog/{id} {
+      allow read, delete: if isAdmin();
+      allow update: if false;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['at', 'clientAt', 'uid', 'kind', 'name', 'nickname', 'email', 'ua', 'ip', 'country', 'city'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.at == request.time
+        && request.resource.data.kind in ['login', 'session']
+        && request.resource.data.email is string && request.resource.data.email.size() <= 200
+        && request.resource.data.ua is string && request.resource.data.ua.size() <= 300
+        && request.resource.data.ip is string && request.resource.data.ip.size() <= 60;
+    }
     match /users/{uid} {
       allow read: if request.auth != null && (request.auth.uid == uid || isAdmin());
       allow write: if request.auth != null && request.auth.uid == uid;
