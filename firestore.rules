@@ -1,12 +1,39 @@
 // Firebase コンソール → Firestore Database → ルール に貼り付けて「公開」してください。
-// ADMIN_EMAIL を管理者の Google アカウントのメールアドレスに変えてください。
+// OWNER_EMAIL を、管理者を追加・削除できる担当者のメールアドレス（小文字）に変えてください。複数はカンマで区切ります。
+// それ以外の管理者は、サイトの管理画面（#/admin）から追加します。
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    function isAdmin() {
+    function isOwner() {
       return request.auth != null
         && request.auth.token.email_verified == true
-        && request.auth.token.email in ['ADMIN_EMAIL'];
+        && request.auth.token.email in ['OWNER_EMAIL'];
+    }
+    function isAdmin() {
+      return isOwner() || (request.auth != null
+        && request.auth.token.email_verified == true
+        && exists(/databases/$(database)/documents/admins/$(request.auth.token.email)));
+    }
+    // 追加された管理者の一覧と変更の記録。見る・変えるのは担当者（isOwner）だけ。記録は書き換え・削除できない。
+    match /admins/{email} {
+      allow read, delete: if isOwner();
+      allow update: if false;
+      allow create: if isOwner()
+        && request.resource.data.keys().hasOnly(['email', 'by', 'at'])
+        && request.resource.data.email == email && email == email.lower() && email.size() <= 200
+        && email.matches('[^@]+@[^@]+[.][^@]+')
+        && request.resource.data.by == request.auth.token.email
+        && request.resource.data.at == request.time;
+    }
+    match /adminLog/{id} {
+      allow read: if isOwner();
+      allow update, delete: if false;
+      allow create: if isOwner()
+        && request.resource.data.keys().hasOnly(['action', 'target', 'by', 'at'])
+        && request.resource.data.action in ['add', 'remove']
+        && request.resource.data.target is string && request.resource.data.target.size() <= 200
+        && request.resource.data.by == request.auth.token.email
+        && request.resource.data.at == request.time;
     }
     // アクセスカウンター（誰でも見られる。1ずつ増やす書き込みだけ許可）
     match /stats/visits {
@@ -18,9 +45,10 @@ service cloud.firestore {
         && ((request.resource.data.date == resource.data.date && request.resource.data.today == resource.data.today + 1)
             || (request.resource.data.date != resource.data.date && request.resource.data.today == 1));
     }
-    // 訪問履歴（IPアドレスなど）。だれでも1件追加だけできる。見る・消すのは管理者だけ。
+    // 訪問履歴（IPアドレスなど）。だれでも1件追加だけできる。見るのは管理者、消すのは担当者だけ。
     match /visitLog/{id} {
-      allow read, delete: if isAdmin();
+      allow read: if isAdmin();
+      allow delete: if isOwner();
       allow update: if false;
       allow create: if request.resource.data.keys().hasOnly(['at', 'clientAt', 'ip', 'country', 'region', 'city', 'isp', 'ua', 'lang', 'screen', 'page', 'ref', 'uid', 'name', 'email'])
         && request.resource.data.at == request.time
@@ -30,9 +58,10 @@ service cloud.firestore {
         && request.resource.data.email is string && request.resource.data.email.size() <= 200
         && (request.resource.data.uid == '' || (request.auth != null && request.resource.data.uid == request.auth.uid));
     }
-    // ログイン履歴。ログインした本人が自分の分を1件追加だけできる。見る・消すのは管理者だけ。
+    // ログイン履歴。ログインした本人が自分の分を1件追加だけできる。見るのは管理者、消すのは担当者だけ。
     match /loginLog/{id} {
-      allow read, delete: if isAdmin();
+      allow read: if isAdmin();
+      allow delete: if isOwner();
       allow update: if false;
       allow create: if request.auth != null
         && request.resource.data.keys().hasOnly(['at', 'clientAt', 'uid', 'kind', 'name', 'nickname', 'email', 'ua', 'ip', 'country', 'city'])

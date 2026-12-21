@@ -258,3 +258,13 @@ svg.koma { display: block; width: 100%; height: auto; background: #fff; }
 /* Administrator entrance */
 .admin-login { border-top: 6px solid #274838; }
 a.linkbtn { box-sizing: border-box; text-align: center; }
+
+/* Administrator list */
+.am-form label { display: block; font-weight: 700; margin: 10px 0 6px; }
+.am-row { display: flex; gap: 8px; flex-wrap: wrap; max-width: 560px; }
+.am-row input { flex: 1 1 220px; min-width: 0; min-height: 48px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; font: inherit; box-sizing: border-box; }
+.am-del { padding: 6px 12px; min-height: 40px; font-size: .9rem; white-space: nowrap; }
+.am-log { margin: 14px 0; }
+.am-log summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+#adminMgr b { overflow-wrap: anywhere; }
+.btn[hidden] { display: none; }

@@ -41,6 +41,13 @@
       adLoginTitle: "管理者ログイン", adLoginLead: "管理者専用の入口です。会社から案内されたアカウントで登録・ログインしてください。",
       adToRegister: "はじめての方：管理者アカウントを登録", adLearner: "受講者の方はこちら",
       adNotTitle: "管理者として登録されていません", adNotLead: "{e} には管理画面を見る権限がありません。管理者の方は、担当者に権限の追加を依頼してください。",
+      amTitle: "管理者の追加・削除", amLead: "この欄は人材紹介部の担当者だけに表示されます。ここに追加した方は、受講者の記録とログイン・訪問の履歴を見られます。担当者自身は一覧に表示されず、ここからは削除できません。",
+      amAdd: "追加", amDo: "追加する", amCancel: "やめる", amDel: "削除", amDelDo: "削除する", amNone: "追加された管理者はまだいません。",
+      amAsk: "{e} を管理者に追加しますか？受講者の氏名・メールアドレス・IPアドレスなどが見られるようになります。", amDomain: "会社とは別のドメインのアドレスです。つづりをご確認ください。",
+      amAskDel: "{e} を管理者から外しますか？受講者としてのアカウントと学習記録は残ります。",
+      amAdded: "{e} を追加しました。ご本人に、次のページからの登録・ログインをご案内ください。", amDeleted: "{e} を管理者から外しました。",
+      amDup: "このメールアドレスは追加済みです。", amErr: "変更できませんでした。もう一度お試しください。", amBy: "追加した人", amAt: "追加した日時",
+      amLog: "変更の記録", amWho: "操作した人", amWhat: "内容", amLogAdd: "追加", amLogDel: "削除",
       loginTitle: "ログイン", loginLead: "学習記録を保存するためにログインしてください。",
       loginGoogle: "Googleでログイン", demoNotice: "お試しモードです。記録はこの端末のブラウザだけに保存されます。",
       yourName: "お名前", namePh: "例：Raj Kumar", enter: "はじめる", nameRequired: "お名前を入力してください。",
@@ -113,6 +120,13 @@
       adLoginTitle: "Administrator login", adLoginLead: "This entrance is for administrators only. Please register or log in with the account your company told you to use.",
       adToRegister: "First time? Register an administrator account", adLearner: "Learners: go here",
       adNotTitle: "Not registered as an administrator", adNotLead: "{e} does not have permission to view the admin page. If you are an administrator, please ask the person in charge to add your access.",
+      amTitle: "Add or remove administrators", amLead: "Only the staff in charge can see this section. People added here can view learner records and the login and visit logs. The staff in charge are not listed and cannot be removed here.",
+      amAdd: "Add", amDo: "Yes, add", amCancel: "Cancel", amDel: "Remove", amDelDo: "Yes, remove", amNone: "No administrators have been added yet.",
+      amAsk: "Add {e} as an administrator? They will be able to see learners' names, e-mail addresses, IP addresses and more.", amDomain: "This address is outside your company's domain. Please check the spelling.",
+      amAskDel: "Remove {e} from the administrators? Their learner account and progress will remain.",
+      amAdded: "{e} was added. Please ask them to register or log in on this page:", amDeleted: "{e} was removed from the administrators.",
+      amDup: "This e-mail address has already been added.", amErr: "The change could not be made. Please try again.", amBy: "Added by", amAt: "Added on",
+      amLog: "Change history", amWho: "Changed by", amWhat: "Action", amLogAdd: "Added", amLogDel: "Removed",
       loginTitle: "Log in", loginLead: "Please log in to save your progress.",
       loginGoogle: "Sign in with Google", demoNotice: "Demo mode: your progress is saved only in this browser.",
       yourName: "Your name", namePh: "e.g. Raj Kumar", enter: "Start", nameRequired: "Please enter your name.",
@@ -185,6 +199,13 @@
       adLoginTitle: "एडमिन लॉग इन", adLoginLead: "यह प्रवेश केवल एडमिन के लिए है। कंपनी द्वारा बताए गए खाते से रजिस्टर या लॉग इन करें।",
       adToRegister: "पहली बार? एडमिन खाता रजिस्टर करें", adLearner: "छात्र यहाँ जाएँ",
       adNotTitle: "एडमिन के रूप में पंजीकृत नहीं", adNotLead: "{e} को एडमिन पेज देखने की अनुमति नहीं है। अगर आप एडमिन हैं, तो ज़िम्मेदार व्यक्ति से अनुमति जोड़ने को कहें।",
+      amTitle: "एडमिन जोड़ें या हटाएँ", amLead: "यह भाग केवल ज़िम्मेदार कर्मचारियों को दिखता है। यहाँ जोड़े गए लोग छात्रों के रिकॉर्ड और लॉग इन व विज़िट का इतिहास देख सकते हैं। ज़िम्मेदार कर्मचारी सूची में नहीं दिखते और यहाँ से हटाए नहीं जा सकते।",
+      amAdd: "जोड़ें", amDo: "हाँ, जोड़ें", amCancel: "रद्द करें", amDel: "हटाएँ", amDelDo: "हाँ, हटाएँ", amNone: "अभी तक कोई एडमिन नहीं जोड़ा गया है।",
+      amAsk: "{e} को एडमिन बनाएँ? वे छात्रों के नाम, ई-मेल, IP पते आदि देख सकेंगे।", amDomain: "यह पता आपकी कंपनी के डोमेन का नहीं है। कृपया वर्तनी जाँचें।",
+      amAskDel: "{e} को एडमिन से हटाएँ? उनका छात्र खाता और प्रगति बनी रहेगी।",
+      amAdded: "{e} को जोड़ दिया गया। उनसे इस पेज पर रजिस्टर या लॉग इन करने को कहें:", amDeleted: "{e} को एडमिन से हटा दिया गया।",
+      amDup: "यह ई-मेल पहले ही जोड़ा जा चुका है।", amErr: "बदलाव नहीं हो सका। कृपया फिर कोशिश करें।", amBy: "किसने जोड़ा", amAt: "कब जोड़ा",
+      amLog: "बदलाव का इतिहास", amWho: "किसने बदला", amWhat: "कार्य", amLogAdd: "जोड़ा", amLogDel: "हटाया",
       loginTitle: "लॉग इन", loginLead: "अपनी प्रगति सेव करने के लिए लॉग इन करें।",
       loginGoogle: "Google से लॉग इन करें", demoNotice: "डेमो मोड: आपकी प्रगति सिर्फ़ इसी ब्राउज़र में सेव होती है।",
       yourName: "आपका नाम", namePh: "उदा. Raj Kumar", enter: "शुरू करें", nameRequired: "कृपया अपना नाम लिखें।",
@@ -1103,13 +1124,15 @@
         '<div class="stats"><div class="stat"><div class="v">' + list.length + '</div><div class="l">' + esc(t("learners")) + '</div></div>' +
         '<div class="stat"><div class="v">' + tested.length + '</div><div class="l">' + esc(t("tests")) + '</div></div>' +
         '<div class="stat"><div class="v">' + avg + '</div><div class="l">' + esc(t("avgLevel")) + "</div></div></div>" +
-        '<div class="actions"><button class="btn secondary" id="reloadBtn">↻ ' + esc(t("reload")) + '</button><button class="btn" id="csvBtn">⬇ ' + esc(t("csv")) + "</button></div>" +
+        '<div class="actions"><button class="btn secondary" id="reloadBtn">↻ ' + esc(t("reload")) + '</button><button class="btn" id="csvBtn">⬇ ' + esc(t("csv")) + '</button><button class="btn secondary" id="amJump" hidden>🛡️ ' + esc(t("amTitle")) + "</button></div>" +
         '<div class="table-wrap"><table><thead><tr><th>' + [t("name"), t("email"), t("level"), t("score"), t("tests"), t("lessonsDone"), t("videosDone"), t("lastActive"), t("lastLogin"), t("loginCount")].map(esc).join("</th><th>") +
         "</th></tr></thead><tbody>" + rows + "</tbody></table></div>" +
+        '<div id="adminMgr"></div>' +
         '<h2 id="loginLog">🔑 ' + esc(t("llTitle")) + '</h2><div id="loginLogBox"><div class="spinner">' + esc(t("loading")) + "</div></div>" +
         '<h2 id="visitLog">🌐 ' + esc(t("vlTitle")) + '</h2><div id="visitLogBox"><div class="spinner">' + esc(t("loading")) + "</div></div>";
 
       $("#reloadBtn").onclick = viewAdmin;
+      loadAdminMgr();
       loadLoginLog();
       loadVisitLog();
       $("#csvBtn").onclick = function () {
@@ -1128,6 +1151,69 @@
     }).catch(function (e) {
       app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><div class="notice">' + esc(t("adminOnly")) + '<br><span class="small muted">' + esc(e && e.message) + "</span></div>";
     });
+  }
+
+  // Administrator list (Firestore: admins/{e-mail}, history in adminLog).
+  // Only the owners named in the Firestore rules can read or change it, so for everyone else this section stays hidden.
+  function loadAdminMgr(msg) {
+    if (!document.getElementById("adminMgr")) return;
+    Promise.all([
+      Store.db.collection("admins").get(),
+      Store.db.collection("adminLog").orderBy("at", "desc").limit(50).get()
+    ]).then(function (r) {
+      var box = document.getElementById("adminMgr");
+      if (!box) return;
+      var list = [], log = [];
+      r[0].forEach(function (d) { var x = d.data(); x.id = d.id; list.push(x); });
+      r[1].forEach(function (d) { log.push(d.data()); });
+      var when = function (v) { return v.at && v.at.toDate ? fmtDate(v.at.toDate().toISOString()) : "-"; };
+      var fill = function (k, e) { return esc(t(k)).replace("{e}", function () { return "<b>" + esc(e) + "</b>"; }); };
+      var head = function (ks) { return '<div class="table-wrap"><table><thead><tr>' + ks.map(function (k) { return "<th>" + (k ? esc(t(k)) : "") + "</th>"; }).join("") + "</tr></thead><tbody>"; };
+      box.innerHTML = '<h2>🛡️ ' + esc(t("amTitle")) + '</h2><p class="small muted">' + esc(t("amLead")) + "</p>" +
+        '<form id="amForm" class="am-form" novalidate><label for="amEmail">' + esc(t("emEmail")) + '</label><div class="am-row"><input type="email" id="amEmail" maxlength="200" autocomplete="off" inputmode="email"><button class="btn" type="submit">＋ ' + esc(t("amAdd")) + "</button></div></form>" +
+        '<div id="amMsg" role="status" aria-live="polite">' + (msg ? '<div class="notice">' + msg(fill) + "</div>" : "") + "</div>" +
+        (list.length ? head(["email", "amBy", "amAt", ""]) + list.map(function (a, i) {
+          return "<tr><td>" + esc(a.id) + '</td><td class="small">' + esc(a.by) + '</td><td class="small">' + esc(when(a)) + '</td><td><button class="btn secondary am-del" data-i="' + i + '">' + esc(t("amDel")) + "</button></td></tr>";
+        }).join("") + "</tbody></table></div>" : '<p class="muted">' + esc(t("amNone")) + "</p>") +
+        (log.length ? '<details class="am-log"><summary>' + esc(t("amLog")) + "</summary>" + head(["vlTime", "amWho", "amWhat", "email"]) + log.map(function (v) {
+          return '<tr><td class="small">' + esc(when(v)) + '</td><td class="small">' + esc(v.by) + "</td><td>" + esc(t(v.action === "add" ? "amLogAdd" : "amLogDel")) + '</td><td class="small">' + esc(v.target) + "</td></tr>";
+        }).join("") + "</tbody></table></div></details>" : "");
+      var jump = document.getElementById("amJump");
+      if (jump) { jump.hidden = false; jump.onclick = function () { box.scrollIntoView({ behavior: "smooth" }); }; }
+
+      var say = function (html) { $("#amMsg").innerHTML = '<div class="notice">' + html + "</div>"; };
+      var ask = function (html, yes, run) {
+        say(html + '<div class="actions"><button class="btn" id="amYes">' + esc(t(yes)) + '</button><button class="btn secondary" id="amNo">' + esc(t("amCancel")) + "</button></div>");
+        $("#amNo").onclick = function () { $("#amMsg").innerHTML = ""; };
+        $("#amYes").onclick = function () { this.disabled = true; run(); };
+        $("#amYes").focus();
+      };
+      var change = function (action, email, done) {
+        var by = String(Store.user.email).toLowerCase(), now = firebase.firestore.FieldValue.serverTimestamp();
+        var ref = Store.db.collection("admins").doc(email), b = Store.db.batch();
+        if (action === "add") b.set(ref, { email: email, by: by, at: now }); else b.delete(ref);
+        b.set(Store.db.collection("adminLog").doc(), { action: action, target: email, by: by, at: now });
+        b.commit().then(function () { loadAdminMgr(done); }).catch(function () { say(esc(t("amErr"))); });
+      };
+      $("#amForm").onsubmit = function (ev) {
+        ev.preventDefault();
+        var e = $("#amEmail").value.trim().toLowerCase();
+        if (!/^[^\s@\/]+@[^\s@\/]+\.[^\s@\/]+$/.test(e)) { say(esc(t("emBadEmail"))); return; }
+        if (list.some(function (a) { return a.id === e; })) { say(esc(t("amDup"))); return; }
+        var other = e.split("@")[1] !== String(Store.user.email).toLowerCase().split("@")[1];
+        ask(fill("amAsk", e) + (other ? "<br><b>⚠️ " + esc(t("amDomain")) + "</b>" : ""), "amDo", function () {
+          var url = location.origin + location.pathname + "#/admin";
+          change("add", e, function (f) { return f("amAdded", e) + "<br>" + esc(url); });
+        });
+      };
+      $all(".am-del").forEach(function (b) {
+        b.onclick = function () {
+          var e = list[+b.getAttribute("data-i")].id;
+          ask(fill("amAskDel", e), "amDelDo", function () { change("remove", e, function (f) { return f("amDeleted", e); }); });
+          $("#amMsg").scrollIntoView({ block: "center" });
+        };
+      });
+    }).catch(function () { /* not an owner: keep hidden */ });
   }
 
   // Visit log (Firestore: visitLog/{auto id}) - admin only
