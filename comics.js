@@ -845,5 +845,52 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 18, date: "2026-12-25",
+    title: { ja: "しゃしんを とって もらえますか？", en: "Could you take a photo?", hi: "क्या आप फ़ोटो खींच देंगे?" },
+    key: { ja: "しゃしんを とって もらえますか", ro: "shashin o totte moraemasu ka", en: "Could you take a photo for me?", hi: "क्या आप मेरी फ़ोटो खींच देंगे?" },
+    point: {
+      ja: "「〜て もらえますか」は、ていねいに おねがいする ときの いいかたです。しらない ひとには、さいしょに「すみません」と いいましょう。しごとでも「おしえて もらえますか」「てつだって もらえますか」のように つかえます。しゃしんを とる ときの あいずは「はい、チーズ！」。おてらや おみせでは、とる まえに「しゃしんを とっても いいですか？」と ききましょう。",
+      en: "\"~te moraemasu ka\" is a polite way to ask someone to do something for you. With strangers, start with \"Sumimasen\" (Excuse me). It is useful at work too: \"Oshiete moraemasu ka\" (Could you tell me?) and \"Tetsudatte moraemasu ka\" (Could you help me?). When taking a photo, Japanese people say \"Hai, chīzu!\" (Say cheese!). In temples and shops, first ask \"Shashin o totte mo ii desu ka?\" (May I take a photo?).",
+      hi: "\"~ते मोराएमास का\" किसी से विनम्रता से कोई काम करने का अनुरोध करने का तरीका है। अनजान व्यक्ति से बात करते समय पहले \"सुमिमासेन\" (सुनिए) कहें। यह काम पर भी उपयोगी है: \"ओशिएते मोराएमास का\" (क्या आप मुझे बता देंगे?) और \"तेत्सुदात्ते मोराएमास का\" (क्या आप मेरी मदद कर देंगे?)। फ़ोटो खींचते समय जापानी लोग \"हाई, चीज़ु!\" (से चीज़!) कहते हैं। मंदिरों और दुकानों में पहले पूछें \"शाशिन ओ तोत्ते मो ई देस का?\" (क्या मैं फ़ोटो खींच सकता/सकती हूँ?)।"
+    },
+    words: [
+      ["しゃしん", "shashin", "photo", "फ़ोटो"],
+      ["とります", "torimasu", "to take (a photo)", "(फ़ोटो) खींचना"],
+      ["きれい", "kirei", "beautiful", "सुंदर"]
+    ],
+    panels: [
+      {
+        bg: "japan",
+        fx: [{ t: "sparkle", x: 262, y: 100 }],
+        chars: [{ who: "arjun", x: 90, face: "r", pose: "think", mood: "happy" }],
+        say: [{ to: 0, x: 200, y: 46, ja: "きれい！\nしゃしんが\nほしいなあ…", ro: "Kirei! Shashin ga hoshii nā...", en: "Beautiful! I want a photo here...", hi: "कितना सुंदर! यहाँ मेरी एक फ़ोटो हो जाए…", think: true, maxEm: 8 }]
+      },
+      {
+        bg: "japan",
+        fx: [{ t: "smoke", x: 226, y: 200 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "stand", mood: "surprised" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 190, y: 44, ja: "「しゃしんを\nとって\nもらえますか？」", ro: "\"Shashin o totte moraemasu ka?\"", en: "Ask \"Shashin o totte moraemasu ka?\"", hi: "कहो \"शाशिन ओ तोत्ते मोराएमास का?\"", maxEm: 9 }]
+      },
+      {
+        bg: "japan",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "bow", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "excited" }],
+        say: [
+          { to: 0, x: 104, y: 42, ja: "しゃしんを\nとって\nもらえますか？", ro: "Shashin o totte moraemasu ka?", en: "Could you take a photo for me?", hi: "क्या आप मेरी फ़ोटो खींच देंगे?", maxEm: 7 },
+          { to: 1, x: 240, y: 42, ja: "いいよ！\nはい、\nチーズ！", ro: "Ii yo! Hai, chīzu!", en: "Sure! Say cheese!", hi: "ज़रूर! से चीज़!", maxEm: 6 }
+        ]
+      },
+      {
+        bg: "japan",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "arjun", x: 122, face: "r", pose: "shock", mood: "surprised" }, { who: "cow", x: 146, face: "r", pose: "stand", mood: "happy", s: 1.2 }],
+        sfx: [{ text: "カシャッ!!", x: 240, y: 200, size: 20, rot: -8 }],
+        say: [
+          { to: 0, x: 94, y: 38, ja: "ぼくが\nみえない！", ro: "Boku ga mienai!", en: "You can't see me!", hi: "मैं तो दिख ही नहीं रहा!", maxEm: 7 },
+          { to: 1, x: 226, y: 32, ja: "はい、\nモ〜ズ！", ro: "Hai, mōzu!", en: "Say moo-eese!", hi: "से मूँ-ज़!", maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
