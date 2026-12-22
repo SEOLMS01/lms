@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T06:46+09:00",
+ "updated": "2026-12-22T18:56+09:00",
  "japan": [
+  {
+   "title": "グリーンランド首相、アメリカによる拘束を想定していたと 対応策も準備",
+   "link": "https://www.bbc.com/japanese/articles/cwx2200g75dlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-22T15:47+09:00"
+  },
   {
    "title": "イスラエル、新政権への抗議デモ相次ぐ 暴力に「屈しない」とアイゼンコット首相",
    "link": "https://www.bbc.com/japanese/articles/c61kk30mwlnko?at_medium=RSS&at_campaign=rss",
@@ -16,22 +24,6 @@
    "lang": "ja",
    "home": "https://www.bbc.com/japanese",
    "date": "2026-12-19T14:24+09:00"
-  },
-  {
-   "title": "バーナム英首相、イギリスは「博物館国家」であってはならないと 貴族院廃止の意図説明",
-   "link": "https://www.bbc.com/japanese/articles/cqwy4ynnde1zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-19T12:46+09:00"
-  },
-  {
-   "title": "バーナム氏、貴族院の廃止を10カ年計画で発表 王室は詳細について確約求める",
-   "link": "https://www.bbc.com/japanese/articles/cm2l55w4l1kjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-18T15:32+09:00"
   },
   {
    "title": "モロッコ、初の駐イスラエル大使を任命 アイゼンコット首相のルーツ歓迎",
@@ -50,6 +42,22 @@
    "date": "2026-12-11T10:18+09:00"
   },
   {
+   "title": "バーナム英首相、ウクライナめぐる英の対ロ政策は不変と主張 「戦略的敗北」発言が国内で物議",
+   "link": "https://www.bbc.com/japanese/articles/cvde18gde97xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-16T11:28+09:00"
+  },
+  {
+   "title": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
+   "link": "https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia",
+   "date": "2026-12-22T11:57+09:00"
+  },
+  {
    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -64,17 +72,33 @@
    "lang": "en",
    "home": "https://www.bbc.com/news/world/asia",
    "date": "2026-12-18T17:12+09:00"
-  },
-  {
-   "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-   "link": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world",
-   "date": "2026-12-21T21:15+09:00"
   }
  ],
  "india": [
+  {
+   "title": "India bans foreigners from joining anti-government protests",
+   "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-22T16:46+09:00"
+  },
+  {
+   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-22T08:06+09:00"
+  },
+  {
+   "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-22T16:53+09:00"
+  },
   {
    "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
    "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
@@ -82,6 +106,14 @@
    "lang": "en",
    "home": "https://www.bbc.com/news/world/asia/india",
    "date": "2026-12-21T09:12+09:00"
+  },
+  {
+   "title": "Stokes named Kolkata Knight Riders captain",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-22T00:34+09:00"
   },
   {
    "title": "India mine blast toll rises to 42 as search for missing workers continues",
@@ -92,84 +124,52 @@
    "date": "2026-12-18T15:13+09:00"
   },
   {
-   "title": "A little boy's thank you letter takes this Indian film to Oscars",
-   "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-19T09:01+09:00"
-  },
-  {
-   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-17T15:22+09:00"
-  },
-  {
-   "title": "Two Indian sailors missing after fire breaks out on tanker off Djibouti's coast",
-   "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-17T23:42+09:00"
-  },
-  {
-   "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-   "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-17T10:42+09:00"
-  },
-  {
-   "title": "क्या रूस अंतरिक्ष में परमाणु हथियार तैनात करने की तैयारी कर रहा है?",
-   "link": "https://www.bbc.com/hindi/articles/cv1jjld66y0ro?at_medium=RSS&at_campaign=rss",
+   "title": "क्या कर्नाटक को अपना अलग झंडा मिलने जा रहा है? विधानसभा में विधेयक पारित",
+   "link": "https://www.bbc.com/hindi/articles/c64ggx4emg50o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-22T00:53+09:00"
+   "date": "2026-12-22T18:37+09:00"
   },
   {
-   "title": "लोकसभा में कल्याण बनर्जी और यूसुफ़ पठान के बीच तीखी बहस क्यों हुई?",
-   "link": "https://www.bbc.co.uk/hindi/live/cvwyy58kk27dt?at_medium=RSS&at_campaign=rss",
+   "title": "रिपोर्ट में दावा- इराक़ में अमेरिकी ड्रोन हमले में आईआरजीसी के तीन अधिकारियों की मौत",
+   "link": "https://www.bbc.co.uk/hindi/live/c64ggdlvdjq3t?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
    "date": null
   },
   {
-   "title": "बांग्लादेश: शेख़ हसीना का समर्थन करने पर गिरफ़्तार हुईं एक्ट्रेस माहिया माही कौन हैं?",
-   "link": "https://www.bbc.com/hindi/articles/cm04492qr47go?at_medium=RSS&at_campaign=rss",
+   "title": "शाहरुख़ की फ़िल्म 'किंग' में नुसरत फ़तह अली ख़ान का गाना, पाकिस्तान में इसको लेकर कैसी चर्चा",
+   "link": "https://www.bbc.com/hindi/articles/cqkgg2nl665lo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-21T22:55+09:00"
+   "date": "2026-12-22T17:09+09:00"
   },
   {
-   "title": "लंदन में बलात्कार के आरोपों के बाद दो सऊदी राजनयिक देश छोड़कर भागे, सऊदी अरब को ब्रिटेन की चेतावनी",
-   "link": "https://www.bbc.com/hindi/articles/cwm22n00z37eo?at_medium=RSS&at_campaign=rss",
+   "title": "पीएसएल की टीम का राजस्थान रॉयल्स पर तंज़, 'आईपीएल के 19 सीजन में सिर्फ़ एक ट्रॉफ़ी', 2008 के मैच का क्यों किया ज़िक्र",
+   "link": "https://www.bbc.com/hindi/articles/cm2kkdxqqg1do?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-21T23:35+09:00"
+   "date": "2026-12-22T15:30+09:00"
   },
   {
-   "title": "बिग बॉस में क़ाज़ी तौक़ीर के विनर नहीं बनने से जम्मू-कश्मीर में उनके फैंस हुए मायूस",
-   "link": "https://www.bbc.com/hindi/watch/cwjddk4xrn9ro?at_medium=RSS&at_campaign=rss",
+   "title": "'बार-बार वही पुरानी और घिसी-पिटी बातें', पाकिस्तान के आरोपों पर भारत ने क्या कहा?",
+   "link": "https://www.bbc.com/hindi/articles/cvp88eep0weno?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-22T00:11+09:00"
+   "date": "2026-12-22T12:04+09:00"
   },
   {
-   "title": "केरल का 'वीरप्पन': वन विभाग के लिए 35 साल तक चुनौती बना रहा शख़्स कैसे हुआ गिरफ़्तार?",
-   "link": "https://www.bbc.com/hindi/articles/ck62245gd3j1o?at_medium=RSS&at_campaign=rss",
+   "title": "'मुझे लगता है कि गर्भनिरोधक इंजेक्शन की वजह से चार ब्रेन ट्यूमर हुए'",
+   "link": "https://www.bbc.com/hindi/articles/cmx2xx4g3zp0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-21T21:17+09:00"
+   "date": "2026-12-22T13:53+09:00"
   }
  ]
 }
