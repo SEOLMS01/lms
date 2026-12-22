@@ -41,7 +41,8 @@
       adLoginTitle: "管理者ログイン", adLoginLead: "管理者専用の入口です。会社から案内されたアカウントで登録・ログインしてください。",
       adToRegister: "はじめての方：管理者アカウントを登録", adLearner: "受講者の方はこちら",
       adNotTitle: "管理者として登録されていません", adNotLead: "{e} には管理画面を見る権限がありません。管理者の方は、担当者に権限の追加を依頼してください。",
-      amTitle: "管理者の追加・削除", amLead: "この欄は人材紹介部の担当者だけに表示されます。ここに追加した方は、受講者の記録とログイン・訪問の履歴を見られます。担当者自身は一覧に表示されず、ここからは削除できません。",
+      amTitle: "管理者一覧（追加・削除）", amLead: "この欄は人材紹介部の担当者だけに表示されます。追加した管理者は、受講者の記録とログイン・訪問の履歴を見られます。担当者は、ここからは削除できません。",
+      amCount: "管理者 {n}名", amRole: "区分", amOwner: "担当者", amViewer: "管理者（見るだけ）", amState: "登録", amReg: "登録済み", amUnreg: "未登録", amFixed: "削除不可",
       amAdd: "追加", amDo: "追加する", amCancel: "やめる", amDel: "削除", amDelDo: "削除する", amNone: "追加された管理者はまだいません。",
       amAsk: "{e} を管理者に追加しますか？受講者の氏名・メールアドレス・IPアドレスなどが見られるようになります。", amDomain: "会社とは別のドメインのアドレスです。つづりをご確認ください。",
       amAskDel: "{e} を管理者から外しますか？受講者としてのアカウントと学習記録は残ります。",
@@ -120,7 +121,8 @@
       adLoginTitle: "Administrator login", adLoginLead: "This entrance is for administrators only. Please register or log in with the account your company told you to use.",
       adToRegister: "First time? Register an administrator account", adLearner: "Learners: go here",
       adNotTitle: "Not registered as an administrator", adNotLead: "{e} does not have permission to view the admin page. If you are an administrator, please ask the person in charge to add your access.",
-      amTitle: "Add or remove administrators", amLead: "Only the staff in charge can see this section. People added here can view learner records and the login and visit logs. The staff in charge are not listed and cannot be removed here.",
+      amTitle: "Administrators (add / remove)", amLead: "Only the staff in charge can see this section. Administrators added here can view learner records and the login and visit logs. The staff in charge cannot be removed here.",
+      amCount: "Administrators: {n}", amRole: "Role", amOwner: "Staff in charge", amViewer: "Administrator (view only)", amState: "Account", amReg: "Registered", amUnreg: "Not registered", amFixed: "Fixed",
       amAdd: "Add", amDo: "Yes, add", amCancel: "Cancel", amDel: "Remove", amDelDo: "Yes, remove", amNone: "No administrators have been added yet.",
       amAsk: "Add {e} as an administrator? They will be able to see learners' names, e-mail addresses, IP addresses and more.", amDomain: "This address is outside your company's domain. Please check the spelling.",
       amAskDel: "Remove {e} from the administrators? Their learner account and progress will remain.",
@@ -199,7 +201,8 @@
       adLoginTitle: "एडमिन लॉग इन", adLoginLead: "यह प्रवेश केवल एडमिन के लिए है। कंपनी द्वारा बताए गए खाते से रजिस्टर या लॉग इन करें।",
       adToRegister: "पहली बार? एडमिन खाता रजिस्टर करें", adLearner: "छात्र यहाँ जाएँ",
       adNotTitle: "एडमिन के रूप में पंजीकृत नहीं", adNotLead: "{e} को एडमिन पेज देखने की अनुमति नहीं है। अगर आप एडमिन हैं, तो ज़िम्मेदार व्यक्ति से अनुमति जोड़ने को कहें।",
-      amTitle: "एडमिन जोड़ें या हटाएँ", amLead: "यह भाग केवल ज़िम्मेदार कर्मचारियों को दिखता है। यहाँ जोड़े गए लोग छात्रों के रिकॉर्ड और लॉग इन व विज़िट का इतिहास देख सकते हैं। ज़िम्मेदार कर्मचारी सूची में नहीं दिखते और यहाँ से हटाए नहीं जा सकते।",
+      amTitle: "एडमिन सूची (जोड़ें / हटाएँ)", amLead: "यह भाग केवल ज़िम्मेदार कर्मचारियों को दिखता है। यहाँ जोड़े गए एडमिन छात्रों के रिकॉर्ड और लॉग इन व विज़िट का इतिहास देख सकते हैं। ज़िम्मेदार कर्मचारी यहाँ से हटाए नहीं जा सकते।",
+      amCount: "एडमिन: {n}", amRole: "भूमिका", amOwner: "ज़िम्मेदार कर्मचारी", amViewer: "एडमिन (केवल देखना)", amState: "खाता", amReg: "रजिस्टर्ड", amUnreg: "रजिस्टर नहीं", amFixed: "स्थायी",
       amAdd: "जोड़ें", amDo: "हाँ, जोड़ें", amCancel: "रद्द करें", amDel: "हटाएँ", amDelDo: "हाँ, हटाएँ", amNone: "अभी तक कोई एडमिन नहीं जोड़ा गया है।",
       amAsk: "{e} को एडमिन बनाएँ? वे छात्रों के नाम, ई-मेल, IP पते आदि देख सकेंगे।", amDomain: "यह पता आपकी कंपनी के डोमेन का नहीं है। कृपया वर्तनी जाँचें।",
       amAskDel: "{e} को एडमिन से हटाएँ? उनका छात्र खाता और प्रगति बनी रहेगी।",
@@ -1132,6 +1135,7 @@
         '<h2 id="visitLog">🌐 ' + esc(t("vlTitle")) + '</h2><div id="visitLogBox"><div class="spinner">' + esc(t("loading")) + "</div></div>";
 
       $("#reloadBtn").onclick = viewAdmin;
+      adminUsers = list;
       loadAdminMgr();
       loadLoginLog();
       loadVisitLog();
@@ -1155,26 +1159,39 @@
 
   // Administrator list (Firestore: admins/{e-mail}, history in adminLog).
   // Only the owners named in the Firestore rules can read or change it, so for everyone else this section stays hidden.
+  // config/owners is a readable copy of the owner list in the rules; the rules only accept an exact copy.
+  var adminUsers = [];
   function loadAdminMgr(msg) {
     if (!document.getElementById("adminMgr")) return;
     Promise.all([
       Store.db.collection("admins").get(),
-      Store.db.collection("adminLog").orderBy("at", "desc").limit(50).get()
+      Store.db.collection("adminLog").orderBy("at", "desc").limit(50).get(),
+      Store.db.collection("config").doc("owners").get().then(function (d) { return (d.exists && d.data().emails) || []; }).catch(function () { return []; })
     ]).then(function (r) {
       var box = document.getElementById("adminMgr");
       if (!box) return;
-      var list = [], log = [];
+      var list = [], log = [], owners = r[2], names = {};
+      adminUsers.forEach(function (u) { if (u.email) names[String(u.email).toLowerCase()] = u.name || u.nickname || "-"; });
       r[0].forEach(function (d) { var x = d.data(); x.id = d.id; list.push(x); });
       r[1].forEach(function (d) { log.push(d.data()); });
+      list = list.filter(function (a) { return owners.indexOf(a.id) < 0; });
+      var person = function (e, role, by, btn) {
+        var reg = Object.prototype.hasOwnProperty.call(names, e);
+        return "<tr><td>" + esc(reg ? names[e] : "-") + '</td><td class="small">' + esc(e) + '</td><td><span class="badge' + (role === "amOwner" ? " red" : "") + '">' + esc(t(role)) + "</span></td><td>" +
+          (reg ? "✅ " : "⚠️ ") + esc(t(reg ? "amReg" : "amUnreg")) + '</td><td class="small">' + by + "</td><td>" + btn + "</td></tr>";
+      };
       var when = function (v) { return v.at && v.at.toDate ? fmtDate(v.at.toDate().toISOString()) : "-"; };
       var fill = function (k, e) { return esc(t(k)).replace("{e}", function () { return "<b>" + esc(e) + "</b>"; }); };
       var head = function (ks) { return '<div class="table-wrap"><table><thead><tr>' + ks.map(function (k) { return "<th>" + (k ? esc(t(k)) : "") + "</th>"; }).join("") + "</tr></thead><tbody>"; };
       box.innerHTML = '<h2>🛡️ ' + esc(t("amTitle")) + '</h2><p class="small muted">' + esc(t("amLead")) + "</p>" +
         '<form id="amForm" class="am-form" novalidate><label for="amEmail">' + esc(t("emEmail")) + '</label><div class="am-row"><input type="email" id="amEmail" maxlength="200" autocomplete="off" inputmode="email"><button class="btn" type="submit">＋ ' + esc(t("amAdd")) + "</button></div></form>" +
         '<div id="amMsg" role="status" aria-live="polite">' + (msg ? '<div class="notice">' + msg(fill) + "</div>" : "") + "</div>" +
-        (list.length ? head(["email", "amBy", "amAt", ""]) + list.map(function (a, i) {
-          return "<tr><td>" + esc(a.id) + '</td><td class="small">' + esc(a.by) + '</td><td class="small">' + esc(when(a)) + '</td><td><button class="btn secondary am-del" data-i="' + i + '">' + esc(t("amDel")) + "</button></td></tr>";
-        }).join("") + "</tbody></table></div>" : '<p class="muted">' + esc(t("amNone")) + "</p>") +
+        "<h3>" + esc(t("amCount").replace("{n}", owners.length + list.length)) + "</h3>" +
+        (owners.length + list.length ? head(["name", "email", "amRole", "amState", "amBy", ""]) +
+          owners.map(function (e) { return person(e, "amOwner", "-", '<span class="small muted">' + esc(t("amFixed")) + "</span>"); }).join("") +
+          list.map(function (a, i) {
+            return person(a.id, "amViewer", esc(a.by) + '<div class="muted">' + esc(when(a)) + "</div>", '<button class="btn secondary am-del" data-i="' + i + '">' + esc(t("amDel")) + "</button>");
+          }).join("") + "</tbody></table></div>" : '<p class="muted">' + esc(t("amNone")) + "</p>") +
         (log.length ? '<details class="am-log"><summary>' + esc(t("amLog")) + "</summary>" + head(["vlTime", "amWho", "amWhat", "email"]) + log.map(function (v) {
           return '<tr><td class="small">' + esc(when(v)) + '</td><td class="small">' + esc(v.by) + "</td><td>" + esc(t(v.action === "add" ? "amLogAdd" : "amLogDel")) + '</td><td class="small">' + esc(v.target) + "</td></tr>";
         }).join("") + "</tbody></table></div></details>" : "");
@@ -1199,7 +1216,7 @@
         ev.preventDefault();
         var e = $("#amEmail").value.trim().toLowerCase();
         if (!/^[^\s@\/]+@[^\s@\/]+\.[^\s@\/]+$/.test(e)) { say(esc(t("emBadEmail"))); return; }
-        if (list.some(function (a) { return a.id === e; })) { say(esc(t("amDup"))); return; }
+        if (owners.indexOf(e) >= 0 || list.some(function (a) { return a.id === e; })) { say(esc(t("amDup"))); return; }
         var other = e.split("@")[1] !== String(Store.user.email).toLowerCase().split("@")[1];
         ask(fill("amAsk", e) + (other ? "<br><b>⚠️ " + esc(t("amDomain")) + "</b>" : ""), "amDo", function () {
           var url = location.origin + location.pathname + "#/admin";

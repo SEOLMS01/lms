@@ -4,10 +4,13 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    function ownerEmails() {
+      return ['OWNER_EMAIL'];
+    }
     function isOwner() {
       return request.auth != null
         && request.auth.token.email_verified == true
-        && request.auth.token.email in ['OWNER_EMAIL'];
+        && request.auth.token.email in ownerEmails();
     }
     function isAdmin() {
       return isOwner() || (request.auth != null
@@ -24,6 +27,14 @@ service cloud.firestore {
         && email.matches('[^@]+@[^@]+[.][^@]+')
         && request.resource.data.by == request.auth.token.email
         && request.resource.data.at == request.time;
+    }
+    // 管理画面の一覧に出す担当者の写し。上の ownerEmails() と同じ内容しか保存できない。
+    match /config/owners {
+      allow read: if isOwner();
+      allow delete: if false;
+      allow create, update: if isOwner()
+        && request.resource.data.keys().hasOnly(['emails'])
+        && request.resource.data.emails == ownerEmails();
     }
     match /adminLog/{id} {
       allow read: if isOwner();
