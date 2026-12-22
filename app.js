@@ -334,6 +334,16 @@
             return;
           }
           if (!u) { Store.user = null; Store.admin = false; Store.data = emptyData(); Store.ready = true; onChange(); return; }
+          // The sign-in token may have been issued before the address was confirmed. The Firestore rules read
+          // the token, so refresh it before the first read; otherwise an administrator is not recognised.
+          u.getIdTokenResult().then(function (r) {
+            if (!r.claims.email_verified) return u.getIdToken(true);
+          }).catch(function () {}).then(function () {
+            var now = Store.auth.currentUser;
+            if (now && now.uid === u.uid) loadUser(u);
+          });
+        };
+        var loadUser = function (u) {
           Store.user = { uid: u.uid, name: u.displayName || u.email, email: u.email || "", photo: u.photoURL || "" };
           Store.db.collection("users").doc(u.uid).get().then(function (snap) {
             var d = snap.exists ? snap.data() : {};
