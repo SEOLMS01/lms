@@ -268,3 +268,15 @@ a.linkbtn { box-sizing: border-box; text-align: center; }
 .am-log summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
 #adminMgr b { overflow-wrap: anywhere; }
 .btn[hidden] { display: none; }
+
+/* ---------- Video progress ---------- */
+.vno { color: var(--red); font-weight: 800; font-size: .85rem; }
+.va-tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.va-tools select, .va-tools input[type=text] { flex: 1 1 200px; width: auto; min-width: 0; min-height: 48px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: #fff; color: var(--text); font: inherit; }
+.va-c { text-align: center; }
+td.va-c.done { background: var(--ok-soft); color: var(--ok); font-weight: 700; }
+td.va-c.part { background: #fff8e1; }
+.va-name .linkbtn { width: auto; min-height: 32px; margin: 0; padding: 0; text-align: left; }
+.va-bar { display: flex; align-items: center; gap: 8px; }
+.va-bar .bar { flex: 1; min-width: 80px; margin: 0; }
+.va-detail th, .va-detail td { padding: 6px 8px; }
