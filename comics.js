@@ -892,5 +892,54 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 19, date: "2026-12-26",
+    title: { ja: "にくは はいって いますか？", en: "Does it have meat in it?", hi: "क्या इसमें मांस है?" },
+    key: { ja: "にくは はいって いますか", ro: "niku wa haitte imasu ka", en: "Does it have meat in it?", hi: "क्या इसमें मांस है?" },
+    point: {
+      ja: "「〜は はいって いますか」は、たべものの なかみを きく ときに つかいます。「たまごは はいって いますか」「ぶたにくは はいって いますか」のように、ことばを かえて つかえます。にほんでは「にく」に さかなを いれない ことが おおいです。みそしるや うどんには、さかなの「だし」が よく はいって います。きに なる ひとは「さかなの だしは はいって いますか」とも ききましょう。",
+      en: "Use \"~ wa haitte imasu ka\" to ask what is in a dish. Just change the word: \"Tamago wa haitte imasu ka\" (Does it have egg?), \"Butaniku wa haitte imasu ka\" (Does it have pork?). In Japan, \"niku\" (meat) usually does not include fish, and miso soup and udon often contain fish stock (\"dashi\"). If you avoid fish, also ask \"Sakana no dashi wa haitte imasu ka\" (Does it have fish stock?).",
+      hi: "खाने में क्या-क्या मिला है, यह पूछने के लिए \"~ वा हाइत्ते इमास का\" कहें। बस शब्द बदल दीजिए: \"तामागो वा हाइत्ते इमास का\" (क्या इसमें अंडा है?), \"बुतानिकु वा हाइत्ते इमास का\" (क्या इसमें सूअर का मांस है?)। जापान में \"निकु\" (मांस) कहने पर आम तौर पर मछली उसमें नहीं गिनी जाती, और मिसो सूप व उदोन में अक्सर मछली का शोरबा (\"दाशी\") होता है। अगर आप मछली नहीं खाते, तो यह भी पूछें: \"साकाना नो दाशी वा हाइत्ते इमास का\" (क्या इसमें मछली का शोरबा है?)।"
+    },
+    words: [
+      ["にく", "niku", "meat", "मांस"],
+      ["やさい", "yasai", "vegetables", "सब्ज़ियाँ"],
+      ["さかな", "sakana", "fish", "मछली"]
+    ],
+    panels: [
+      {
+        bg: "market",
+        chars: [{ who: "priya", x: 80, face: "r", pose: "think", mood: "sweat" }, { who: "uncle", x: 228, face: "l", pose: "wave", mood: "happy" }],
+        say: [
+          { to: 0, x: 86, y: 42, ja: "にくは\nたべない…", ro: "Niku wa tabenai...", en: "I don't eat meat...", hi: "मैं मांस नहीं खाती…", think: true, maxEm: 7 },
+          { to: 1, x: 232, y: 42, ja: "おべんとう、\nおいしいよ！", ro: "Obentō, oishii yo!", en: "Tasty lunch boxes!", hi: "बेंतो लो, बहुत स्वादिष्ट है!", maxEm: 6 }
+        ]
+      },
+      {
+        bg: "market",
+        fx: [{ t: "smoke", x: 226, y: 200 }],
+        chars: [{ who: "priya", x: 80, face: "r", pose: "stand", mood: "surprised" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 190, y: 44, ja: "「にくは\nはいって\nいますか？」", ro: "\"Niku wa haitte imasu ka?\"", en: "Ask \"Niku wa haitte imasu ka?\"", hi: "पूछो \"निकु वा हाइत्ते इमास का?\"", maxEm: 9 }]
+      },
+      {
+        bg: "market",
+        chars: [{ who: "priya", x: 80, face: "r", pose: "point", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "excited" }],
+        say: [
+          { to: 0, x: 84, y: 42, ja: "にくは\nはいって\nいますか？", ro: "Niku wa haitte imasu ka?", en: "Does it have meat in it?", hi: "क्या इसमें मांस है?", maxEm: 7 },
+          { to: 1, x: 232, y: 42, ja: "いいえ！\nやさい\nだけだよ！", ro: "Iie! Yasai dake da yo!", en: "No! Only vegetables!", hi: "नहीं! सिर्फ़ सब्ज़ियाँ हैं!", maxEm: 6 }
+        ]
+      },
+      {
+        bg: "market",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "priya", x: 66, face: "r", pose: "shock", mood: "surprised" }, { who: "cow", x: 238, face: "l", pose: "stand", mood: "happy" }],
+        sfx: [{ text: "モグモグ", x: 244, y: 118, size: 18, rot: -8, color: "#27ae60" }],
+        say: [
+          { to: 0, x: 88, y: 42, ja: "わたしの\nごはん！", ro: "Watashi no gohan!", en: "My lunch!", hi: "मेरा खाना!", shout: true, maxEm: 6 },
+          { to: 1, x: 226, y: 42, ja: "やさいだけ？\nモ〜、\nさいこう！", ro: "Yasai dake? Mō, saikō!", en: "Only veggies? Moo, the best!", hi: "सिर्फ़ सब्ज़ियाँ? मूँ, मज़ा आ गया!", maxEm: 6 }
+        ]
+      }
+    ]
   }
 ];
