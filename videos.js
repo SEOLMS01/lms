@@ -3,6 +3,129 @@
 // 自作動画に差し替えるときは youtubeId を変えるだけです。
 // To use your own video, just change youtubeId.
 window.VIDEOS = [
+  // ===== JFT-Basic A1 即効合格講座（第1講〜第10講） / A1 course, shown first and in this order =====
+  // youtubeId が空の動画はサイトに表示されません。id は視聴進捗の記録に使うので変えないでください。
+  // Videos with an empty youtubeId are hidden. Keep id unchanged: watch progress is stored under it.
+  {
+    id: "a1-01", course: "a1", no: 1, minutes: 31,
+    youtubeId: "",
+    channel: "SEO LMS オリジナル",
+    lesson: "greetings",
+    title: { ja: "日本で最初の友達を作ろう（あいさつ・自己紹介）", en: "Make your first friend in Japan (greetings and self-introduction)", hi: "जापान में अपना पहला दोस्त बनाइए (अभिवादन और परिचय)" },
+    desc: {
+      ja: "「おはようございます」「はじめまして」などのあいさつと、名前・国・仕事を伝える自己紹介を学びます。",
+      en: "Greetings such as \"ohayō gozaimasu\" and \"hajimemashite\", and how to give your name, country and job.",
+      hi: "\"ohayō gozaimasu\", \"hajimemashite\" जैसे अभिवादन और अपना नाम, देश व काम बताना सीखें।"
+    }
+  },
+  {
+    id: "a1-02", course: "a1", no: 2, minutes: 28,
+    youtubeId: "",
+    channel: "SEO LMS オリジナル",
+    lesson: null,
+    title: { ja: "数字・時間・日付", en: "Numbers, time and dates", hi: "संख्या, समय और तारीख" },
+    desc: {
+      ja: "0〜100の数字、何時何分、午前・午後、曜日と日付の言い方を学びます。",
+      en: "Numbers 0–100, telling the time, a.m./p.m., days of the week and dates.",
+      hi: "0 से 100 तक की संख्या, समय, सुबह-शाम, सप्ताह के दिन और तारीख बोलना सीखें।"
+    }
+  },
+  {
+    id: "a1-03", course: "a1", no: 3, minutes: 24,
+    youtubeId: "",
+    channel: "SEO LMS オリジナル",
+    lesson: null,
+    title: { ja: "買い物・お金・数量", en: "Shopping, money and quantities", hi: "खरीदारी, पैसे और मात्रा" },
+    desc: {
+      ja: "「これは いくらですか」、円の読み方、ひとつ・ふたつの数え方、レジでの会話を学びます。",
+      en: "Asking \"kore wa ikura desu ka\", reading yen prices, counting items and talking at the checkout.",
+      hi: "\"kore wa ikura desu ka\" पूछना, येन में कीमत, चीज़ें गिनना और काउंटर पर बातचीत सीखें।"
+    }
+  },
+  {
+    id: "a1-04", course: "a1", no: 4, minutes: 22,
+    youtubeId: "",
+    channel: "SEO LMS オリジナル",
+    lesson: null,
+    title: { ja: "場所・交通", en: "Places and transport", hi: "स्थान और यातायात" },
+    desc: {
+      ja: "「駅は どこですか」、右・左の道案内、電車やバスの乗り方、切符の買い方を学びます。",
+      en: "Asking where the station is, directions, taking trains and buses, and buying tickets.",
+      hi: "स्टेशन कहाँ है पूछना, दाएँ-बाएँ रास्ता बताना, ट्रेन-बस से जाना और टिकट खरीदना सीखें।"
+    }
+  },
+  {
+    id: "a1-05", course: "a1", no: 5, minutes: 23,
+    youtubeId: "",
+    channel: "SEO LMS オリジナル",
+    lesson: null,
+    title: { ja: "住まい・生活", en: "Home and daily life", hi: "घर और दैनिक जीवन" },
+    desc: {
+      ja: "部屋や家具の名前、毎日の生活の動詞、ゴミの分け方など生活のルールを学びます。",
+      en: "Rooms and appliances, everyday actions, and house rules such as sorting rubbish.",
+      hi: "कमरों और सामान के नाम, रोज़ के काम और कचरा अलग करने जैसे नियम सीखें।"
+    }
+  },
+  {
+    id: "a1-06", course: "a1", no: 6, minutes: 27,
+    youtubeId: "",
+    channel: "SEO LMS オリジナル",
+    lesson: null,
+    title: { ja: "病院・体調", en: "Hospital and health", hi: "अस्पताल और स्वास्थ्य" },
+    desc: {
+      ja: "「頭が 痛いです」などの症状、病院や薬局での会話、休むときの電話を学びます。",
+      en: "Describing symptoms, talking at a hospital or pharmacy, and calling in sick.",
+      hi: "लक्षण बताना, अस्पताल और दवा की दुकान में बातचीत, और छुट्टी के लिए फ़ोन करना सीखें।"
+    }
+  },
+  {
+    id: "a1-07", course: "a1", no: 7, minutes: 31,
+    youtubeId: "",
+    channel: "SEO LMS オリジナル",
+    lesson: "work-phrases",
+    title: { ja: "職場・仕事", en: "Workplace and work", hi: "कार्यस्थल और काम" },
+    desc: {
+      ja: "職場のあいさつ、仕事の指示の聞き方、報告・連絡・相談（ほうれんそう）を学びます。",
+      en: "Workplace greetings, following instructions, and reporting, informing and consulting (hō-ren-sō).",
+      hi: "कार्यस्थल के अभिवादन, निर्देश समझना और रिपोर्ट, सूचना व सलाह (hō-ren-sō) सीखें।"
+    }
+  },
+  {
+    id: "a1-08", course: "a1", no: 8, minutes: 31,
+    youtubeId: "",
+    channel: "SEO LMS オリジナル",
+    lesson: null,
+    title: { ja: "人間関係・コミュニケーション", en: "Relationships and communication", hi: "आपसी संबंध और बातचीत" },
+    desc: {
+      ja: "趣味の話、食事への誘い方と答え方、お礼とおわびの言い方を学びます。",
+      en: "Talking about hobbies, inviting people and replying, and saying thank you and sorry.",
+      hi: "शौक की बातें, निमंत्रण देना और जवाब देना, धन्यवाद और माफ़ी कहना सीखें।"
+    }
+  },
+  {
+    id: "a1-09", course: "a1", no: 9, minutes: 35,
+    youtubeId: "",
+    channel: "SEO LMS オリジナル",
+    lesson: null,
+    title: { ja: "日本のルール・マナー", en: "Rules and manners in Japan", hi: "जापान के नियम और शिष्टाचार" },
+    desc: {
+      ja: "順番や時間を守ること、禁止の表示、「〜てはいけません」「〜てもいいですか」を学びます。",
+      en: "Queuing, being on time, prohibition signs, \"-te wa ikemasen\" and \"-te mo ii desu ka\".",
+      hi: "कतार और समय का पालन, मनाही के संकेत, \"-te wa ikemasen\" और \"-te mo ii desu ka\" सीखें।"
+    }
+  },
+  {
+    id: "a1-10", course: "a1", no: 10, minutes: 43,
+    youtubeId: "",
+    channel: "SEO LMS オリジナル",
+    lesson: null,
+    title: { ja: "総復習・試験対策", en: "Full review and exam practice", hi: "पूरी पुनरावृत्ति और परीक्षा की तैयारी" },
+    desc: {
+      ja: "第1講〜第9講の復習、重要語彙50語、会話の穴埋め、ミニ模擬試験に挑戦します。",
+      en: "Review of lessons 1–9, 50 key words, fill-in-the-blank conversations and a mini mock exam.",
+      hi: "पाठ 1–9 की पुनरावृत्ति, 50 ज़रूरी शब्द, बातचीत के रिक्त स्थान और छोटी मॉक परीक्षा।"
+    }
+  },
   {
     youtubeId: "hNF9y2fsbXI",
     channel: "SEO LMS オリジナル",

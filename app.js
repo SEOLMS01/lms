@@ -60,6 +60,12 @@
       submit: "答え合わせ", answerAll: "すべての問題に答えてください。", answered: "{n} / {t} 問 回答済み",
       score: "あなたの点数", perfect: "満点です！すばらしい！", good: "合格です！よくできました。", tryAgain: "もう一度レッスンを見直しましょう。",
       retry: "もう一度挑戦", next: "次のレッスンへ", toLessons: "レッスン一覧へ",
+      vc: "JFT-Basic A1 即効合格講座（全{n}講）", vo: "その他の動画", vNo: "第{n}講", vMin: "{n}分", vProg: "視聴 {n}%", vDone: "{n} / {t} 講 完了",
+      vResume: "続きから再生", vRule: "動画の90%以上を見ると「視聴済み」になります。", vaTitle: "動画の視聴進捗", vaLead: "受講者ごと・動画ごとに、実際に再生した割合を表示します。90%以上で完了です。早送りで飛ばした部分は含みません。", vaBack: "← 管理画面", vaOpen: "動画の視聴進捗を見る",
+      vaCourse: "A1講座（第1講〜第10講）", vaAll: "すべての動画", vaSearch: "名前・メールで検索", vaStAll: "全員", vaStNone: "未視聴", vaStPart: "視聴中",
+      vaStDone: "全部完了", vaStarted: "視聴を始めた人", vaFinished: "全部完了した人", vaAvg: "平均の進捗", vaByVideo: "動画ごとの状況", vaByLearner: "受講者ごとの状況",
+      vaVideo: "動画", vaStart: "開始", vaComp: "完了", vaTotal: "全体", vaLast: "最後に見た日時", vaFirst: "最初に見た日時",
+      vaPos: "最後の位置", vaDetail: "名前を押すと、くわしい記録が開きます。", vaNone: "当てはまる受講者はいません。", vaOld: "✓は、割合の記録を始める前の「視聴済み」です。", vaCsv: "視聴進捗をCSVでダウンロード",
       videosTitle: "レッスン動画", videosLead: "サムネイルを押すと、このページで再生できます。",
       watched: "視聴済み", markWatched: "見終わった", by: "提供",
       testTitle: "習熟度テスト", testLead: "20問・約10分。あなたの今の日本語レベルを判定します。何度でも受けられます。",
@@ -76,7 +82,7 @@
       noVoice: "この端末では音声が使えません。",
       footer: "SEO LMS ・ 無料の日本語学習サイト",
       visitsTotal: "累計アクセス", visitsToday: "今日", nickname: "ニックネーム", nicknamePh: "例：ラージ", saveNick: "保存", nickHelp: "サイトや管理画面には、この名前が表示されます。空欄にするとGoogleの名前になります。",
-      privacy: "このサイトは、利用状況の把握と不正対策のため、アクセス時のIPアドレス・おおよその地域・端末の種類を記録します。記録は管理者だけが見られます。",
+      privacy: "このサイトは、利用状況の把握と不正対策のため、アクセス時のIPアドレス・おおよその地域・端末の種類を記録します。ログイン中は、動画をどこまで見たかも記録します。記録は管理者だけが見られます。",
       vlTitle: "訪問履歴（個別のアクセス記録）", vlLead: "新しい順に最大{n}件を表示します。地域・プロバイダーはIPアドレスからの推定です。", vlNone: "まだ記録がありません。",
       vlErr: "訪問履歴を読み込めませんでした。Firebase のルールに visitLog の設定が入っているか確認してください。", vlCsv: "訪問履歴をCSVでダウンロード",
       vlTime: "日時", vlIp: "IPアドレス", vlPlace: "地域", vlIsp: "プロバイダー", vlDevice: "端末", vlPage: "最初のページ", vlUser: "ログイン", vlFrom: "参照元", vlGuest: "ゲスト", vlUnique: "IPの種類", vlShown: "表示件数",
@@ -140,6 +146,12 @@
       submit: "Check answers", answerAll: "Please answer all questions.", answered: "{n} / {t} answered",
       score: "Your score", perfect: "Perfect score! Excellent!", good: "You passed! Well done.", tryAgain: "Let's review the lesson and try again.",
       retry: "Try again", next: "Next lesson", toLessons: "All lessons",
+      vc: "JFT-Basic A1 Fast-Pass Course ({n} lessons)", vo: "More videos", vNo: "Lesson {n}", vMin: "{n} min", vProg: "{n}% watched", vDone: "{n} / {t} lessons finished",
+      vResume: "Continue watching", vRule: "A video counts as watched once you have played 90% of it.", vaTitle: "Video progress", vaLead: "How much of each video every learner has actually played. 90% or more counts as finished; skipped parts are not counted.", vaBack: "← Admin", vaOpen: "See video progress",
+      vaCourse: "A1 course (lessons 1–10)", vaAll: "All videos", vaSearch: "Search by name or e-mail", vaStAll: "Everyone", vaStNone: "Not started", vaStPart: "In progress",
+      vaStDone: "All finished", vaStarted: "Learners who started", vaFinished: "Learners who finished all", vaAvg: "Average progress", vaByVideo: "By video", vaByLearner: "By learner",
+      vaVideo: "Video", vaStart: "Started", vaComp: "Finished", vaTotal: "Total", vaLast: "Last watched", vaFirst: "First watched",
+      vaPos: "Last position", vaDetail: "Select a name to open the detailed record.", vaNone: "No learners match.", vaOld: "✓ means marked as watched before percentages were recorded.", vaCsv: "Download video progress (CSV)",
       videosTitle: "Lesson videos", videosLead: "Tap a thumbnail to play it on this page.",
       watched: "Watched", markWatched: "I watched it", by: "by",
       testTitle: "Proficiency test", testLead: "20 questions, about 10 minutes. Find out your current Japanese level. You can take it any time.",
@@ -156,7 +168,7 @@
       noVoice: "Audio is not available on this device.",
       footer: "SEO LMS · Free Japanese learning site",
       visitsTotal: "Total visits", visitsToday: "Today", nickname: "Nickname", nicknamePh: "e.g. Raj", saveNick: "Save", nickHelp: "This name is shown on the site and to admins. Leave it empty to use your Google name.",
-      privacy: "To understand usage and prevent abuse, this site records your IP address, approximate region and device type when you visit. Only administrators can see these records.",
+      privacy: "To understand usage and prevent abuse, this site records your IP address, approximate region and device type when you visit. While you are logged in, it also records how much of each video you have watched. Only administrators can see these records.",
       vlTitle: "Visit log (individual visits)", vlLead: "Newest first, up to {n} records. Region and provider are estimated from the IP address.", vlNone: "No records yet.",
       vlErr: "Could not load the visit log. Check that the Firebase rules include the visitLog section.", vlCsv: "Download visit log (CSV)",
       vlTime: "Time", vlIp: "IP address", vlPlace: "Region", vlIsp: "Provider", vlDevice: "Device", vlPage: "First page", vlUser: "Login", vlFrom: "Referrer", vlGuest: "Guest", vlUnique: "Unique IPs", vlShown: "Shown",
@@ -220,6 +232,12 @@
       submit: "उत्तर जाँचें", answerAll: "कृपया सभी प्रश्नों के उत्तर दें।", answered: "{t} में से {n} उत्तर दिए",
       score: "आपका स्कोर", perfect: "पूरे अंक! बहुत बढ़िया!", good: "आप पास हो गए! शाबाश।", tryAgain: "पाठ को फिर से देखें और दोबारा कोशिश करें।",
       retry: "फिर से कोशिश करें", next: "अगला पाठ", toLessons: "सभी पाठ",
+      vc: "JFT-Basic A1 त्वरित सफलता कोर्स (कुल {n} पाठ)", vo: "अन्य वीडियो", vNo: "पाठ {n}", vMin: "{n} मिनट", vProg: "{n}% देखा", vDone: "{n} / {t} पाठ पूरे",
+      vResume: "आगे से देखें", vRule: "वीडियो का 90% चलाने पर वह \"देख लिया\" माना जाता है।", vaTitle: "वीडियो देखने की प्रगति", vaLead: "हर छात्र ने हर वीडियो का कितना हिस्सा सच में चलाया। 90% या अधिक पर पूरा माना जाता है; छोड़े गए हिस्से नहीं गिने जाते।", vaBack: "← एडमिन", vaOpen: "वीडियो की प्रगति देखें",
+      vaCourse: "A1 कोर्स (पाठ 1–10)", vaAll: "सभी वीडियो", vaSearch: "नाम या ईमेल से खोजें", vaStAll: "सभी", vaStNone: "शुरू नहीं किया", vaStPart: "देख रहे हैं",
+      vaStDone: "सब पूरे", vaStarted: "शुरू करने वाले छात्र", vaFinished: "सब पूरा करने वाले छात्र", vaAvg: "औसत प्रगति", vaByVideo: "वीडियो के अनुसार", vaByLearner: "छात्र के अनुसार",
+      vaVideo: "वीडियो", vaStart: "शुरू", vaComp: "पूरा", vaTotal: "कुल", vaLast: "आख़िरी बार देखा", vaFirst: "पहली बार देखा",
+      vaPos: "आख़िरी स्थान", vaDetail: "विस्तृत रिकॉर्ड के लिए नाम दबाएँ।", vaNone: "कोई छात्र नहीं मिला।", vaOld: "✓ का मतलब है कि प्रतिशत रिकॉर्ड शुरू होने से पहले \"देख लिया\" चिह्नित था।", vaCsv: "वीडियो प्रगति डाउनलोड करें (CSV)",
       videosTitle: "पाठ वीडियो", videosLead: "थंबनेल दबाएँ, वीडियो इसी पेज पर चलेगा।",
       watched: "देख लिया", markWatched: "मैंने देख लिया", by: "द्वारा",
       testTitle: "दक्षता टेस्ट", testLead: "20 प्रश्न, लगभग 10 मिनट। अपना वर्तमान जापानी स्तर जानें। कभी भी दोबारा दे सकते हैं।",
@@ -236,7 +254,7 @@
       noVoice: "इस डिवाइस पर आवाज़ उपलब्ध नहीं है।",
       footer: "SEO LMS · मुफ़्त जापानी सीखने की साइट",
       visitsTotal: "कुल विज़िट", visitsToday: "आज", nickname: "उपनाम (निकनेम)", nicknamePh: "उदा. राज", saveNick: "सेव करें", nickHelp: "साइट और एडमिन को यही नाम दिखेगा। खाली छोड़ने पर Google वाला नाम दिखेगा।",
-      privacy: "उपयोग समझने और दुरुपयोग रोकने के लिए, यह साइट विज़िट के समय आपका IP पता, अनुमानित क्षेत्र और डिवाइस का प्रकार दर्ज करती है। ये रिकॉर्ड सिर्फ़ एडमिन देख सकते हैं।",
+      privacy: "उपयोग समझने और दुरुपयोग रोकने के लिए, यह साइट विज़िट के समय आपका IP पता, अनुमानित क्षेत्र और डिवाइस का प्रकार दर्ज करती है। लॉगिन रहने पर यह भी दर्ज होता है कि आपने हर वीडियो कितना देखा। ये रिकॉर्ड सिर्फ़ एडमिन देख सकते हैं।",
       vlTitle: "विज़िट लॉग (हर विज़िट का रिकॉर्ड)", vlLead: "नए पहले, अधिकतम {n} रिकॉर्ड। क्षेत्र और प्रोवाइडर IP पते से अनुमानित हैं।", vlNone: "अभी कोई रिकॉर्ड नहीं है।",
       vlErr: "विज़िट लॉग लोड नहीं हुआ। जाँचें कि Firebase नियमों में visitLog वाला हिस्सा है।", vlCsv: "विज़िट लॉग डाउनलोड (CSV)",
       vlTime: "समय", vlIp: "IP पता", vlPlace: "क्षेत्र", vlIsp: "प्रोवाइडर", vlDevice: "डिवाइस", vlPage: "पहला पेज", vlUser: "लॉगिन", vlFrom: "रेफ़रर", vlGuest: "मेहमान", vlUnique: "अलग IP", vlShown: "दिखाए गए",
@@ -249,7 +267,7 @@
 
   var PASS_RATE = 0.8;
   var LESSONS = window.LESSONS || [];
-  var VIDEOS = window.VIDEOS || [];
+  var VIDEOS = (window.VIDEOS || []).filter(function (v) { return v.youtubeId; });
   var TEST = window.PROFICIENCY_TEST;
   var CONFIG = window.SEO_LMS_CONFIG || { firebase: {}, adminEmails: [] };
   var USE_FIREBASE = !!(CONFIG.firebase && CONFIG.firebase.apiKey && window.firebase);
@@ -307,7 +325,7 @@
   // ======================================================================
   // Data store (Firebase or this device)
   // ======================================================================
-  function emptyData() { return { scores: {}, watched: {}, tests: [], nickname: "", games: {} }; }
+  function emptyData() { return { scores: {}, watched: {}, tests: [], nickname: "", games: {}, videos: {} }; }
 
   var Store = {
     user: null,       // { uid, name, email, photo }
@@ -347,7 +365,7 @@
           Store.user = { uid: u.uid, name: u.displayName || u.email, email: u.email || "", photo: u.photoURL || "" };
           Store.db.collection("users").doc(u.uid).get().then(function (snap) {
             var d = snap.exists ? snap.data() : {};
-            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "", games: d.games || {} };
+            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "", games: d.games || {}, videos: d.videos || {} };
           }).catch(function () {
             Store.data = emptyData();
           }).then(function () {
@@ -367,7 +385,7 @@
           if (u && u.name) {
             Store.user = u;
             var d = JSON.parse(localStorage.getItem("seo-lms-data-" + u.uid)) || {};
-            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "", games: d.games || {} };
+            Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "", games: d.games || {}, videos: d.videos || {} };
           }
         } catch (e) {}
         Store.ready = true;
@@ -421,7 +439,7 @@
       localStorage.setItem("seo-lms-user", JSON.stringify(Store.user));
       try {
         var d = JSON.parse(localStorage.getItem("seo-lms-data-" + uid)) || {};
-        Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "", games: d.games || {} };
+        Store.data = { scores: d.scores || {}, watched: d.watched || {}, tests: d.tests || [], nickname: d.nickname || "", games: d.games || {}, videos: d.videos || {} };
       } catch (e) { Store.data = emptyData(); }
     },
 
@@ -443,7 +461,7 @@
       var latest = Store.data.tests.length ? Store.data.tests[Store.data.tests.length - 1] : null;
       var doc = {
         name: Store.user.name, nickname: Store.data.nickname || "", email: Store.user.email, photo: Store.user.photo,
-        scores: Store.data.scores, watched: Store.data.watched, tests: Store.data.tests, games: Store.data.games || {},
+        scores: Store.data.scores, watched: Store.data.watched, tests: Store.data.tests, games: Store.data.games || {}, videos: Store.data.videos || {},
         lessonsPassed: passedCount(), videosWatched: Object.keys(Store.data.watched).length,
         level: latest ? latest.level : 0, lastScore: latest ? latest.score : null,
         lang: lang, updatedAt: now
@@ -451,6 +469,17 @@
       return Store.db.collection("users").doc(Store.user.uid).set(doc, { merge: true })
         .then(function () { if (!silent) toast(t("saved")); })
         .catch(function () { toast(t("saveFailed")); });
+    },
+
+    // Saves one video's progress without a message; it runs often while a video plays.
+    saveVideo: function (key) {
+      if (!Store.user) return;
+      if (!USE_FIREBASE) { Store.save(true); return; }
+      var videos = {};
+      videos[key] = Store.data.videos[key];
+      Store.db.collection("users").doc(Store.user.uid).set({
+        videos: videos, watched: Store.data.watched, videosWatched: Object.keys(Store.data.watched).length, updatedAt: new Date().toISOString()
+      }, { merge: true }).catch(function () {});
     },
 
     admin: false,
@@ -724,20 +753,121 @@
       '<div class="grid">' + cards + "</div>";
   }
 
+  // ---------- Watch progress ----------
+  // users/{uid}.videos[key] = { b, pct, pos, dur, first, last }
+  // b is a string of 100 "0"/"1" flags, one per hundredth of the video, set only while that part is really playing.
+  var VIDEO_DONE = 90;       // percent
+  var VIDEO_SAVE_MS = 30000; // how often progress is saved while playing
+  function videoKey(v) { return v.id || v.youtubeId; }
+
+  // data is Store.data or a user document. old = marked as watched before percentages were recorded.
+  function videoState(v, data) {
+    var p = (data.videos || {})[videoKey(v)];
+    var w = !!(data.watched || {})[v.youtubeId];
+    if (p) return { pct: p.pct || 0, done: w || p.pct >= VIDEO_DONE, old: w && p.pct < VIDEO_DONE, rec: p };
+    return { pct: w ? 100 : 0, done: w, old: w, rec: null };
+  }
+  function courseVideos() { return VIDEOS.filter(function (v) { return v.course; }); }
+  function clock(sec) { sec = Math.floor(sec || 0); var x = sec % 60; return Math.floor(sec / 60) + ":" + (x < 10 ? "0" : "") + x; }
+
+  // YouTube's player API; without it a video still plays, but only the "I watched it" button records it.
+  var ytReady = null;
+  function loadYT() {
+    if (!ytReady) ytReady = new Promise(function (ok, ng) {
+      if (window.YT && window.YT.Player) { ok(); return; }
+      window.onYouTubeIframeAPIReady = function () { ok(); };
+      var sc = document.createElement("script");
+      sc.src = "https://www.youtube.com/iframe_api";
+      sc.onerror = function () { ytReady = null; ng(); };
+      document.head.appendChild(sc);
+    });
+    return ytReady;
+  }
+
+  var playing = {}; // key -> tracker
+  function stopVideos() { Object.keys(playing).forEach(function (k) { playing[k].stop(); }); }
+
+  function trackVideo(v, frame) {
+    var key = videoKey(v), player = null, dirty = false, savedAt = Date.now(), timer = null;
+    function flush() { if (dirty) { dirty = false; savedAt = Date.now(); Store.saveVideo(key); } }
+    function mark() {
+      if (!player || !player.getDuration || player.getPlayerState() !== 1) return;
+      var dur = player.getDuration(), pos = player.getCurrentTime();
+      if (!dur) return;
+      var now = new Date().toISOString();
+      var p = Store.data.videos[key] || { b: "", pct: 0, first: now };
+      var bits = (p.b || new Array(101).join("0")).split("");
+      bits[Math.min(99, Math.floor(pos / dur * 100))] = "1";
+      p.b = bits.join("");
+      p.pct = bits.filter(function (x) { return x === "1"; }).length;
+      p.pos = Math.floor(pos); p.dur = Math.round(dur); p.last = now;
+      Store.data.videos[key] = p;
+      dirty = true;
+      var finished = p.pct >= VIDEO_DONE && !Store.data.watched[v.youtubeId];
+      if (finished) Store.data.watched[v.youtubeId] = now;
+      showProgress(v);
+      if (finished || Date.now() - savedAt >= VIDEO_SAVE_MS) flush();
+    }
+    var tr = {
+      flush: flush,
+      stop: function () { clearInterval(timer); flush(); if (playing[key] === tr) delete playing[key]; }
+    };
+    if (playing[key]) playing[key].stop();
+    playing[key] = tr;
+    loadYT().then(function () {
+      if (playing[key] !== tr) return;
+      player = new window.YT.Player(frame, { events: { onStateChange: function (e) {
+        if (e.data === 1) { // only one video at a time
+          Object.keys(playing).forEach(function (k) { if (k !== key && playing[k].pause) playing[k].pause(); });
+        } else if (e.data === 0 || e.data === 2) flush();
+      } } });
+      tr.pause = function () { if (player.pauseVideo) player.pauseVideo(); };
+      timer = setInterval(mark, 1000);
+    }).catch(function () {
+      var b = document.querySelector('#v-' + v.youtubeId + ' [data-watched]');
+      if (b) b.hidden = false;
+    });
+  }
+  function flushVideos() { Object.keys(playing).forEach(function (k) { playing[k].flush(); }); }
+  document.addEventListener("visibilitychange", function () { if (document.hidden) flushVideos(); });
+  window.addEventListener("pagehide", flushVideos);
+
+  function progressHtml(v) {
+    var st = videoState(v, Store.data);
+    if (st.done) return '<span class="badge done">✓ ' + esc(t("watched")) + "</span>";
+    if (!st.rec) return "";
+    return '<div class="bar"><span style="width:' + st.pct + '%"></span></div><div class="small muted">' + esc(t("vProg", { n: st.pct })) + "</div>";
+  }
+  function courseProgressHtml() {
+    var list = courseVideos();
+    var done = list.filter(function (v) { return videoState(v, Store.data).done; }).length;
+    return "<strong>" + esc(t("vDone", { n: done, t: list.length })) + '</strong><div class="bar"><span style="width:' + (list.length ? Math.round(done / list.length * 100) : 0) + '%"></span></div>' +
+      '<div class="small muted">' + esc(t("vRule")) + "</div>";
+  }
+  function showProgress(v) {
+    var card = document.getElementById("v-" + v.youtubeId);
+    if (card) card.querySelector(".vprog").innerHTML = progressHtml(v);
+    var c = document.getElementById("courseProg");
+    if (c) c.innerHTML = courseProgressHtml();
+  }
+
   function videoCard(v, autoplay) {
-    var w = Store.data.watched[v.youtubeId];
+    var st = videoState(v, Store.data);
+    // Continue from the last position unless the video is finished or was left within its last seconds.
+    var from = st.rec && !st.done && st.rec.pos > 5 && st.rec.pos < st.rec.dur - 10 ? st.rec.pos : 0;
     var player = autoplay
-      ? '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.youtubeId) + '?autoplay=1&rel=0&playsinline=1" title="' + esc(tx(v.title)) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'
+      ? '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.youtubeId) + "?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin) + (from ? "&start=" + from : "") +
+        '" title="' + esc(tx(v.title)) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
       : '<button class="thumb" data-play="' + esc(v.youtubeId) + '" aria-label="' + esc(tx(v.title)) + '">' +
         '<img loading="lazy" src="https://i.ytimg.com/vi/' + esc(v.youtubeId) + '/hqdefault.jpg" alt="">' +
-        '<div class="play"><span>▶</span></div>' + (w ? '<span class="watched">✓ ' + esc(t("watched")) + "</span>" : "") + "</button>";
+        '<div class="play"><span>▶</span></div>' + (st.done ? '<span class="watched">✓ ' + esc(t("watched")) + "</span>" : from ? '<span class="watched">' + esc(t("vResume")) + " " + clock(from) + "</span>" : "") + "</button>";
     return '<div class="video-card" id="v-' + esc(v.youtubeId) + '">' + player +
-      '<div class="body"><div class="title">' + esc(tx(v.title)) + "</div>" +
+      '<div class="body">' + (v.no ? '<div class="vno">' + esc(t("vNo", { n: v.no })) + (v.minutes ? " · " + esc(t("vMin", { n: v.minutes })) : "") + "</div>" : "") +
+      '<div class="title">' + esc(tx(v.title)) + "</div>" +
       '<div class="ch">' + esc(t("by")) + " " + esc(v.channel) + "</div>" +
       '<div class="small" style="margin-top:4px">' + esc(tx(v.desc)) + "</div>" +
-      (autoplay && !w ? '<button class="btn secondary" style="margin-top:10px;min-height:40px;padding:8px 14px" data-watched="' + esc(v.youtubeId) + '">✓ ' + esc(t("markWatched")) + "</button>" : "") +
-      (w ? '<span class="badge done">✓ ' + esc(t("watched")) + "</span>" : "") +
-      "</div></div>";
+      (autoplay && !st.done ? '<button class="btn secondary" hidden style="margin-top:10px;min-height:40px;padding:8px 14px" data-watched="' + esc(v.youtubeId) + '">✓ ' + esc(t("markWatched")) + "</button>" : "") +
+      '<div class="vprog">' + progressHtml(v) + "</div></div></div>";
   }
 
   function bindVideos(container) {
@@ -748,9 +878,10 @@
         var card = document.getElementById("v-" + id);
         var tmp = document.createElement("div");
         tmp.innerHTML = videoCard(v, true);
-        card.parentNode.replaceChild(tmp.firstChild, card);
-        if (!Store.data.watched[id]) { Store.data.watched[id] = new Date().toISOString(); Store.save(true); }
+        var fresh = tmp.firstChild;
+        card.parentNode.replaceChild(fresh, card);
         bindVideos(container);
+        trackVideo(v, fresh.querySelector("iframe"));
       };
     });
     Array.prototype.forEach.call(container.querySelectorAll("[data-watched]"), function (b) {
@@ -763,8 +894,11 @@
   }
 
   function viewVideos() {
+    var course = courseVideos();
+    var others = VIDEOS.filter(function (v) { return !v.course; });
+    var grid = function (list) { return '<div class="grid">' + list.map(function (v) { return videoCard(v, false); }).join("") + "</div>"; };
     app.innerHTML = "<h1>🎬 " + esc(t("videosTitle")) + '</h1><p class="lead">' + esc(t("videosLead")) + "</p>" +
-      '<div class="grid">' + VIDEOS.map(function (v) { return videoCard(v, false); }).join("") + "</div>";
+      (course.length ? "<h2>📚 " + esc(t("vc", { n: course.length })) + '</h2><div class="panel" id="courseProg">' + courseProgressHtml() + "</div>" + grid(course) + "<h2>" + esc(t("vo")) + "</h2>" : "") + grid(others);
     bindVideos(app);
   }
 
@@ -918,7 +1052,7 @@
     var lt = latestTest();
     var lv = lt ? levelInfo(lt.level) : null;
     var pc = passedCount();
-    var vw = VIDEOS.filter(function (v) { return Store.data.watched[v.youtubeId]; }).length;
+    var vw = VIDEOS.filter(function (v) { return videoState(v, Store.data).done; }).length;
 
     var nextLesson = LESSONS.filter(function (l) { return !isPassed(l.id); })[0];
     var nextHtml = !lt ? '<a class="btn" href="#/test">📝 ' + esc(t("takeTest")) + "</a><p>" + esc(t("nextTest")) + "</p>"
@@ -1130,14 +1264,14 @@
         var lt = latestTest(u.tests || []);
         return "<tr><td>" + esc(u.nickname || u.name) + (u.nickname ? '<div class="small muted">' + esc(u.name) + "</div>" : "") + '</td><td class="small">' + esc(u.email) + "</td><td>" + (lv ? '<span class="badge red">' + esc(tx(lv.name)) + "</span>" : '<span class="badge">' + esc(t("noTest")) + "</span>") +
           "</td><td>" + (lt ? lt.score + "/" + lt.total : "-") + "</td><td>" + (u.tests ? u.tests.length : 0) +
-          "</td><td>" + passedCount(u.scores || {}) + "/" + LESSONS.length + "</td><td>" + Object.keys(u.watched || {}).length + "/" + VIDEOS.length +
+          "</td><td>" + passedCount(u.scores || {}) + "/" + LESSONS.length + "</td><td>" + VIDEOS.filter(function (v) { return videoState(v, u).done; }).length + "/" + VIDEOS.length +
           '</td><td class="small">' + esc(fmtDate(u.updatedAt)) + '</td><td class="small">' + esc(fmtDate(u.lastLoginAt)) + "</td><td>" + (u.loginCount || 0) + "</td></tr>";
       }).join("");
       app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><p class="lead">' + esc(t("adminLead")) + "</p>" +
         '<div class="stats"><div class="stat"><div class="v">' + list.length + '</div><div class="l">' + esc(t("learners")) + '</div></div>' +
         '<div class="stat"><div class="v">' + tested.length + '</div><div class="l">' + esc(t("tests")) + '</div></div>' +
         '<div class="stat"><div class="v">' + avg + '</div><div class="l">' + esc(t("avgLevel")) + "</div></div></div>" +
-        '<div class="actions"><button class="btn secondary" id="reloadBtn">↻ ' + esc(t("reload")) + '</button><button class="btn" id="csvBtn">⬇ ' + esc(t("csv")) + '</button><button class="btn secondary" id="amJump" hidden>🛡️ ' + esc(t("amTitle")) + "</button></div>" +
+        '<div class="actions"><button class="btn secondary" id="reloadBtn">↻ ' + esc(t("reload")) + '</button><button class="btn" id="csvBtn">⬇ ' + esc(t("csv")) + '</button><a class="btn" href="#/admin/videos">🎬 ' + esc(t("vaOpen")) + '</a><button class="btn secondary" id="amJump" hidden>🛡️ ' + esc(t("amTitle")) + "</button></div>" +
         '<div class="table-wrap"><table><thead><tr><th>' + [t("name"), t("email"), t("level"), t("score"), t("tests"), t("lessonsDone"), t("videosDone"), t("lastActive"), t("lastLogin"), t("loginCount")].map(esc).join("</th><th>") +
         "</th></tr></thead><tbody>" + rows + "</tbody></table></div>" +
         '<div id="adminMgr"></div>' +
@@ -1153,7 +1287,7 @@
         var head = ["nickname", "google_name", "email", "level", "last_score", "tests", "lessons_passed", "videos_watched", "last_active", "last_login", "login_count"];
         var lines = [head.join(",")].concat(list.map(function (u) {
           var lt = latestTest(u.tests || []);
-          return [u.nickname || "", u.name, u.email, u.level || "", lt ? lt.score + "/" + lt.total : "", (u.tests || []).length, passedCount(u.scores || {}), Object.keys(u.watched || {}).length, u.updatedAt || "", u.lastLoginAt || "", u.loginCount || 0]
+          return [u.nickname || "", u.name, u.email, u.level || "", lt ? lt.score + "/" + lt.total : "", (u.tests || []).length, passedCount(u.scores || {}), VIDEOS.filter(function (v) { return videoState(v, u).done; }).length, u.updatedAt || "", u.lastLoginAt || "", u.loginCount || 0]
             .map(function (v) { return '"' + String(v).replace(/"/g, '""') + '"'; }).join(",");
         }));
         var blob = new Blob(["﻿" + lines.join("\n")], { type: "text/csv" });
@@ -1165,6 +1299,104 @@
     }).catch(function (e) {
       app.innerHTML = "<h1>📊 " + esc(t("adminTitle")) + '</h1><div class="notice">' + esc(t("adminOnly")) + '<br><span class="small muted">' + esc(e && e.message) + "</span></div>";
     });
+  }
+
+  // Video progress for every learner (#/admin/videos). Reads the same user documents as the admin page.
+  var vaFilter = { scope: "course", status: "all", q: "" };
+  function viewAdminVideos() {
+    if (!USE_FIREBASE || !Store.isAdmin()) { viewAdmin(); return; }
+    var head = '<a class="back" href="#/admin">' + esc(t("vaBack")) + "</a><h1>🎬 " + esc(t("vaTitle")) + '</h1><p class="lead">' + esc(t("vaLead")) + "</p>";
+    app.innerHTML = head + '<div class="spinner">' + esc(t("loading")) + "</div>";
+    Store.allUsers().then(function (users) {
+      if (location.hash !== "#/admin/videos") return;
+      if (!courseVideos().length) vaFilter.scope = "all";
+      var opt = function (k, list) { return list.map(function (o) { return '<option value="' + o[0] + '"' + (vaFilter[k] === o[0] ? " selected" : "") + ">" + esc(t(o[1])) + "</option>"; }).join(""); };
+      app.innerHTML = head + '<div class="va-tools">' +
+        '<select id="vaScope" aria-label="' + esc(t("vaVideo")) + '">' + opt("scope", (courseVideos().length ? [["course", "vaCourse"]] : []).concat([["all", "vaAll"]])) + "</select>" +
+        '<select id="vaStatus" aria-label="' + esc(t("vaByLearner")) + '">' + opt("status", [["all", "vaStAll"], ["none", "vaStNone"], ["part", "vaStPart"], ["done", "vaStDone"]]) + "</select>" +
+        '<input type="text" id="vaQ" placeholder="' + esc(t("vaSearch")) + '" aria-label="' + esc(t("vaSearch")) + '" value="' + esc(vaFilter.q) + '"></div>' +
+        '<div id="vaBody"></div>';
+      $("#vaScope").onchange = function () { vaFilter.scope = this.value; drawAdminVideos(users); };
+      $("#vaStatus").onchange = function () { vaFilter.status = this.value; drawAdminVideos(users); };
+      $("#vaQ").oninput = function () { vaFilter.q = this.value; drawAdminVideos(users); };
+      drawAdminVideos(users);
+    }).catch(function (e) {
+      app.innerHTML = head + '<div class="notice">' + esc(t("adminOnly")) + '<br><span class="small muted">' + esc(e && e.message) + "</span></div>";
+    });
+  }
+
+  function drawAdminVideos(users) {
+    var vids = vaFilter.scope === "course" ? courseVideos() : VIDEOS;
+    var label = function (v) { return v.no ? t("vNo", { n: v.no }) : tx(v.title); };
+    var all = users.map(function (u) {
+      var st = vids.map(function (v) { return videoState(v, u); });
+      var done = st.filter(function (x) { return x.done; }).length;
+      var started = st.some(function (x) { return x.done || x.rec; });
+      var last = st.reduce(function (m, x) { return x.rec && x.rec.last > m ? x.rec.last : m; }, "");
+      return { u: u, st: st, done: done, last: last, status: done === vids.length && done ? "done" : started ? "part" : "none",
+               avg: st.length ? Math.round(st.reduce(function (n, x) { return n + (x.done ? 100 : x.pct); }, 0) / st.length) : 0 };
+    });
+    var q = vaFilter.q.trim().toLowerCase();
+    var rows = all.filter(function (r) {
+      return (vaFilter.status === "all" || r.status === vaFilter.status) &&
+        (!q || [r.u.nickname, r.u.name, r.u.email].join(" ").toLowerCase().indexOf(q) >= 0);
+    }).sort(function (a, b) { return b.last.localeCompare(a.last) || b.avg - a.avg; });
+    var stat = function (v, l) { return '<div class="stat"><div class="v">' + v + '</div><div class="l">' + esc(t(l)) + "</div></div>"; };
+    var count = function (f) { return all.filter(f).length; };
+    var cell = function (x) {
+      if (x.old) return '<td class="va-c done">✓</td>';
+      return '<td class="va-c' + (x.done ? " done" : x.pct || x.rec ? " part" : "") + '">' + (x.done || x.rec ? x.pct + "%" : "–") + "</td>";
+    };
+
+    var byVideo = vids.map(function (v, i) {
+      var c = all.filter(function (r) { return r.st[i].done || r.st[i].rec; }).length;
+      var d = all.filter(function (r) { return r.st[i].done; }).length;
+      var avg = all.length ? Math.round(all.reduce(function (n, r) { return n + (r.st[i].done ? 100 : r.st[i].pct); }, 0) / all.length) : 0;
+      return "<tr><td>" + (v.no ? "<b>" + esc(label(v)) + "</b> " : "") + esc(tx(v.title)) + "</td><td>" + c + "</td><td>" + d + '</td><td><div class="va-bar"><div class="bar"><span style="width:' + avg + '%"></span></div>' + avg + "%</div></td></tr>";
+    }).join("");
+    var byUser = rows.map(function (r, n) {
+      var u = r.u;
+      var detail = vids.map(function (v, i) {
+        var x = r.st[i], p = x.rec || {};
+        return "<tr><td>" + (v.no ? "<b>" + esc(label(v)) + "</b> " : "") + esc(tx(v.title)) + "</td>" + cell(x) + "<td>" + (p.dur ? clock(p.pos) + " / " + clock(p.dur) : "-") +
+          '</td><td class="small">' + esc(fmtDate(p.first)) + '</td><td class="small">' + esc(fmtDate(p.last)) + "</td></tr>";
+      }).join("");
+      return '<tr><td class="va-name"><button class="linkbtn" data-va="' + n + '" aria-expanded="false">' + esc(u.nickname || u.name || "-") + '</button><div class="small muted">' + esc(u.email) + "</div></td>" +
+        "<td><b>" + r.done + "/" + vids.length + "</b> (" + r.avg + "%)</td>" + r.st.map(cell).join("") + '<td class="small">' + esc(fmtDate(r.last)) + "</td></tr>" +
+        '<tr id="vaD' + n + '" hidden><td colspan="' + (vids.length + 3) + '"><table class="va-detail"><thead><tr><th>' + [t("vaVideo"), "%", t("vaPos"), t("vaFirst"), t("vaLast")].map(esc).join("</th><th>") + "</th></tr></thead><tbody>" + detail + "</tbody></table></td></tr>";
+    }).join("");
+
+    $("#vaBody").innerHTML = '<div class="stats">' + stat(count(function (r) { return r.status !== "none"; }) + "/" + all.length, "vaStarted") + stat(count(function (r) { return r.status === "done"; }), "vaFinished") +
+      stat((all.length ? Math.round(all.reduce(function (n, r) { return n + r.avg; }, 0) / all.length) : 0) + "%", "vaAvg") + "</div>" +
+      '<div class="actions"><button class="btn secondary" id="vaReload">↻ ' + esc(t("reload")) + '</button><button class="btn" id="vaCsv">⬇ ' + esc(t("vaCsv")) + "</button></div>" +
+      "<h2>" + esc(t("vaByLearner")) + '</h2><p class="small muted">' + esc(t("vaDetail")) + " " + esc(t("vaOld")) + "</p>" +
+      (rows.length ? '<div class="table-wrap"><table><thead><tr><th class="va-name">' + esc(t("name")) + "</th><th>" + esc(t("vaTotal")) + "</th>" +
+        vids.map(function (v) { return '<th class="va-c" title="' + esc(tx(v.title)) + '">' + esc(v.no ? label(v) : label(v).slice(0, 8) + "…") + "</th>"; }).join("") + "<th>" + esc(t("vaLast")) + "</th></tr></thead><tbody>" + byUser + "</tbody></table></div>"
+        : '<p class="muted">' + esc(t("vaNone")) + "</p>") +
+      "<h2>" + esc(t("vaByVideo")) + '</h2><div class="table-wrap"><table><thead><tr><th>' + [t("vaVideo"), t("vaStart"), t("vaComp"), t("vaAvg")].map(esc).join("</th><th>") + "</th></tr></thead><tbody>" + byVideo + "</tbody></table></div>";
+
+    $all("[data-va]").forEach(function (b) {
+      b.onclick = function () {
+        var d = document.getElementById("vaD" + b.getAttribute("data-va"));
+        d.hidden = !d.hidden;
+        b.setAttribute("aria-expanded", String(!d.hidden));
+      };
+    });
+    $("#vaReload").onclick = viewAdminVideos;
+    $("#vaCsv").onclick = function () {
+      var lines = [["name", "nickname", "email", "video", "percent", "finished", "position_sec", "length_sec", "first_watched", "last_watched"].join(",")];
+      rows.forEach(function (r) {
+        vids.forEach(function (v, i) {
+          var x = r.st[i], p = x.rec || {};
+          lines.push([r.u.name, r.u.nickname, r.u.email, (v.no ? label(v) + " " : "") + tx(v.title), x.old ? "" : x.pct, x.done ? "yes" : "no", p.pos, p.dur, p.first, p.last]
+            .map(function (c) { return '"' + String(c == null ? "" : c).replace(/"/g, '""') + '"'; }).join(","));
+        });
+      });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob(["\ufeff" + lines.join("\n")], { type: "text/csv" }));
+      a.download = "seo-lms-video-progress.csv";
+      a.click();
+    };
   }
 
   // Administrator list (Firestore: admins/{e-mail}, history in adminLog).
@@ -1654,6 +1886,7 @@
     var route = parts[0] || "";
     renderChrome(route);
     stopGame();
+    stopVideos();
 
     if (!Store.ready) { app.innerHTML = '<div class="spinner">' + esc(t("loading")) + "</div>"; return; }
 
@@ -1671,7 +1904,7 @@
       case "news": viewNews(); break;
       case "game": if (parts[1] === "kana" || parts[1] === "word") viewGamePlay(parts[1]); else viewGameMenu(); break;
       case "my": viewMy(); break;
-      case "admin": viewAdmin(); break;
+      case "admin": if (parts[1] === "videos") viewAdminVideos(); else viewAdmin(); break;
       default: viewHome();
     }
   }
