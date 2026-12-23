@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T06:42+09:00",
+ "updated": "2026-12-23T18:56+09:00",
  "japan": [
+  {
+   "title": "トランプ氏、イランへの追加攻撃は当面ないと イスラエル・アイゼンコット新首相との初会談後に説明",
+   "link": "https://www.bbc.com/japanese/articles/cm8xxe78ekzpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-23T13:39+09:00"
+  },
   {
    "title": "グリーンランド首相、アメリカによる拘束を想定していたと 対応策も準備",
    "link": "https://www.bbc.com/japanese/articles/cwx2200g75dlo?at_medium=RSS&at_campaign=rss",
@@ -18,14 +26,6 @@
    "date": "2026-12-21T14:14+09:00"
   },
   {
-   "title": "日本が防衛費を大幅増額 「強い危機感の下」で決定と高市首相",
-   "link": "https://www.bbc.com/japanese/articles/cm9303yzn59lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-19T14:24+09:00"
-  },
-  {
    "title": "モロッコ、初の駐イスラエル大使を任命 アイゼンコット首相のルーツ歓迎",
    "link": "https://www.bbc.com/japanese/articles/cq78238ye283o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News Japan",
@@ -34,20 +34,20 @@
    "date": "2026-12-15T14:37+09:00"
   },
   {
-   "title": "イスラエル新首相にアイゼンコット氏 ネタニヤフ氏が退陣",
-   "link": "https://www.bbc.com/japanese/articles/c8dx1d46dkg5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-11T10:18+09:00"
-  },
-  {
    "title": "バーナム英首相、ウクライナめぐる英の対ロ政策は不変と主張 「戦略的敗北」発言が国内で物議",
    "link": "https://www.bbc.com/japanese/articles/cvde18gde97xo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News Japan",
    "lang": "ja",
    "home": "https://www.bbc.com/japanese",
    "date": "2026-12-16T11:28+09:00"
+  },
+  {
+   "title": "バーナム英首相「プーチン氏にしかできないことを求める」 G20サミット初日",
+   "link": "https://www.bbc.com/japanese/watch/cqe9ke9xmkdzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-15T12:20+09:00"
   },
   {
    "title": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
@@ -75,6 +75,14 @@
   }
  ],
  "india": [
+  {
+   "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+   "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-23T10:18+09:00"
+  },
   {
    "title": "India bans foreigners from joining anti-government protests",
    "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
@@ -116,60 +124,52 @@
    "date": "2026-12-22T00:34+09:00"
   },
   {
-   "title": "India mine blast toll rises to 42 as search for missing workers continues",
-   "link": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-18T15:13+09:00"
-  },
-  {
-   "title": "शेख़ हसीना घर वापसी को तैयार लेकिन बांग्लादेश बिना प्रत्यर्पण आने की इजाज़त देने को तैयार नहीं, ऐसे में क्या होगा?",
-   "link": "https://www.bbc.com/hindi/articles/cw8rrdp7yn18o?at_medium=RSS&at_campaign=rss",
+   "title": "पश्चिम बंगाल: राहुल गांधी खदान हादसे के पीड़ित परिवारों से मिले, घटनास्थल पर जाने से पुलिस ने रोका तो क्या बोले",
+   "link": "https://www.bbc.com/hindi/articles/cj933y5r76pxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-23T01:30+09:00"
+   "date": "2026-12-23T18:39+09:00"
   },
   {
-   "title": "माराडोना की मौत के मामले में उनकी मेडिकल टीम के 6 सदस्य दोषी ठहराए गए",
-   "link": "https://www.bbc.co.uk/hindi/live/c64ggdlvdjq3t?at_medium=RSS&at_campaign=rss",
+   "title": "क्रिसमस युद्धविराम से पहले रूस ने यूक्रेन के तीन शहरों पर किए हमले, कम से कम 10 की मौत",
+   "link": "https://www.bbc.co.uk/hindi/live/crwyy9xngx4yt?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
    "date": null
   },
   {
-   "title": "किम जोंग उन के आलीशान ठिकानों में हुए बदलाव क्या उत्तर कोरिया की सत्ता के बारे में कोई संकेत देते हैं?",
-   "link": "https://www.bbc.com/hindi/articles/crz66wdjvy06o?at_medium=RSS&at_campaign=rss",
+   "title": "चुनावों से पहले महिलाओं को कैश ट्रांसफ़र के वादे, जीत के बाद कितने पूरे हुए?",
+   "link": "https://www.bbc.com/hindi/articles/c6p9950gm7rpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-22T23:54+09:00"
+   "date": "2026-12-23T13:49+09:00"
   },
   {
-   "title": "पीएम मोदी ने याद किया संसद में योगी का रोना, बोले- 'उनके आंसू रुक नहीं रहे थे'",
-   "link": "https://www.bbc.com/hindi/articles/cmrll8j8en5lo?at_medium=RSS&at_campaign=rss",
+   "title": "शेख़ हसीना के आने के बाद भारत-बांग्लादेश के बीच किन 10 मौकों पर हुआ तनाव",
+   "link": "https://www.bbc.com/hindi/articles/crgjj4pdz0xgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-22T22:38+09:00"
+   "date": "2026-12-23T16:19+09:00"
   },
   {
-   "title": "पाकिस्तान के कराची पोर्ट पर आठ महीने से फंसे छह भारतीय नाविक",
-   "link": "https://www.bbc.com/hindi/watch/c60mm0ryk8lyo?at_medium=RSS&at_campaign=rss",
+   "title": "यीशु का जन्म कब हुआ था, इसे लेकर क्या विवाद है?",
+   "link": "https://www.bbc.com/hindi/articles/c62004337nr2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-22T22:40+09:00"
+   "date": "2026-12-23T15:14+09:00"
   },
   {
-   "title": "कैसे एक एआई टूल ने साइबर हमलों को दी नई ताक़त?",
-   "link": "https://www.bbc.com/hindi/articles/cw05335d996yo?at_medium=RSS&at_campaign=rss",
+   "title": "वैभव सूर्यवंशी और अभिषेक शर्मा: क्या टी20 की सबसे विस्फोटक जोड़ी यही है?",
+   "link": "https://www.bbc.com/hindi/articles/ckg556nle8y0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-22T20:48+09:00"
+   "date": "2026-12-23T11:23+09:00"
   }
  ]
 }
