@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-24T06:43+09:00",
+ "updated": "2026-12-24T18:57+09:00",
  "japan": [
+  {
+   "title": "クリスマス停戦開始、ウクライナでは直前にロシアの攻撃で16人死亡",
+   "link": "https://www.bbc.com/japanese/articles/cx5yypvjne84o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-24T12:06+09:00"
+  },
+  {
+   "title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害",
+   "link": "https://www.bbc.com/japanese/watch/cq0llp1n0y9po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-24T12:52+09:00"
+  },
   {
    "title": "トランプ氏、イランへの追加攻撃は当面ないと イスラエル・アイゼンコット新首相との初会談後に説明",
    "link": "https://www.bbc.com/japanese/articles/cm8xxe78ekzpo?at_medium=RSS&at_campaign=rss",
@@ -8,14 +24,6 @@
    "lang": "ja",
    "home": "https://www.bbc.com/japanese",
    "date": "2026-12-23T13:39+09:00"
-  },
-  {
-   "title": "グリーンランド首相、アメリカによる拘束を想定していたと 対応策も準備",
-   "link": "https://www.bbc.com/japanese/articles/cwx2200g75dlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-22T15:47+09:00"
   },
   {
    "title": "イスラエル、新政権への抗議デモ相次ぐ 暴力に「屈しない」とアイゼンコット首相",
@@ -42,20 +50,12 @@
    "date": "2026-12-16T11:28+09:00"
   },
   {
-   "title": "バーナム英首相「プーチン氏にしかできないことを求める」 G20サミット初日",
-   "link": "https://www.bbc.com/japanese/watch/cqe9ke9xmkdzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-15T12:20+09:00"
-  },
-  {
-   "title": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
-   "link": "https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo?at_medium=RSS&at_campaign=rss",
+   "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+   "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "lang": "en",
    "home": "https://www.bbc.com/news/world/asia",
-   "date": "2026-12-22T11:57+09:00"
+   "date": "2026-12-24T08:00+09:00"
   },
   {
    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
@@ -64,17 +64,17 @@
    "lang": "en",
    "home": "https://www.bbc.com/news/world/asia",
    "date": "2026-12-19T12:10+09:00"
-  },
-  {
-   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia",
-   "date": "2026-12-18T17:12+09:00"
   }
  ],
  "india": [
+  {
+   "title": "The doctor taking on India's healthcare giants to save children",
+   "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-24T07:54+09:00"
+  },
   {
    "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
    "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
@@ -116,60 +116,52 @@
    "date": "2026-12-21T09:12+09:00"
   },
   {
-   "title": "Stokes named Kolkata Knight Riders captain",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-22T00:34+09:00"
-  },
-  {
-   "title": "पाकिस्तान के कराची बंदरगाह पर आठ महीने से क्यों फंसे हैं छह भारतीय नाविक?",
-   "link": "https://www.bbc.com/hindi/articles/cm9ddyd5vl88o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-24T01:13+09:00"
-  },
-  {
-   "title": "अफ़ग़ानिस्तान पर पाकिस्तान के हवाई हमलों की भारत ने तीखी आलोचना की",
-   "link": "https://www.bbc.co.uk/hindi/live/crwyy9xngx4yt?at_medium=RSS&at_campaign=rss",
+   "title": "इलाहाबाद हाई कोर्ट ने पीसीएस-2024 समेत तीन भर्ती परीक्षाओं के नतीजे रद्द करने का फ़ैसला पलटा, जानिए क्या कहा",
+   "link": "https://www.bbc.co.uk/hindi/live/c50mmz1j4e38t?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
    "date": null
   },
   {
-   "title": "आइज़नकोट से मुलाक़ात के बाद बोले ट्रंप, 'ईरान पर नए हमले की कोई जल्दबाज़ी नहीं', क्या बदल रहा है इसराइल-अमेरिका का रिश्ता",
-   "link": "https://www.bbc.com/hindi/articles/c6kggm7jd2dgo?at_medium=RSS&at_campaign=rss",
+   "title": "मोहम्मद शमी की राजनीति में एंट्री की अटकलें तेज़, पीएम मोदी के साथ मंच पर आए थे नज़र",
+   "link": "https://www.bbc.com/hindi/articles/cv5yy52jw3lzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-24T00:32+09:00"
+   "date": "2026-12-24T17:18+09:00"
   },
   {
-   "title": "नसीरुद्दीन शाह ने 'धुरंधर' पर क्या कहा, जिसकी करण जौहर, राकेश बेदी और फ़िल्म संगठनों ने की आलोचना",
-   "link": "https://www.bbc.com/hindi/articles/cm4gg5v8xgpeo?at_medium=RSS&at_campaign=rss",
+   "title": "मॉन्स्टर, ताबूत और अंडरपैंट: क्रिसमस और नए साल से जुड़े ऐसे रिवाज़ जो आपको हैरान कर सकते हैं",
+   "link": "https://www.bbc.com/hindi/articles/c8wyy1eyvr9qo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-23T22:05+09:00"
+   "date": "2026-12-24T16:04+09:00"
   },
   {
-   "title": "'वो पूरी पीढ़ी को सदमा देना चाहते हैं': ईरान में बढ़ती यातनाओं और फांसी की सज़ाओं की कहानी",
-   "link": "https://www.bbc.com/hindi/articles/c6gqq8v38p1zo?at_medium=RSS&at_campaign=rss",
+   "title": "बंकर, रेत की बोरियाँ...शेख़ हसीना के एलान के बाद बॉर्डर पर क्या तैयारियां कर रहा है बांग्लादेश?",
+   "link": "https://www.bbc.com/hindi/articles/c6wyy5gep1wvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-23T21:07+09:00"
+   "date": "2026-12-24T12:19+09:00"
   },
   {
-   "title": "आसनसोल: राहुल गांधी जिस रास्ते से गुज़रे उसे बीजेपी ने गंगाजल से धोया, कांग्रेस ने इसे 'शर्मनाक' बताया",
-   "link": "https://www.bbc.com/hindi/articles/cj933y5r76pxo?at_medium=RSS&at_campaign=rss",
+   "title": "दिल्ली एनसीआर में घने कोहरे से 70 उड़ानें रद्द, कई ट्रेनें प्रभावित, कश्मीर में अलर्ट",
+   "link": "https://www.bbc.com/hindi/articles/cm200n92p5w5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-23T23:13+09:00"
+   "date": "2026-12-24T14:55+09:00"
+  },
+  {
+   "title": "आईसी 814: कंधार में अग़वा किए गए भारतीय विमान यात्रियों को छुड़ाए जाने की कहानी",
+   "link": "https://www.bbc.com/hindi/articles/cy4g8pde2gwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2026-12-24T13:29+09:00"
   }
  ]
 }
