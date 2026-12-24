@@ -616,7 +616,7 @@
     app.innerHTML =
       '<section class="hero"><h1>' + esc(t("heroTitle")) + "</h1><p>" + esc(t("heroLead")) + "</p>" +
       '<div class="actions center">' + primary + second + "</div></section>" +
-      mine + mangaBanner() + newsBox() +
+      mine + courseBanner() + mangaBanner() + newsBox() +
       '<div class="features">' + feats + "</div>" +
       "<h2>" + esc(t("howTitle")) + '</h2><ol class="steps">' +
       ["how1", "how2", "how3", "how4"].map(function (k) { return "<li>" + esc(t(k)) + "</li>"; }).join("") + "</ol>" +
@@ -747,7 +747,7 @@
         "<div>" + esc(tx(l.summary)) + "</div>" + badge + "</a>";
     }).join("");
     var pct = LESSONS.length ? Math.round(passedCount() / LESSONS.length * 100) : 0;
-    app.innerHTML = "<h1>📘 " + esc(t("lessonsTitle")) + '</h1><p class="lead">' + esc(t("lessonsLead")) + "</p>" +
+    app.innerHTML = "<h1>📘 " + esc(t("lessonsTitle")) + '</h1><p class="lead">' + esc(t("lessonsLead")) + "</p>" + courseBanner() +
       '<div class="panel"><strong>' + esc(t("lessonsDone")) + "</strong> " + passedCount() + " / " + LESSONS.length +
       '<div class="bar"><span style="width:' + pct + '%"></span></div></div>' +
       '<div class="grid">' + cards + "</div>";
@@ -831,6 +831,16 @@
   function flushVideos() { Object.keys(playing).forEach(function (k) { playing[k].flush(); }); }
   document.addEventListener("visibilitychange", function () { if (document.hidden) flushVideos(); });
   window.addEventListener("pagehide", flushVideos);
+
+  // Way in to the course videos, shown on the home and lessons pages.
+  function courseBanner() {
+    var list = courseVideos();
+    if (!list.length) return "";
+    var done = list.filter(function (v) { return videoState(v, Store.data).done; }).length;
+    return '<a class="card course-banner" href="#/videos"><img src="https://i.ytimg.com/vi/' + esc(list[0].youtubeId) + '/mqdefault.jpg" alt=""><div>' +
+      '<div class="num">🎬 ' + esc(t("videosTitle")) + '</div><div class="title">' + esc(t("vc", { n: list.length })) + "</div>" +
+      (Store.user ? '<div class="small muted">' + esc(t("vDone", { n: done, t: list.length })) + "</div>" : "") + "</div></a>";
+  }
 
   function progressHtml(v) {
     var st = videoState(v, Store.data);
@@ -1914,7 +1924,33 @@
     try { localStorage.setItem("seo-lms-lang", lang); } catch (e) {}
     render();
   };
-  window.addEventListener("hashchange", function () { render(); window.scrollTo(0, 0); });
+  // A page left open keeps running the old version after the site is updated. Compare the ?v= number in the
+  // published index.html with the running one, and reload at the next page change if a newer one is out.
+  var VERSION = ((document.querySelector('script[src*="app.js?v="]') || {}).src || "").split("?v=")[1] || "";
+  var newVersion = "", checkedAt = Date.now();
+  function checkVersion() {
+    if (!VERSION || newVersion || Date.now() - checkedAt < 60000) return;
+    checkedAt = Date.now();
+    fetch(location.pathname, { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
+      var m = html.match(/app\.js\?v=(\d+)/);
+      if (m && +m[1] > +VERSION) newVersion = m[1];
+    }).catch(function () {});
+  }
+  function reloadIfNew() {
+    if (!newVersion || Object.keys(playing).length) return false; // a playing video saves its progress first
+    try {
+      if (sessionStorage.getItem("seo-lms-reloaded") === newVersion) return false; // never reload twice for one version
+      sessionStorage.setItem("seo-lms-reloaded", newVersion);
+    } catch (e) { return false; }
+    location.reload();
+    return true;
+  }
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) checkVersion(); });
+  window.addEventListener("hashchange", function () {
+    if (reloadIfNew()) return;
+    render(); window.scrollTo(0, 0);
+    checkVersion();
+  });
 
   render();
   Store.init(function () {
