@@ -280,3 +280,5 @@ td.va-c.part { background: #fff8e1; }
 .va-bar { display: flex; align-items: center; gap: 8px; }
 .va-bar .bar { flex: 1; min-width: 80px; margin: 0; }
 .va-detail th, .va-detail td { padding: 6px 8px; }
+.course-banner { display: flex; gap: 14px; align-items: center; margin: 14px 0; }
+.course-banner img { width: 128px; aspect-ratio: 16/9; object-fit: cover; border-radius: 10px; flex-shrink: 0; }
