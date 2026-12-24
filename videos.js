@@ -8,7 +8,7 @@ window.VIDEOS = [
   // Videos with an empty youtubeId are hidden. Keep id unchanged: watch progress is stored under it.
   {
     id: "a1-01", course: "a1", no: 1, minutes: 31,
-    youtubeId: "",
+    youtubeId: "-b06BiCdgKg",
     channel: "SEO LMS オリジナル",
     lesson: "greetings",
     title: { ja: "日本で最初の友達を作ろう（あいさつ・自己紹介）", en: "Make your first friend in Japan (greetings and self-introduction)", hi: "जापान में अपना पहला दोस्त बनाइए (अभिवादन और परिचय)" },
@@ -20,7 +20,7 @@ window.VIDEOS = [
   },
   {
     id: "a1-02", course: "a1", no: 2, minutes: 28,
-    youtubeId: "",
+    youtubeId: "V9CpKvQkS2c",
     channel: "SEO LMS オリジナル",
     lesson: null,
     title: { ja: "数字・時間・日付", en: "Numbers, time and dates", hi: "संख्या, समय और तारीख" },
@@ -32,7 +32,7 @@ window.VIDEOS = [
   },
   {
     id: "a1-03", course: "a1", no: 3, minutes: 24,
-    youtubeId: "",
+    youtubeId: "fOn9Q5__H1k",
     channel: "SEO LMS オリジナル",
     lesson: null,
     title: { ja: "買い物・お金・数量", en: "Shopping, money and quantities", hi: "खरीदारी, पैसे और मात्रा" },
@@ -44,7 +44,7 @@ window.VIDEOS = [
   },
   {
     id: "a1-04", course: "a1", no: 4, minutes: 22,
-    youtubeId: "",
+    youtubeId: "-Rfaax_NseI",
     channel: "SEO LMS オリジナル",
     lesson: null,
     title: { ja: "場所・交通", en: "Places and transport", hi: "स्थान और यातायात" },
@@ -56,7 +56,7 @@ window.VIDEOS = [
   },
   {
     id: "a1-05", course: "a1", no: 5, minutes: 23,
-    youtubeId: "",
+    youtubeId: "To0mOhPnDs4",
     channel: "SEO LMS オリジナル",
     lesson: null,
     title: { ja: "住まい・生活", en: "Home and daily life", hi: "घर और दैनिक जीवन" },
@@ -68,7 +68,7 @@ window.VIDEOS = [
   },
   {
     id: "a1-06", course: "a1", no: 6, minutes: 27,
-    youtubeId: "",
+    youtubeId: "y83ll10NF40",
     channel: "SEO LMS オリジナル",
     lesson: null,
     title: { ja: "病院・体調", en: "Hospital and health", hi: "अस्पताल और स्वास्थ्य" },
@@ -80,7 +80,7 @@ window.VIDEOS = [
   },
   {
     id: "a1-07", course: "a1", no: 7, minutes: 31,
-    youtubeId: "",
+    youtubeId: "v-lvEuIPoFc",
     channel: "SEO LMS オリジナル",
     lesson: "work-phrases",
     title: { ja: "職場・仕事", en: "Workplace and work", hi: "कार्यस्थल और काम" },
@@ -92,7 +92,7 @@ window.VIDEOS = [
   },
   {
     id: "a1-08", course: "a1", no: 8, minutes: 31,
-    youtubeId: "",
+    youtubeId: "oWhJhEIet_I",
     channel: "SEO LMS オリジナル",
     lesson: null,
     title: { ja: "人間関係・コミュニケーション", en: "Relationships and communication", hi: "आपसी संबंध और बातचीत" },
@@ -104,7 +104,7 @@ window.VIDEOS = [
   },
   {
     id: "a1-09", course: "a1", no: 9, minutes: 35,
-    youtubeId: "",
+    youtubeId: "yYEo02NZdeM",
     channel: "SEO LMS オリジナル",
     lesson: null,
     title: { ja: "日本のルール・マナー", en: "Rules and manners in Japan", hi: "जापान के नियम और शिष्टाचार" },
@@ -116,7 +116,7 @@ window.VIDEOS = [
   },
   {
     id: "a1-10", course: "a1", no: 10, minutes: 43,
-    youtubeId: "",
+    youtubeId: "2-g-rKYRBWo",
     channel: "SEO LMS オリジナル",
     lesson: null,
     title: { ja: "総復習・試験対策", en: "Full review and exam practice", hi: "पूरी पुनरावृत्ति और परीक्षा की तैयारी" },
