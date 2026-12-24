@@ -941,5 +941,53 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 20, date: "2026-12-27",
+    title: { ja: "おなかが いたいです", en: "My stomach hurts", hi: "मेरे पेट में दर्द है" },
+    key: { ja: "おなかが いたいです", ro: "onaka ga itai desu", en: "My stomach hurts", hi: "मेरे पेट में दर्द है" },
+    point: {
+      ja: "「〜が いたいです」は、からだの どこが いたいかを つたえる いいかたです。「あたまが いたいです」「はが いたいです」のように、ことばを かえて つかえます。しごとの ときに いたく なったら、がまんしないで すぐ まわりの ひとに いいましょう。びょういんでは「いつから いたいですか？」と よく きかれます。きゅうきゅうしゃを よぶ でんわは 119 です。",
+      en: "Use \"~ ga itai desu\" to say which part of your body hurts. Just change the word: \"Atama ga itai desu\" (My head hurts), \"Ha ga itai desu\" (My tooth hurts). If you feel pain at work, don't just put up with it; tell someone right away. At the hospital you will often be asked \"Itsu kara itai desu ka?\" (Since when has it hurt?). To call an ambulance in Japan, dial 119.",
+      hi: "शरीर में कहाँ दर्द है, यह बताने के लिए \"~ गा इताई देस\" कहें। बस शब्द बदल दीजिए: \"आतामा गा इताई देस\" (सिर में दर्द है), \"हा गा इताई देस\" (दाँत में दर्द है)। काम के समय दर्द हो तो सहते न रहें, तुरंत आसपास के लोगों को बताएँ। अस्पताल में अक्सर पूछा जाता है \"इत्सु कारा इताई देस का?\" (दर्द कब से है?)। जापान में एम्बुलेंस बुलाने का नंबर 119 है।"
+    },
+    words: [
+      ["おなか", "onaka", "stomach / belly", "पेट"],
+      ["あたま", "atama", "head", "सिर"],
+      ["びょういん", "byōin", "hospital", "अस्पताल"]
+    ],
+    panels: [
+      {
+        bg: "street",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "stand", mood: "sad" }, { who: "priya", x: 228, face: "l", pose: "shock", mood: "surprised" }],
+        say: [
+          { to: 0, x: 80, y: 40, ja: "うう…\nおなかが…", ro: "Uu... onaka ga...", en: "Ugh... my stomach...", hi: "उफ़… मेरा पेट…", maxEm: 6 },
+          { to: 1, x: 228, y: 42, ja: "どう\nしたの？", ro: "Dō shita no?", en: "What's wrong?", hi: "क्या हुआ?", maxEm: 6 }
+        ]
+      },
+      {
+        bg: "street",
+        fx: [{ t: "smoke", x: 226, y: 200 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "stand", mood: "sad" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 190, y: 44, ja: "そんな ときは\n「おなかが\nいたいです」！", ro: "Sonna toki wa \"onaka ga itai desu\"!", en: "Then say \"Onaka ga itai desu\"!", hi: "ऐसे में कहो \"ओनाका गा इताई देस\"!", maxEm: 9 }]
+      },
+      {
+        bg: "japan",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "bow", mood: "sad" }, { who: "uncle", x: 228, face: "l", pose: "point", mood: "surprised" }],
+        say: [
+          { to: 0, x: 84, y: 42, ja: "おなかが\nいたいです…", ro: "Onaka ga itai desu...", en: "My stomach hurts...", hi: "मेरे पेट में दर्द है…", maxEm: 7 },
+          { to: 1, x: 230, y: 42, ja: "たいへん！\nびょういんに\nいこう！", ro: "Taihen! Byōin ni ikō!", en: "Oh no! Let's go to the hospital!", hi: "अरे! चलो, अस्पताल चलते हैं!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "park",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "arjun", x: 66, face: "r", pose: "shock", mood: "surprised" }, { who: "cow", x: 238, face: "l", pose: "stand", mood: "surprised" }],
+        say: [
+          { to: 0, x: 84, y: 42, ja: "モーさんも\nいたいの？", ro: "Mō-san mo itai no?", en: "Does yours hurt too, Mo-san?", hi: "मो-सान, आपको भी दर्द है?", maxEm: 6 },
+          { to: 1, x: 226, y: 42, ja: "おなか 4つ！\nモ〜っと\nいたい！", ro: "Onaka yottsu! Mō-tto itai!", en: "4 stomachs! It hurts MOO-re!", hi: "मेरे तो चार पेट हैं! मूँ… चार गुना दर्द!", maxEm: 7 }
+        ]
+      }
+    ]
   }
 ];
