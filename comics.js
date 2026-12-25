@@ -989,5 +989,53 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 21, date: "2026-12-28",
+    title: { ja: "よい おとしを！", en: "Have a happy New Year!", hi: "आपका नया साल अच्छा हो!" },
+    key: { ja: "よい おとしを", ro: "yoi otoshi o", en: "Have a happy New Year (said before the year ends)", hi: "आपका नया साल अच्छा हो (साल ख़त्म होने से पहले कहते हैं)" },
+    point: {
+      ja: "「よい おとしを」は、12がつの おわりに、ことし もう あわない ひとに わかれる ときの あいさつです。「よい おとしを おむかえ ください」の みじかい いいかたで、めうえの ひとには ながい ほうが ていねいです。1がつ 1にちに なったら、「あけまして おめでとう ございます」に かわります。あしたも あう ひとには、いつもの「おつかれさまです」や「また あした」で だいじょうぶです。",
+      en: "\"Yoi otoshi o\" is a goodbye greeting for late December, said to people you won't see again this year. It is short for \"Yoi otoshi o omukae kudasai\"; the long form is more polite, so use it with your boss or customers. From January 1, the greeting changes to \"Akemashite omedetō gozaimasu\" (Happy New Year). If you will see the person tomorrow, just say \"Otsukaresama desu\" or \"Mata ashita\" (See you tomorrow) as usual.",
+      hi: "\"योइ ओतोशि ओ\" दिसंबर के आख़िर में विदा लेते समय उन लोगों से कहते हैं जिनसे इस साल फिर मुलाक़ात नहीं होगी। यह \"योइ ओतोशि ओ ओमुकाए कुदासाई\" का छोटा रूप है; लंबा रूप ज़्यादा विनम्र है, इसलिए बॉस या ग्राहकों से वही कहें। 1 जनवरी से अभिवादन बदलकर \"आकेमाशिते ओमेदेतो गोज़ाइमास\" (नया साल मुबारक) हो जाता है। जिनसे कल फिर मिलना है, उनसे हमेशा की तरह \"ओत्सुकारेसामा देस\" या \"माता आशिता\" (कल मिलते हैं) कहना ही काफ़ी है।"
+    },
+    words: [
+      ["ことし", "kotoshi", "this year", "इस साल"],
+      ["らいねん", "rainen", "next year", "अगले साल"],
+      ["おしょうがつ", "oshōgatsu", "New Year holidays", "नए साल की छुट्टियाँ"]
+    ],
+    panels: [
+      {
+        bg: "street",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "think", mood: "sweat" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "happy" }],
+        say: [
+          { to: 0, x: 84, y: 42, ja: "なんて\nあいさつ\nする？", ro: "Nante aisatsu suru?", en: "What should I say?", hi: "क्या कहकर विदा लूँ?", think: true, maxEm: 7 },
+          { to: 1, x: 230, y: 42, ja: "ことしも\nもう\nおわりだね", ro: "Kotoshi mo mō owari da ne", en: "The year is almost over!", hi: "यह साल भी ख़त्म होने को है!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "street",
+        fx: [{ t: "smoke", x: 226, y: 200 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "stand", mood: "surprised" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 190, y: 44, ja: "12がつの おわりは\n「よい おとしを！」", ro: "Jūnigatsu no owari wa \"yoi otoshi o!\"", en: "In late December, say \"Yoi otoshi o!\"", hi: "दिसंबर के आख़िर में कहो \"योइ ओतोशि ओ!\"", maxEm: 10 }]
+      },
+      {
+        bg: "japan",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "wave", mood: "happy" }, { who: "priya", x: 228, face: "l", pose: "wave", mood: "happy" }],
+        say: [
+          { to: 0, x: 80, y: 36, ja: "よい\nおとしを！", ro: "Yoi otoshi o!", en: "Happy New Year!", hi: "नया साल अच्छा हो!", maxEm: 7 },
+          { to: 1, x: 226, y: 36, ja: "よい おとしを！\nまた らいねん！", ro: "Yoi otoshi o! Mata rainen!", en: "You too! See you next year!", hi: "आपका भी! अगले साल मिलेंगे!", maxEm: 8 }
+        ]
+      },
+      {
+        bg: "street",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "arjun", x: 72, face: "r", pose: "shock", mood: "surprised" }, { who: "uncle", x: 232, face: "l", pose: "point", mood: "angry" }],
+        say: [
+          { to: 0, x: 95, y: 40, ja: "てんちょう！\nまた\nらいねん！", ro: "Tenchō! Mata rainen!", en: "Boss! See you next year!", hi: "बॉस! अगले साल मिलेंगे!", maxEm: 7 },
+          { to: 1, x: 228, y: 40, ja: "あしたも\nしごと\nだよ！", ro: "Ashita mo shigoto da yo!", en: "You work tomorrow!", hi: "कल भी काम है!", maxEm: 7 }
+        ]
+      }
+    ]
   }
 ];
