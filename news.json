@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-26T06:41+09:00",
+ "updated": "2026-12-26T18:45+09:00",
  "japan": [
+  {
+   "title": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃",
+   "link": "https://www.bbc.com/japanese/articles/cwp88nzy6740o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-26T11:50+09:00"
+  },
   {
    "title": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領 ウクライナと支援各国は延長求める",
    "link": "https://www.bbc.com/japanese/articles/cxlyyv7mly36o?at_medium=RSS&at_campaign=rss",
@@ -42,14 +50,6 @@
    "date": "2026-12-21T14:14+09:00"
   },
   {
-   "title": "モロッコ、初の駐イスラエル大使を任命 アイゼンコット首相のルーツ歓迎",
-   "link": "https://www.bbc.com/japanese/articles/cq78238ye283o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-15T14:37+09:00"
-  },
-  {
    "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
    "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -64,9 +64,25 @@
    "lang": "en",
    "home": "https://www.bbc.com/news/world/asia",
    "date": "2026-12-19T12:10+09:00"
+  },
+  {
+   "title": "Japan's defence minister admits communication failures over soldier's death",
+   "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world",
+   "date": "2026-12-26T14:10+09:00"
   }
  ],
  "india": [
+  {
+   "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+   "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-26T11:46+09:00"
+  },
   {
    "title": "The doctor taking on India's healthcare giants to save children",
    "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
@@ -108,60 +124,52 @@
    "date": "2026-12-22T16:53+09:00"
   },
   {
-   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-   "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-21T09:12+09:00"
-  },
-  {
-   "title": "नसीरुद्दीन शाह ने 'धुरंधर' पर बयान से बढ़े विवाद के बीच लिखा, 'सर काटते थे कभी शहंशाह...'",
-   "link": "https://www.bbc.com/hindi/articles/cqvggmm9eyg3o?at_medium=RSS&at_campaign=rss",
+   "title": "बच्चों को बचाने के लिए भारत की बड़ी हेल्थकेयर कंपनियों से कैसे भिड़ीं एक डॉक्टर?",
+   "link": "https://www.bbc.com/hindi/articles/cqrll3rg8ejno?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-26T01:02+09:00"
+   "date": "2026-12-26T18:37+09:00"
   },
   {
-   "title": "मेघालय की कोयला खदान में विस्फोट, कम से कम पांच लोगों की मौत",
-   "link": "https://www.bbc.co.uk/hindi/live/cklyy253glpgt?at_medium=RSS&at_campaign=rss",
+   "title": "मालदीव में क्रिसमस ट्री, सैंटा क्लॉज़ बनने पर बैन से बढ़ा विवाद, अमेरिका ने जताई नाराज़गी",
+   "link": "https://www.bbc.com/hindi/articles/cm1eeldyl0y3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2026-12-26T16:22+09:00"
+  },
+  {
+   "title": "बॉक्सिंग डे टेस्ट मैच: बारिश की भेंट चढ़ा पहला दिन, 81 रन पर गिरे ऑस्ट्रेलिया के तीन विकेट",
+   "link": "https://www.bbc.co.uk/hindi/live/ck3wwe49y4gjt?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
    "date": null
   },
   {
-   "title": "भारत और क़तर के बीच अहम समझौता लागू, वहां की जेलों में बंद भारतीय क़ैदियों पर क्या होगा असर",
-   "link": "https://www.bbc.com/hindi/articles/cvj66ze275wzo?at_medium=RSS&at_campaign=rss",
+   "title": "2026 ने भारत के सामने खड़े किए भविष्य के ये बड़े सवाल- द लेंस",
+   "link": "https://www.bbc.com/hindi/watch/crlyyn29dy7no?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-25T22:52+09:00"
+   "date": "2026-12-26T15:57+09:00"
   },
   {
-   "title": "शेख़ हसीना की बांग्लादेश वापसी की नई तारीख़ का एलान, अवामी लीग ने लोगों से क्या अपील की",
-   "link": "https://www.bbc.com/hindi/articles/cqdrrd8z8vgjo?at_medium=RSS&at_campaign=rss",
+   "title": "क्रिसमस और मुसलमानों पर रामदेव के बयान पर विवाद, देवबंद के मौलाना ने क्या कहा",
+   "link": "https://www.bbc.com/hindi/articles/c5djjgr42wdlo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-25T22:11+09:00"
+   "date": "2026-12-26T17:03+09:00"
   },
   {
-   "title": "दक्षिण कोरिया का सबसे महंगा तलाक़, पति को अपनी पत्नी को देने होंगे इतने पैसे",
-   "link": "https://www.bbc.com/hindi/articles/cqy447lyxrp8o?at_medium=RSS&at_campaign=rss",
+   "title": "राहुल गांधी की 'ग़द्दार' टिप्पणी और सीट शेयरिंग पर विवाद से इंडिया गठबंधन में दरार पड़ गई है?",
+   "link": "https://www.bbc.com/hindi/articles/cqx22wnng4ryo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-25T21:11+09:00"
-  },
-  {
-   "title": "अनुपम खेर ने राहुल गांधी पर जो कहा उससे भड़के कांग्रेस कार्यकर्ता, एक्टर बोले, 'गाली नहीं तर्कों से जवाब दो'",
-   "link": "https://www.bbc.com/hindi/articles/c95yyx57x0lpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-25T19:56+09:00"
+   "date": "2026-12-26T13:25+09:00"
   }
  ]
 }
