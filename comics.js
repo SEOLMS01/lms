@@ -1037,5 +1037,55 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 22, date: "2026-12-29",
+    title: { ja: "てつだいましょうか？", en: "Shall I help you?", hi: "क्या मैं मदद करूँ?" },
+    key: { ja: "てつだいましょうか", ro: "tetsudaimashō ka", en: "Shall I help you?", hi: "क्या मैं मदद करूँ?" },
+    point: {
+      ja: "「〜ましょうか」は、じぶんから「します」と もうしでる ときの いいかたです。「もちましょうか」「まどを あけましょうか」のように、ことばを かえて つかえます。しごとで いそがしそうな ひとを みたら、「てつだいましょうか」と いって みましょう。たのむ ときの へんじは「おねがいします」、ことわる ときは「だいじょうぶです。ありがとうございます」です。にほんでは 12がつの おわりに、いえや かいしゃで「おおそうじ」を します。",
+      en: "Use \"~mashō ka\" to offer to do something for someone. Just change the verb: \"Mochimashō ka\" (Shall I carry it?), \"Mado o akemashō ka\" (Shall I open the window?). If someone looks busy at work, try saying \"Tetsudaimashō ka\". To accept an offer, say \"Onegai shimasu\"; to decline, say \"Daijōbu desu. Arigatō gozaimasu\". At the end of December, Japanese homes and offices do a big year-end clean called \"ōsōji\".",
+      hi: "जब आप ख़ुद किसी के लिए कुछ करने की पेशकश करें, तो \"~माशो का\" कहें। बस क्रिया बदल दीजिए: \"मोचिमाशो का\" (क्या मैं उठा लूँ?), \"मादो ओ आकेमाशो का\" (क्या मैं खिड़की खोल दूँ?)। काम पर कोई व्यस्त दिखे, तो \"तेत्सुदाइमाशो का\" कहकर देखिए। मदद चाहिए हो तो जवाब है \"ओनेगाई शिमास\", और नहीं चाहिए हो तो \"दाइजोबु देस। अरिगातो गोज़ाइमास\"। जापान में दिसंबर के आख़िर में घरों और दफ़्तरों में साल की बड़ी सफ़ाई होती है, जिसे \"ओसोजि\" कहते हैं।"
+    },
+    words: [
+      ["てつだいます", "tetsudaimasu", "to help", "मदद करना"],
+      ["おおそうじ", "ōsōji", "big year-end cleaning", "साल के अंत की बड़ी सफ़ाई"],
+      ["ゆか", "yuka", "floor", "फ़र्श"]
+    ],
+    panels: [
+      {
+        bg: "home",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "think", mood: "normal" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "sweat" }],
+        say: [
+          { to: 0, x: 72, y: 42, ja: "いそがし\nそう…", ro: "Isogashisō...", en: "He looks busy...", hi: "अंकल व्यस्त लग रहे हैं…", think: true, maxEm: 6 },
+          { to: 1, x: 224, y: 42, ja: "おおそうじ、\nたいへんだ〜", ro: "Ōsōji, taihen da~", en: "Year-end cleaning is hard work!", hi: "साल की बड़ी सफ़ाई… उफ़!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "smoke", x: 226, y: 200 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "stand", mood: "surprised" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 190, y: 44, ja: "そんな ときは\n「てつだい\nましょうか？」", ro: "Sonna toki wa \"tetsudaimashō ka?\"", en: "Then say \"Tetsudaimashō ka?\"", hi: "ऐसे में कहो \"तेत्सुदाइमाशो का?\"", maxEm: 9 }]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "sparkle", x: 152, y: 140 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "point", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "excited" }],
+        say: [
+          { to: 0, x: 84, y: 42, ja: "てつだい\nましょうか？", ro: "Tetsudaimashō ka?", en: "Shall I help you?", hi: "क्या मैं मदद करूँ?", maxEm: 7 },
+          { to: 1, x: 232, y: 38, ja: "ありがとう！\nおねがい！", ro: "Arigatō! Onegai!", en: "Thank you! Yes, please!", hi: "शुक्रिया! हाँ, ज़रूर!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "uncle", x: 66, face: "r", pose: "shock", mood: "surprised" }, { who: "cow", x: 234, face: "l", pose: "bow", mood: "happy" }],
+        sfx: [{ text: "ペロペロ", x: 150, y: 206, size: 18, rot: -8, color: "#2e86c1" }],
+        say: [
+          { to: 0, x: 78, y: 42, ja: "ゆかが\nベタベタ！", ro: "Yuka ga betabeta!", en: "The floor is all sticky!", hi: "फ़र्श चिपचिपा हो गया!", maxEm: 6 },
+          { to: 1, x: 228, y: 42, ja: "モ〜っと\nてつだい\nましょうか？", ro: "Mō-tto tetsudaimashō ka?", en: "Shall I help MOO-re?", hi: "मूँ… और मदद करूँ?", maxEm: 7 }
+        ]
+      }
+    ]
   }
 ];
