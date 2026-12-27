@@ -1087,5 +1087,54 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 23, date: "2026-12-30",
+    title: { ja: "もえる ゴミですか？", en: "Is this burnable trash?", hi: "क्या यह जलने वाला कचरा है?" },
+    key: { ja: "これは もえる ゴミですか？", ro: "kore wa moeru gomi desu ka?", en: "Is this burnable trash?", hi: "क्या यह जलने वाला कचरा है?" },
+    point: {
+      ja: "にほんでは、ゴミを しゅるいで わけて、きまった ひの あさに、きまった ばしょへ だします。わけかたと ようびは、まちに よって ちがいます。やさいの かわや つかった ティッシュは、たいてい「もえる ゴミ」です。わからない ときは「これは もえる ゴミですか？」と きいて みましょう。「もえる」を かえて、「これは プラスチックですか？」とも いえます。ねんまつねんしは ゴミの しゅうしゅうが やすみに なる ことが おおいので、よていひょうを みて おきましょう。",
+      en: "In Japan you sort your trash by type and put it out at a set place on the morning of a set day. The sorting rules and days differ from town to town. Vegetable peels and used tissues are usually \"moeru gomi\" (burnable trash). If you're not sure, ask \"Kore wa moeru gomi desu ka?\" You can also change the word: \"Kore wa purasuchikku desu ka?\" (Is this plastic?). Trash collection often stops over the New Year holidays, so check your local schedule.",
+      hi: "जापान में कचरे को उसके प्रकार के हिसाब से अलग करते हैं और तय दिन की सुबह तय जगह पर रखते हैं। अलग करने के नियम और दिन हर शहर में अलग होते हैं। सब्ज़ी के छिलके और इस्तेमाल किए हुए टिशू आम तौर पर \"मोएरु गोमि\" (जलने वाला कचरा) होते हैं। समझ न आए, तो पूछिए \"कोरे वा मोएरु गोमि देस का?\"। शब्द बदलकर \"कोरे वा पुरासुचिक्कु देस का?\" (क्या यह प्लास्टिक है?) भी कह सकते हैं। नए साल की छुट्टियों में अक्सर कचरा नहीं उठाया जाता, इसलिए अपने इलाक़े की समय-सारणी देख लीजिए।"
+    },
+    words: [
+      ["ゴミ", "gomi", "trash", "कचरा"],
+      ["わけます", "wakemasu", "to sort, to separate", "अलग-अलग करना"],
+      ["かようび", "kayōbi", "Tuesday", "मंगलवार"]
+    ],
+    panels: [
+      {
+        bg: "home",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "think", mood: "sweat" }, { who: "priya", x: 228, face: "l", pose: "stand", mood: "normal" }],
+        say: [
+          { to: 0, x: 94, y: 42, ja: "やさいの\nかわ、どこに\nすてる？", ro: "Yasai no kawa, doko ni suteru?", en: "Where do I put veggie peels?", hi: "सब्ज़ी के छिलके कहाँ फेंकूँ?", think: true, maxEm: 7 },
+          { to: 1, x: 228, y: 42, ja: "ゴミは\nわけてね！", ro: "Gomi wa wakete ne!", en: "Sort your trash!", hi: "कचरा अलग-अलग करना!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "smoke", x: 226, y: 200 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "stand", mood: "surprised" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 190, y: 44, ja: "こう きこう！\n「もえる\nゴミですか？」", ro: "Kō kikō! \"Moeru gomi desu ka?\"", en: "Ask: \"Moeru gomi desu ka?\"", hi: "ऐसे पूछो: \"मोएरु गोमि देस का?\"", maxEm: 9 }]
+      },
+      {
+        bg: "street",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "point", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "happy" }],
+        say: [
+          { to: 0, x: 92, y: 42, ja: "これは\nもえる\nゴミですか？", ro: "Kore wa moeru gomi desu ka?", en: "Is this burnable trash?", hi: "क्या यह जलने वाला कचरा है?", maxEm: 7 },
+          { to: 1, x: 228, y: 42, ja: "うん！\nかようびに\nだしてね", ro: "Un! Kayōbi ni dashite ne", en: "Yes! Put it out on Tuesday.", hi: "हाँ! मंगलवार को रखना।", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "street",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "arjun", x: 66, face: "r", pose: "shock", mood: "surprised" }, { who: "cow", x: 238, face: "l", pose: "stand", mood: "happy" }],
+        sfx: [{ text: "モグモグ", x: 150, y: 206, size: 18, rot: -8, color: "#27ae60" }],
+        say: [
+          { to: 0, x: 78, y: 42, ja: "あれ？\nゴミが\nない！", ro: "Are? Gomi ga nai!", en: "Huh? The trash is gone!", hi: "अरे! कचरा कहाँ गया?", maxEm: 6 },
+          { to: 1, x: 226, y: 42, ja: "モ〜 たべた！\nごちそうさま！", ro: "Mō tabeta! Gochisōsama!", en: "MOO late! I ate it. Yum!", hi: "मूँ… मैंने खा लिया! मज़ा आ गया!", maxEm: 8 }
+        ]
+      }
+    ]
   }
 ];
