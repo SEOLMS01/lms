@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-28T19:10+09:00",
+ "updated": "2026-12-29T06:43+09:00",
  "japan": [
+  {
+   "title": "植松聖死刑囚の刑執行、障害者施設「やまゆり園」で19人を殺害",
+   "link": "https://www.bbc.com/japanese/articles/cq5yy7zg1jp5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-28T20:57+09:00"
+  },
   {
    "title": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃",
    "link": "https://www.bbc.com/japanese/articles/cwp88nzy6740o?at_medium=RSS&at_campaign=rss",
@@ -42,12 +50,12 @@
    "date": "2026-12-23T13:39+09:00"
   },
   {
-   "title": "イスラエル、新政権への抗議デモ相次ぐ 暴力に「屈しない」とアイゼンコット首相",
-   "link": "https://www.bbc.com/japanese/articles/c61kk30mwlnko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-21T14:14+09:00"
+   "title": "Japan executes man who stabbed 19 people in a care home",
+   "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia",
+   "date": "2026-12-28T16:15+09:00"
   },
   {
    "title": "Japan's defence minister admits failures over soldier's death",
@@ -56,17 +64,25 @@
    "lang": "en",
    "home": "https://www.bbc.com/news/world/asia",
    "date": "2026-12-26T14:10+09:00"
-  },
-  {
-   "title": "Japan executes man who stabbed 19 people in a care home",
-   "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world",
-   "date": "2026-12-28T16:15+09:00"
   }
  ],
  "india": [
+  {
+   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+   "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-28T19:58+09:00"
+  },
+  {
+   "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
+   "link": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-28T19:32+09:00"
+  },
   {
    "title": "Indian courts have more than 50 million pending cases - can AI help?",
    "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
@@ -100,31 +116,15 @@
    "date": "2026-12-24T07:54+09:00"
   },
   {
-   "title": "India bans foreigners from joining anti-government protests",
-   "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-22T16:46+09:00"
-  },
-  {
-   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-22T21:25+09:00"
-  },
-  {
-   "title": "ट्रंप का दावा- अमेरिका ने क्यूबा के सैन्य अड्डे पर हमला कर हवाना में ड्रोन ठिकाना तबाह किया",
+   "title": "क्यूबा पर हमले के बाद बोले ट्रंप, 'हमारा काम अभी ख़त्म नहीं हुआ है'",
    "link": "https://www.bbc.com/hindi/articles/c6lyy795yxvzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-28T18:54+09:00"
+   "date": "2026-12-29T00:30+09:00"
   },
   {
-   "title": "क्यूबा पर अमेरिका के हमले पर क्या बोला ईरान",
+   "title": "क्यूबा में अमेरिकी हमले पर दुनिया भर के नेताओं ने क्या-क्या कहा?",
    "link": "https://www.bbc.co.uk/hindi/live/c38xxqdv5pg7t?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
@@ -132,36 +132,36 @@
    "date": null
   },
   {
-   "title": "पेट्रापोल बॉर्डर से बांग्लादेश नहीं लौट सकीं शेख़ हसीना, कहा- फिर कोशिश करूंगी",
+   "title": "महिला मित्र की हत्या कर लाश को 3 साल तक फ्रीज़र में रखा, फिर ऐसे पकड़ा गया क़ातिल",
+   "link": "https://www.bbc.com/hindi/articles/cry88p3vj4e2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2026-12-29T01:17+09:00"
+  },
+  {
+   "title": "शेख़ हसीना बोलीं, 'फिर बांग्लादेश जाने की कोशिश करूंगी', बेटे ने जताई असहमति",
    "link": "https://www.bbc.com/hindi/articles/cq200g8mrz64o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-28T14:50+09:00"
+   "date": "2026-12-28T21:57+09:00"
   },
   {
-   "title": "साल 1981 में शेख़ हसीना की वतन वापसी कैसे हुई थी, तब कैसा था बांग्लादेश का माहौल?",
-   "link": "https://www.bbc.com/hindi/articles/cr8663g972vyo?at_medium=RSS&at_campaign=rss",
+   "title": "अमेरिका ने क्यूबा पर क्यों किया हमला, दोनों के बीच कितनी पुरानी है दुश्मनी?",
+   "link": "https://www.bbc.com/hindi/articles/c6dxxnpw74yqo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-28T13:24+09:00"
+   "date": "2026-12-28T19:14+09:00"
   },
   {
-   "title": "तस्वीरों में 2026: दुनिया के वो 15 नज़ारे, जो याद रह जाएंगे",
-   "link": "https://www.bbc.com/hindi/articles/cr0jjnzd5pl8o?at_medium=RSS&at_campaign=rss",
+   "title": "पाकिस्तान और अफ़ग़ानिस्तान क्या बड़े सैन्य टकराव की ओर बढ़ रहे हैं?",
+   "link": "https://www.bbc.com/hindi/articles/c6wyyjd0npz1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-28T11:33+09:00"
-  },
-  {
-   "title": "शेख़ हसीना की वापसी से पहले बांग्लादेश में तनाव, भारत से लगी सीमा पर सुरक्षा सख़्त",
-   "link": "https://www.bbc.com/hindi/articles/c3qjjvg41xqro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-28T10:28+09:00"
+   "date": "2026-12-29T00:50+09:00"
   }
  ]
 }
