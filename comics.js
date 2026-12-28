@@ -1136,5 +1136,55 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 24, date: "2026-12-31",
+    title: { ja: "おすすめは なんですか？", en: "What do you recommend?", hi: "आप क्या सुझाएँगे?" },
+    key: { ja: "おすすめは なんですか", ro: "osusume wa nan desu ka", en: "What do you recommend?", hi: "आप क्या सुझाएँगे?" },
+    point: {
+      ja: "みせで なにを えらべば いいか わからない ときは、「おすすめは なんですか？」と きいて みましょう。レストランでも、かいものでも つかえます。きまったら「じゃあ、それを おねがいします」と いいます。12がつ 31にちには「としこしそば」を たべる ひとが おおいです。ほそくて ながい そばに、ながいきの ねがいを こめると いわれて います。そばの つゆには さかなの だしが よく はいって いるので、ベジタリアンの ひとは さきに きいて ください。そばアレルギーの ひとも ちゅういして ください。",
+      en: "When you don't know what to choose, ask \"Osusume wa nan desu ka?\" It works in restaurants and in shops. Once you decide, say \"Jā, sore o onegai shimasu\" (Then I'll have that, please). On December 31, many people in Japan eat \"toshikoshi soba\" (year-end buckwheat noodles). The long, thin noodles are said to stand for a wish for a long life. Soba broth often contains fish stock, so ask first if you are vegetarian. Take care too if you are allergic to buckwheat.",
+      hi: "समझ न आए कि क्या चुनें, तो पूछिए \"ओसुसुमे वा नान देस का?\"। यह रेस्टोरेंट में भी काम आता है और ख़रीदारी में भी। तय हो जाए तो कहिए \"जा, सोरे ओ ओनेगाई शिमास\" (तो फिर वही दीजिए)। 31 दिसंबर को जापान में बहुत से लोग \"तोशिकोशि सोबा\" (साल के आख़िरी दिन के कुट्टू के नूडल्स) खाते हैं। कहते हैं कि इसके लंबे, पतले नूडल्स लंबी उम्र की कामना के प्रतीक हैं। सोबा के शोरबे में अक्सर मछली का स्टॉक होता है, इसलिए शाकाहारी हों तो पहले पूछ लें। जिन्हें कुट्टू से एलर्जी है, वे भी ध्यान रखें।"
+    },
+    words: [
+      ["おすすめ", "osusume", "recommendation", "सुझाव, सिफ़ारिश"],
+      ["そば", "soba", "buckwheat noodles", "कुट्टू के नूडल्स"],
+      ["ながいき", "nagaiki", "long life", "लंबी उम्र"]
+    ],
+    panels: [
+      {
+        bg: "street",
+        fx: [{ t: "sign", x: 154, y: 150, w: 64, text: "そば" }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "think", mood: "sweat" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "happy" }],
+        say: [
+          { to: 0, x: 87, y: 42, ja: "メニューが\nおおい！", ro: "Menyū ga ōi!", en: "So many things on the menu!", hi: "मेन्यू में कितना कुछ है!", think: true, maxEm: 7 },
+          { to: 1, x: 228, y: 42, ja: "いらっしゃい！\nなんに する？", ro: "Irasshai! Nan ni suru?", en: "Welcome! What'll it be?", hi: "आइए! क्या लेंगे?", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "smoke", x: 226, y: 200 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "stand", mood: "surprised" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 190, y: 44, ja: "まよったら\n「おすすめは\nなんですか？」", ro: "Mayottara \"osusume wa nan desu ka?\"", en: "Can't decide?\n\"Osusume wa\nnan desu ka?\"", hi: "समझ न आए तो:\n\"ओसुसुमे वा\nनान देस का?\"", maxEm: 10 }]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "sparkle", x: 152, y: 140 }],
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "point", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "hold", mood: "excited" }],
+        say: [
+          { to: 0, x: 80, y: 42, ja: "おすすめは\nなんですか？", ro: "Osusume wa nan desu ka?", en: "What do you recommend?", hi: "आप क्या सुझाएँगे?", maxEm: 7 },
+          { to: 1, x: 228, y: 42, ja: "としこし\nそば！\nながいき！", ro: "Toshikoshi soba! Nagaiki!", en: "Year-end soba, for long life!", hi: "तोशिकोशि\nसोबा! लंबी\nउम्र के लिए!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "home",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "arjun", x: 66, face: "r", pose: "shock", mood: "surprised" }, { who: "cow", x: 238, face: "l", pose: "stand", mood: "happy" }],
+        say: [
+          { to: 0, x: 76, y: 42, ja: "モーさんの\nおすすめは？", ro: "Mō-san no osusume wa?", en: "And your pick, Mō-san?", hi: "मो-सान, आपका सुझाव?", maxEm: 7 },
+          { to: 1, x: 228, y: 42, ja: "ぎゅうにゅう！\nしぼりたて\nだモ〜！", ro: "Gyūnyū! Shiboritate da mō!", en: "Milk! MOO-st fresh!", hi: "दूध! मूँ… एकदम ताज़ा!", maxEm: 7 }
+        ]
+      }
+    ]
   }
 ];
