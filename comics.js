@@ -1186,5 +1186,54 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 25, date: "2027-01-01",
+    title: { ja: "あけまして おめでとう！", en: "Happy New Year 2027!", hi: "नया साल मुबारक हो!" },
+    key: { ja: "あけまして おめでとう ございます", ro: "akemashite omedetō gozaimasu", en: "Happy New Year (said after the year begins)", hi: "नया साल मुबारक हो (नया साल शुरू होने के बाद कहते हैं)" },
+    point: {
+      ja: "「あけまして おめでとう ございます」は、1がつ 1にちに なってから いう あいさつです。そのあとに「ことしも よろしく おねがいします」と つづけます。ともだちには「あけまして おめでとう！ことしも よろしくね」で だいじょうぶです。やすみの あと、はじめて しごとに いく ひにも、しょくばの ひとに いいましょう。1がつ 7にちごろまで つかう ひとが おおいです。にほんでは、としに どうぶつの なまえが あります。2027ねんは「ひつじどし」です。",
+      en: "\"Akemashite omedetō gozaimasu\" is said only once January 1 has arrived. Follow it with \"Kotoshi mo yoroshiku onegai shimasu\" (I look forward to another good year with you). With friends, \"Akemashite omedetō! Kotoshi mo yoroshiku ne\" is fine. Say it to your coworkers on your first day back at work, too. Many people use it until around January 7. In Japan, each year is also named after an animal: 2027 is the Year of the Sheep.",
+      hi: "\"आकेमाशिते ओमेदेतो गोज़ाइमास\" 1 जनवरी आने के बाद ही कहते हैं। इसके बाद कहिए \"कोतोशि मो योरोशिकु ओनेगाई शिमास\" (इस साल भी आपका साथ बना रहे)। दोस्तों से \"आकेमाशिते ओमेदेतो! कोतोशि मो योरोशिकु ने\" कहना काफ़ी है। छुट्टियों के बाद काम के पहले दिन सहकर्मियों से भी यह ज़रूर कहें। बहुत से लोग इसे लगभग 7 जनवरी तक कहते हैं। जापान में हर साल का नाम एक जानवर पर भी होता है: 2027 भेड़ का साल है।"
+    },
+    words: [
+      ["ことしも よろしく", "kotoshi mo yoroshiku", "I look forward to this year with you too", "इस साल भी साथ बना रहे"],
+      ["がんじつ", "ganjitsu", "New Year's Day (January 1)", "नए साल का पहला दिन (1 जनवरी)"],
+      ["ひつじどし", "hitsujidoshi", "Year of the Sheep", "भेड़ का साल"]
+    ],
+    panels: [
+      {
+        bg: "night",
+        chars: [{ who: "arjun", x: 80, face: "r", pose: "wave", mood: "happy" }, { who: "ninja", x: 226, face: "l", pose: "shock", mood: "surprised" }],
+        sfx: [{ text: "ゴーン", x: 152, y: 128, size: 22, rot: -8, color: "#f4d03f" }],
+        say: [
+          { to: 0, x: 78, y: 40, ja: "0じだ！\nよい\nおとしを！", ro: "Reiji da! Yoi otoshi o!", en: "Midnight! Yoi otoshi o!", hi: "12 बज गए! योइ ओतोशि ओ!", maxEm: 7 },
+          { to: 1, x: 226, y: 40, ja: "それは\nきのう\nまで！", ro: "Sore wa kinō made!", en: "That was until yesterday!", hi: "वह तो कल तक था!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "japan",
+        chars: [{ who: "arjun", x: 74, face: "r", pose: "stand", mood: "surprised" }, { who: "ninja", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 170, y: 42, ja: "きょうからは\n「あけまして\nおめでとう ございます」", ro: "Kyō kara wa \"akemashite omedetō gozaimasu\"", en: "From today, say:\n\"Akemashite\nomedetō gozaimasu\"", hi: "आज से कहो:\n\"आकेमाशिते\nओमेदेतो गोज़ाइमास\"", maxEm: 12 }]
+      },
+      {
+        bg: "japan",
+        fx: [{ t: "sparkle", x: 152, y: 140 }],
+        chars: [{ who: "arjun", x: 78, face: "r", pose: "namaste", mood: "happy" }, { who: "priya", x: 228, face: "l", pose: "namaste", mood: "happy" }],
+        say: [
+          { to: 0, x: 78, y: 42, ja: "あけまして\nおめでとう\nございます！", ro: "Akemashite omedetō gozaimasu!", en: "Happy New Year!", hi: "नया साल मुबारक हो!", maxEm: 7 },
+          { to: 1, x: 228, y: 42, ja: "ことしも\nよろしくね！", ro: "Kotoshi mo yoroshiku ne!", en: "To another good year!", hi: "इस साल भी साथ बना रहे!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "japan",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "arjun", x: 66, face: "r", pose: "shock", mood: "surprised" }, { who: "cow", x: 238, face: "l", pose: "stand", mood: "happy" }],
+        say: [
+          { to: 0, x: 76, y: 42, ja: "ことしは\nひつじどし\nです！", ro: "Kotoshi wa hitsujidoshi desu!", en: "It's the Year of the Sheep!", hi: "यह भेड़ का साल है!", maxEm: 7 },
+          { to: 1, x: 226, y: 42, ja: "じゃあ\nわたしも\nメェ〜！", ro: "Jā, watashi mo mē!", en: "Then I'm a sheep too! Baaa!", hi: "तो मैं भी भेड़ हूँ! में-में!", maxEm: 7 }
+        ]
+      }
+    ]
   }
 ];
