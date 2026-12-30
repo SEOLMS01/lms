@@ -1235,5 +1235,54 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 26, date: "2027-01-02",
+    title: { ja: "しちゃくしても いいですか？", en: "May I try this on?", hi: "क्या मैं इसे पहनकर देख सकता हूँ?" },
+    key: { ja: "しちゃくしても いいですか", ro: "shichaku shite mo ii desu ka", en: "May I try this on? (clothes)", hi: "क्या मैं इसे पहनकर देख सकता/सकती हूँ? (कपड़े)" },
+    point: {
+      ja: "「しちゃく」は、かう まえに ふくを きて みる ことです。みせの ひとに「しちゃくしても いいですか」と きくと、しちゃくしつに あんないして くれます。くつを ぬいで はいる みせが おおいです。サイズが あわない ときは「もっと おおきいのは ありますか」と いいましょう。「〜ても いいですか」は、しごとでも つかえる べんりな いいかたです。れい：「ここに すわっても いいですか」。おしょうがつは「はつうり」で、やすく なる みせが おおいです。",
+      en: "\"Shichaku\" means trying clothes on before you buy them. Ask the staff \"Shichaku shite mo ii desu ka?\" and they will show you to a fitting room. In many shops you take your shoes off before stepping in. If the size is wrong, say \"Motto ōkii no wa arimasu ka?\" (Do you have a bigger one?). \"~te mo ii desu ka\" (May I ~?) is handy at work too, for example \"Koko ni suwatte mo ii desu ka?\" (May I sit here?). Many shops have New Year sales called \"hatsu-uri\".",
+      hi: "\"शिचाकु\" का मतलब है कपड़े ख़रीदने से पहले पहनकर देखना। दुकान के कर्मचारी से पूछिए \"शिचाकु शिते मो ई देस का?\" और वे आपको ट्रायल रूम तक ले जाएँगे। कई दुकानों में जूते उतारकर अंदर जाते हैं। साइज़ ठीक न हो तो कहिए \"मोत्तो ओकिई नो वा आरिमास का?\" (क्या इससे बड़ा है?)। \"~ते मो ई देस का\" (क्या मैं ~ सकता/सकती हूँ?) काम पर भी बहुत उपयोगी है, जैसे \"कोको नि सुवात्ते मो ई देस का?\" (क्या मैं यहाँ बैठ सकता/सकती हूँ?)। नए साल पर कई दुकानों में \"हात्सु-उरि\" नाम की सेल लगती है।"
+    },
+    words: [
+      ["しちゃくしつ", "shichakushitsu", "fitting room", "ट्रायल रूम"],
+      ["ぴったり", "pittari", "a perfect fit", "एकदम सही नाप"],
+      ["はつうり", "hatsu-uri", "first sale of the New Year", "नए साल की पहली सेल"]
+    ],
+    panels: [
+      {
+        bg: "market",
+        fx: [{ t: "sign", x: 154, y: 128, w: 78, text: "はつうり" }],
+        chars: [{ who: "arjun", x: 76, face: "r", pose: "think", mood: "sweat" }, { who: "priya", x: 230, face: "l", pose: "point", mood: "happy" }],
+        say: [
+          { to: 0, x: 90, y: 42, ja: "この ふく、\nサイズは\nあうかな？", ro: "Kono fuku, saizu wa au kana?", en: "Will these clothes fit me?", hi: "क्या यह कपड़ा मुझे आएगा?", think: true, maxEm: 7 },
+          { to: 1, x: 228, y: 42, ja: "きて\nみたら？", ro: "Kite mitara?", en: "Why not try them on?", hi: "पहनकर देख लो!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "market",
+        chars: [{ who: "arjun", x: 74, face: "r", pose: "stand", mood: "surprised" }, { who: "priya", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 170, y: 42, ja: "みせの ひとに\n「しちゃくしても\nいいですか？」", ro: "Mise no hito ni \"shichaku shite mo ii desu ka?\"", en: "Ask the staff:\n\"Shichaku shite\nmo ii desu ka?\"", hi: "दुकानदार से पूछो:\n\"शिचाकु शिते\nमो ई देस का?\"", maxEm: 12 }]
+      },
+      {
+        bg: "market",
+        fx: [{ t: "sparkle", x: 152, y: 140 }],
+        chars: [{ who: "arjun", x: 78, face: "r", pose: "point", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "happy" }],
+        say: [
+          { to: 0, x: 90, y: 42, ja: "しちゃく\nしても\nいいですか？", ro: "Shichaku shite mo ii desu ka?", en: "May I try this on?", hi: "क्या मैं इसे पहनकर देखूँ?", maxEm: 7 },
+          { to: 1, x: 228, y: 42, ja: "はい、\nどうぞ！", ro: "Hai, dōzo!", en: "Yes, go ahead!", hi: "जी हाँ, ज़रूर!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "market",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "ninja", x: 76, face: "r", pose: "stand", mood: "happy" }, { who: "ninja", x: 228, face: "l", pose: "shock", mood: "surprised" }],
+        say: [
+          { to: 0, x: 86, y: 42, ja: "アルジュン\nです！\nぴったり！", ro: "Arujun desu! Pittari!", en: "It's me, Arjun! Perfect fit!", hi: "मैं अर्जुन! एकदम फ़िट!", maxEm: 7 },
+          { to: 1, x: 228, y: 42, ja: "それは\nわたしの\nふく！", ro: "Sore wa watashi no fuku!", en: "Those are MY clothes!", hi: "वे तो मेरे\nकपड़े हैं!", maxEm: 7 }
+        ]
+      }
+    ]
   }
 ];
