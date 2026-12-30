@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T06:45+09:00",
+ "updated": "2026-12-30T18:55+09:00",
  "japan": [
+  {
+   "title": "イギリスはアメリカのキューバ攻撃を「支持できない」とバーナム首相",
+   "link": "https://www.bbc.com/japanese/articles/cm622z6evw0zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2026-12-30T12:37+09:00"
+  },
   {
    "title": "植松聖死刑囚の刑執行、障害者施設「やまゆり園」で19人を殺害",
    "link": "https://www.bbc.com/japanese/articles/cq5yy7zg1jp5o?at_medium=RSS&at_campaign=rss",
@@ -42,14 +50,6 @@
    "date": "2026-12-24T12:52+09:00"
   },
   {
-   "title": "トランプ氏、イランへの追加攻撃は当面ないと イスラエル・アイゼンコット新首相との初会談後に説明",
-   "link": "https://www.bbc.com/japanese/articles/cm8xxe78ekzpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-23T13:39+09:00"
-  },
-  {
    "title": "Japan executes man who stabbed 19 people to death in a care home",
    "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -67,6 +67,14 @@
   }
  ],
  "india": [
+  {
+   "title": "India's biggest corporate feuds that went public in 2026",
+   "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2026-12-30T10:40+09:00"
+  },
   {
    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
    "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
@@ -108,60 +116,52 @@
    "date": "2026-12-28T07:37+09:00"
   },
   {
-   "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-   "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-26T11:46+09:00"
-  },
-  {
-   "title": "दिल्ली में क्लाउड सीडिंग से बारिश के दावे पर विशेषज्ञों ने क्यों उठाए सवाल",
-   "link": "https://www.bbc.com/hindi/articles/cwg770d2lrg5o?at_medium=RSS&at_campaign=rss",
+   "title": "असम में सुटिया समुदाय कौन है, जिस पर यूथ कांग्रेस की 'विवादित' टिप्पणी से नाराज़ हुए सीएम सरमा",
+   "link": "https://www.bbc.com/hindi/articles/c35yyx7zdr11o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-30T00:40+09:00"
+   "date": "2026-12-30T16:53+09:00"
   },
   {
-   "title": "शेख़ हसीना: बांग्लादेश की कड़ी प्रतिक्रिया पर आया भारत का जवाब, 'अपनी मर्ज़ी से लौटना चाहती थीं पूर्व पीएम'",
-   "link": "https://www.bbc.com/hindi/articles/cq4ggemy4gl0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-29T23:28+09:00"
-  },
-  {
-   "title": "संयुक्त राष्ट्र ने की क्यूबा पर अमेरिकी हमले की निंदा, महासचिव गुटेरेस ने क्या कहा",
-   "link": "https://www.bbc.co.uk/hindi/live/cmpddev5ggglt?at_medium=RSS&at_campaign=rss",
+   "title": "ट्रंप ने कहा, 'हमले के बाद से हम क्यूबा से लगातार बात कर रहे हैं'",
+   "link": "https://www.bbc.co.uk/hindi/live/ck4gg0921nv5t?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
    "date": null
   },
   {
-   "title": "क्यूबा पर अमेरिकी हमला लेकिन मेक्सिको को लेकर क्यों बढ़ रही है चिंता",
-   "link": "https://www.bbc.com/hindi/articles/crgjj589e120o?at_medium=RSS&at_campaign=rss",
+   "title": "यूएन में भिड़े अमेरिका और क्यूबा, रूस और चीन ने खोला मोर्चा",
+   "link": "https://www.bbc.com/hindi/articles/cm4gg0vdxyrgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-29T21:56+09:00"
+   "date": "2026-12-30T15:11+09:00"
   },
   {
-   "title": "शाहरुख़ ख़ान ने अपने सोशल मीडिया हैंडल से हटाया 'किंग' का ट्रेलर, अब फ़िल्म के 'बुर्क़ा सीन' पर क्यों हो रहा है विवाद?",
-   "link": "https://www.bbc.com/hindi/articles/cwn88r1y0p23o?at_medium=RSS&at_campaign=rss",
+   "title": "शेख़ हसीना के बॉर्डर तक पहुंचने को बांग्लादेश में कैसे देखा जा रहा है?",
+   "link": "https://www.bbc.com/hindi/articles/c6qjjdewkyp2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-29T20:35+09:00"
+   "date": "2026-12-30T13:30+09:00"
   },
   {
-   "title": "अखिलेश ने बीजेपी और चुनाव आयोग के बीच 'कनेक्शन' का आरोप लगाया, जानिए पूरा मामला",
-   "link": "https://www.bbc.com/hindi/articles/cj3vvwxvz5k7o?at_medium=RSS&at_campaign=rss",
+   "title": "मालदीव के राष्ट्रपति मोहम्मद मुइज़्ज़ू के क़रीबी सहयोगी को चेन्नई एयरपोर्ट से लौटाया गया, वहां के मानवाधिकार आयोग ने जताई चिंता",
+   "link": "https://www.bbc.com/hindi/articles/c6y99d2pd0nzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2026-12-29T19:30+09:00"
+   "date": "2026-12-30T18:49+09:00"
+  },
+  {
+   "title": "दर-ए-निजात से धुरंधर तक: भारत-पाकिस्तान तनाव के बीच मनोरंजन की दुनिया में प्यार",
+   "link": "https://www.bbc.com/hindi/articles/c3grr2xl2rv9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2026-12-30T16:11+09:00"
   }
  ]
 }
