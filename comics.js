@@ -1284,5 +1284,53 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 27, date: "2027-01-03",
+    title: { ja: "わすれものを しました", en: "I left something behind", hi: "मेरा सामान छूट गया" },
+    key: { ja: "わすれものを しました", ro: "wasuremono o shimashita", en: "I left something behind.", hi: "मेरा सामान छूट गया है।" },
+    point: {
+      ja: "でんしゃや みせに ものを おいて きて しまった ときは、えきいんさんや みせの ひとに「わすれものを しました」と いいましょう。つぎに「でんしゃに かばんを わすれました」のように、「ばしょ＋に、もの＋を わすれました」と つたえます。いろ、おおきさ、のった じかんも いえると、さがしやすく なります。みちで なくした ときは、こうばん（ちかくの けいさつ）に いって ください。",
+      en: "If you leave something on a train or in a shop, tell the staff \"Wasuremono o shimashita.\" Then say where and what: place + ni, thing + o wasuremashita, as in \"Densha ni kaban o wasuremashita\" (I left my bag on the train). It is easier to find if you can also say the color, the size and what time you got on. If you lost something on the street, go to a \"kōban\" (a small neighborhood police station).",
+      hi: "ट्रेन या दुकान में कोई चीज़ छूट जाए, तो वहाँ के कर्मचारी से कहिए \"वासुरेमोनो ओ शिमाशिता\"। फिर बताइए कि कहाँ और क्या छूटा: जगह + नि, चीज़ + ओ वासुरेमाशिता। जैसे \"देंशा नि काबान ओ वासुरेमाशिता\" (मैं ट्रेन में बैग भूल गया/गई)। रंग, आकार और ट्रेन में चढ़ने का समय भी बता सकें, तो ढूँढना आसान हो जाता है। रास्ते में कुछ खो जाए, तो \"कोबान\" (पास की छोटी पुलिस चौकी) जाइए।"
+    },
+    words: [
+      ["わすれもの", "wasuremono", "something left behind", "छूटा हुआ सामान"],
+      ["かばん", "kaban", "bag", "बैग"],
+      ["こうばん", "kōban", "neighborhood police station", "पुलिस चौकी"]
+    ],
+    panels: [
+      {
+        bg: "station",
+        chars: [{ who: "arjun", x: 76, face: "r", pose: "shock", mood: "surprised" }, { who: "priya", x: 230, face: "l", pose: "stand", mood: "surprised" }],
+        say: [
+          { to: 0, x: 86, y: 42, ja: "でんしゃに\nかばんを\nわすれた！", ro: "Densha ni kaban o wasureta!", en: "I left my bag on the train!", hi: "मेरा बैग ट्रेन में छूट गया!", maxEm: 7 },
+          { to: 1, x: 230, y: 42, ja: "えきいんさんに\nいおう！", ro: "Ekiin-san ni iō!", en: "Let's tell the staff!", hi: "स्टेशन स्टाफ़ को बताओ!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "station",
+        chars: [{ who: "arjun", x: 74, face: "r", pose: "stand", mood: "sweat" }, { who: "priya", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 180, y: 42, ja: "こう いってね！\n「わすれものを\nしました」", ro: "Kō itte ne! \"Wasuremono o shimashita\"", en: "Say this:\n\"Wasuremono o\nshimashita\"", hi: "ऐसे कहो:\n\"वासुरेमोनो ओ\nशिमाशिता\"", maxEm: 11 }]
+      },
+      {
+        bg: "station",
+        fx: [{ t: "sign", x: 152, y: 188, w: 66, text: "かばん", front: true }],
+        chars: [{ who: "arjun", x: 78, face: "r", pose: "stand", mood: "sweat" }, { who: "uncle", x: 228, face: "l", pose: "point", mood: "happy" }],
+        say: [
+          { to: 0, x: 96, y: 42, ja: "わすれものを\nしました！", ro: "Wasuremono o shimashita!", en: "I left something behind!", hi: "मेरा सामान छूट गया है!", maxEm: 7 },
+          { to: 1, x: 228, y: 42, ja: "この\nかばん\nですか？", ro: "Kono kaban desu ka?", en: "Is it this bag?", hi: "क्या यही बैग है?", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "station",
+        fx: [{ t: "lines" }, { t: "sign", x: 228, y: 196, w: 96, text: "わすれもの", front: true }],
+        chars: [{ who: "uncle", x: 74, face: "r", pose: "point", mood: "happy" }, { who: "ninja", x: 228, face: "l", pose: "stand", mood: "sweat" }],
+        say: [
+          { to: 0, x: 84, y: 42, ja: "この\nにんじゃも\nあなたの？", ro: "Kono ninja mo anata no?", en: "Is this ninja yours too?", hi: "यह निंजा भी आपका है?", maxEm: 7 },
+          { to: 1, x: 228, y: 42, ja: "でんしゃで\nねて\nいました…", ro: "Densha de nete imashita...", en: "I fell asleep on the train...", hi: "मैं ट्रेन में सो गया था…", maxEm: 7 }
+        ]
+      }
+    ]
   }
 ];
