@@ -1332,5 +1332,53 @@ window.COMICS = [
         ]
       }
     ]
+  },
+  {
+    no: 28, date: "2027-01-04",
+    title: { ja: "この でんしゃは とうきょうに いきますか？", en: "Does this train go to Tokyo?", hi: "क्या यह ट्रेन टोक्यो जाती है?" },
+    key: { ja: "この でんしゃは とうきょうに いきますか", ro: "kono densha wa Tōkyō ni ikimasu ka", en: "Does this train go to Tokyo?", hi: "क्या यह ट्रेन टोक्यो जाती है?" },
+    point: {
+      ja: "のる まえに、えきいんさんや ちかくの ひとに「この でんしゃは ＋ えきの なまえ ＋ に いきますか」と ききましょう。バスでも「この バスは ○○に いきますか」と つかえます。はやい でんしゃ（きゅうこう、かいそくなど）は、ちいさい えきに とまらない ことが あります。しんぱいな ときは「○○に とまりますか」と きくと あんしんです。とちゅうで でんしゃを かえる ことは「のりかえ」と いいます。",
+      en: "Before you get on, ask the station staff or someone nearby: \"Kono densha wa\" + station name + \"ni ikimasu ka?\" It works for buses too: \"Kono basu wa ... ni ikimasu ka?\" Fast trains (such as \"kyūkō\" and \"kaisoku\") may skip small stations, so to be safe you can ask \"... ni tomarimasu ka?\" (Does it stop at ...?). Changing trains on the way is called \"norikae\".",
+      hi: "ट्रेन में चढ़ने से पहले स्टेशन के कर्मचारी या पास के किसी व्यक्ति से पूछिए: \"कोनो देंशा वा\" + स्टेशन का नाम + \"नि इकिमास का?\"। बस के लिए भी यही तरीका है: \"कोनो बासु वा ... नि इकिमास का?\"। तेज़ ट्रेनें (जैसे \"क्यूको\" और \"काइसोकु\") कई बार छोटे स्टेशनों पर नहीं रुकतीं। इसलिए पक्का करने के लिए पूछिए \"... नि तोमारिमास का?\" (क्या यह ... पर रुकती है?)। रास्ते में ट्रेन बदलने को \"नोरिकाए\" कहते हैं।"
+    },
+    words: [
+      ["でんしゃ", "densha", "train", "ट्रेन"],
+      ["とまります", "tomarimasu", "to stop", "रुकना"],
+      ["のりかえ", "norikae", "changing trains", "ट्रेन बदलना"]
+    ],
+    panels: [
+      {
+        bg: "station",
+        chars: [{ who: "arjun", x: 76, face: "r", pose: "think", mood: "sweat" }, { who: "priya", x: 230, face: "l", pose: "stand", mood: "happy" }],
+        say: [
+          { to: 0, x: 86, y: 42, ja: "とうきょうは\nどの\nでんしゃ？", ro: "Tōkyō wa dono densha?", en: "Which train goes to Tokyo?", hi: "टोक्यो वाली ट्रेन कौन सी है?", think: true, maxEm: 7 },
+          { to: 1, x: 230, y: 42, ja: "きいて\nみよう！", ro: "Kiite miyō!", en: "Let's ask!", hi: "चलो, पूछते हैं!", maxEm: 7 }
+        ]
+      },
+      {
+        bg: "station",
+        chars: [{ who: "arjun", x: 74, face: "r", pose: "stand", mood: "surprised" }, { who: "priya", x: 226, face: "l", pose: "point", mood: "happy" }],
+        say: [{ to: 1, x: 170, y: 42, ja: "「この でんしゃは\nとうきょうに\nいきますか？」", ro: "\"Kono densha wa Tōkyō ni ikimasu ka?\"", en: "Say: \"Kono densha\nwa Tōkyō ni\nikimasu ka?\"", hi: "कहो: \"कोनो देंशा\nवा तोक्यो नि\nइकिमास का?\"", maxEm: 12 }]
+      },
+      {
+        bg: "station",
+        fx: [{ t: "sparkle", x: 152, y: 140 }],
+        chars: [{ who: "arjun", x: 78, face: "r", pose: "point", mood: "happy" }, { who: "uncle", x: 228, face: "l", pose: "stand", mood: "happy" }],
+        say: [
+          { to: 0, x: 104, y: 42, fs: 15.5, ja: "この でんしゃは\nとうきょうに\nいきますか？", ro: "Kono densha wa Tōkyō ni ikimasu ka?", en: "Does this train go to Tokyo?", hi: "क्या यह ट्रेन टोक्यो जाती है?", maxEm: 8 },
+          { to: 1, x: 244, y: 42, ja: "はい、\nいきます！", ro: "Hai, ikimasu!", en: "Yes, it does!", hi: "जी हाँ,\nजाती है!", maxEm: 6 }
+        ]
+      },
+      {
+        bg: "park",
+        fx: [{ t: "lines" }],
+        chars: [{ who: "ninja", x: 66, face: "r", pose: "point", mood: "happy" }, { who: "cow", x: 238, face: "l", pose: "stand", mood: "happy" }],
+        say: [
+          { to: 0, x: 84, y: 42, ja: "この うしは\nとうきょうに\nいきますか？", ro: "Kono ushi wa Tōkyō ni ikimasu ka?", en: "Does this cow go to Tokyo?", hi: "क्या यह गाय टोक्यो जाती है?", maxEm: 7 },
+          { to: 1, x: 230, y: 42, ja: "いいえ、\nくさを たべに\nいきます！", ro: "Iie, kusa o tabe ni ikimasu!", en: "No, I'm going to eat grass!", hi: "नहीं, मैं घास खाने जा रही हूँ!", maxEm: 7 }
+        ]
+      }
+    ]
   }
 ];
