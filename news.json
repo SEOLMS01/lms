@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:55+09:00",
+ "updated": "2027-01-02T06:40+09:00",
  "japan": [
   {
    "title": "ロシアとウクライナ、さらに捕虜交換 一時停戦はおおむね維持",
@@ -68,12 +68,20 @@
    "date": "2026-12-31T22:59+09:00"
   },
   {
-   "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2027-01-02T02:37+09:00"
+  },
+  {
+   "title": "Kashmir avalanches kill at least 72 people",
    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "lang": "en",
    "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2027-01-01T16:50+09:00"
+   "date": "2027-01-02T03:29+09:00"
   },
   {
    "title": "The 'quiet' Indian films that made a mark in 2026",
@@ -108,31 +116,23 @@
    "date": "2026-12-29T23:27+09:00"
   },
   {
-   "title": "Indian courts have more than 50 million pending cases - can AI help?",
-   "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-28T09:20+09:00"
-  },
-  {
-   "title": "'पड़ोसी देश करना चाहता है कंट्रोल', मुइज़्ज़ू के इस आरोप पर मालदीव के विपक्षी दलों ने क्यों चेताया",
-   "link": "https://www.bbc.com/hindi/articles/c62330j3rdemo?at_medium=RSS&at_campaign=rss",
+   "title": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
+   "link": "https://www.bbc.com/hindi/articles/cjvggvdvkpexo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2027-01-01T16:54+09:00"
+   "date": "2027-01-02T01:06+09:00"
   },
   {
-   "title": "कश्मीर के गुरेज़ में भीषण हिमस्खलन से 65 से ज़्यादा लोगों की मौत, सीएम ने बताया- कब, कैसे तबाही का पता चला",
+   "title": "कश्मीर के गुरेज़ इलाके के एक और गांव में हिमस्खलन की पुष्टि, मृतकों की संख्या 67 हुई",
    "link": "https://www.bbc.com/hindi/articles/crz9950247edo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2027-01-01T16:11+09:00"
+   "date": "2027-01-01T21:53+09:00"
   },
   {
-   "title": "ग़ज़ा: इसराइल के हमलों में कम से कम 13 लोगों की मौत",
+   "title": "सईम अयूब ने नाबाद 264 रन बनाकर पाकिस्तान के लिए बनाया लिस्ट ए क्रिकेट का सबसे बड़ा स्कोर",
    "link": "https://www.bbc.co.uk/hindi/live/c32llz417l2nt?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
@@ -140,28 +140,28 @@
    "date": null
   },
   {
-   "title": "बॉलीवुड में हरियाणवी गानों की धमक, गांव से बिलबोर्ड तक कैसे पहुंचा ये संगीत?",
-   "link": "https://www.bbc.com/hindi/articles/cmkgg5kx4d04o?at_medium=RSS&at_campaign=rss",
+   "title": "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
+   "link": "https://www.bbc.com/hindi/articles/c62330j3rdemo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2027-01-01T14:38+09:00"
+   "date": "2027-01-01T22:54+09:00"
   },
   {
-   "title": "अलर्ट, फ़्रॉड और रिकवरी... बैंकिंग के इन नियमों में क्या बदला?",
-   "link": "https://www.bbc.com/hindi/articles/cmeqqr3r2d51o?at_medium=RSS&at_campaign=rss",
+   "title": "5 करोड़ से ज़्यादा मुक़दमे पेंडिंग, फ़ैसलों में लग सकते हैं 300 साल, क्या एआई मदद करेगा?",
+   "link": "https://www.bbc.com/hindi/articles/cw0kkg7vpd53o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2027-01-01T12:09+09:00"
+   "date": "2027-01-01T23:35+09:00"
   },
   {
-   "title": "'अमित शाह ने भारत में तूफ़ान मचा दिया...', पाकिस्तान के रक्षा मंत्री ने भारतीय गृह मंत्री के लिए क्यों कही ये बात?",
-   "link": "https://www.bbc.com/hindi/articles/cqm22exd94rdo?at_medium=RSS&at_campaign=rss",
+   "title": "'अब कोई उम्मीद नहीं...', गुरेज़ हिमस्खलन की चपेट में आए लोगों के परिजन क्यों कर रहे प्रदर्शन",
+   "link": "https://www.bbc.com/hindi/articles/c6pww7rp0vrxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2027-01-01T10:47+09:00"
+   "date": "2027-01-01T21:30+09:00"
   }
  ]
 }
