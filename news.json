@@ -1,6 +1,14 @@
 {
- "updated": "2027-01-02T06:40+09:00",
+ "updated": "2027-01-02T18:46+09:00",
  "japan": [
+  {
+   "title": "ウクライナとロシアの年末年始の停戦終了、この期間のロシアの攻撃で6人死亡とウクライナ政府",
+   "link": "https://www.bbc.com/japanese/articles/c6p9928jgn41o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News Japan",
+   "lang": "ja",
+   "home": "https://www.bbc.com/japanese",
+   "date": "2027-01-02T12:09+09:00"
+  },
   {
    "title": "ロシアとウクライナ、さらに捕虜交換 一時停戦はおおむね維持",
    "link": "https://www.bbc.com/japanese/articles/c6y88elyj54lo?at_medium=RSS&at_campaign=rss",
@@ -40,24 +48,16 @@
    "lang": "ja",
    "home": "https://www.bbc.com/japanese",
    "date": "2026-12-30T12:37+09:00"
-  },
-  {
-   "title": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃",
-   "link": "https://www.bbc.com/japanese/articles/cwp88nzy6740o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News Japan",
-   "lang": "ja",
-   "home": "https://www.bbc.com/japanese",
-   "date": "2026-12-26T11:50+09:00"
   }
  ],
  "india": [
   {
-   "title": "インド・カシミールの大規模雪崩、死者が少なくとも60人に",
+   "title": "インド・カシミールの大規模雪崩、死者が少なくとも72人に",
    "link": "https://www.bbc.com/japanese/articles/cmr44ng522qqo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News Japan",
    "lang": "ja",
    "home": "https://www.bbc.com/japanese",
-   "date": "2027-01-01T13:20+09:00"
+   "date": "2027-01-02T14:12+09:00"
   },
   {
    "title": "カシミールの村で大規模雪崩 少なくとも31人死亡、数十人が行方不明",
@@ -66,6 +66,14 @@
    "lang": "ja",
    "home": "https://www.bbc.com/japanese",
    "date": "2026-12-31T22:59+09:00"
+  },
+  {
+   "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "home": "https://www.bbc.com/news/world/asia/india",
+   "date": "2027-01-02T07:23+09:00"
   },
   {
    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -108,60 +116,52 @@
    "date": "2026-12-29T09:02+09:00"
   },
   {
-   "title": "One dead and five injured after California Sikh temple shooting",
-   "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "home": "https://www.bbc.com/news/world/asia/india",
-   "date": "2026-12-29T23:27+09:00"
-  },
-  {
-   "title": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
-   "link": "https://www.bbc.com/hindi/articles/cjvggvdvkpexo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2027-01-02T01:06+09:00"
-  },
-  {
-   "title": "कश्मीर के गुरेज़ इलाके के एक और गांव में हिमस्खलन की पुष्टि, मृतकों की संख्या 67 हुई",
-   "link": "https://www.bbc.com/hindi/articles/crz9950247edo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News हिन्दी",
-   "lang": "hi",
-   "home": "https://www.bbc.com/hindi",
-   "date": "2027-01-01T21:53+09:00"
-  },
-  {
-   "title": "सईम अयूब ने नाबाद 264 रन बनाकर पाकिस्तान के लिए बनाया लिस्ट ए क्रिकेट का सबसे बड़ा स्कोर",
-   "link": "https://www.bbc.co.uk/hindi/live/c32llz417l2nt?at_medium=RSS&at_campaign=rss",
+   "title": "अमेरिका और इसराइल के हमलों में ईरान में 22 लोगों की मौत, 95 से ज़्यादा घायल",
+   "link": "https://www.bbc.co.uk/hindi/live/cm200xv7qg72t?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
    "date": null
   },
   {
-   "title": "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
-   "link": "https://www.bbc.com/hindi/articles/c62330j3rdemo?at_medium=RSS&at_campaign=rss",
+   "title": "साल 2026 की वो भारतीय फ़िल्में, जो बिना शोर मचाए दिलो-दिमाग पर छा गईं",
+   "link": "https://www.bbc.com/hindi/articles/cqlyyzvryz43o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2027-01-01T22:54+09:00"
+   "date": "2027-01-02T18:21+09:00"
   },
   {
-   "title": "5 करोड़ से ज़्यादा मुक़दमे पेंडिंग, फ़ैसलों में लग सकते हैं 300 साल, क्या एआई मदद करेगा?",
-   "link": "https://www.bbc.com/hindi/articles/cw0kkg7vpd53o?at_medium=RSS&at_campaign=rss",
+   "title": "बांग्लादेश में सत्ता का नया समीकरण, भारत के लिए कितनी बड़ी रणनीतिक चुनौती?",
+   "link": "https://www.bbc.com/hindi/watch/cm8661y1xq94o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2027-01-01T23:35+09:00"
+   "date": "2027-01-02T17:00+09:00"
   },
   {
-   "title": "'अब कोई उम्मीद नहीं...', गुरेज़ हिमस्खलन की चपेट में आए लोगों के परिजन क्यों कर रहे प्रदर्शन",
-   "link": "https://www.bbc.com/hindi/articles/c6pww7rp0vrxo?at_medium=RSS&at_campaign=rss",
+   "title": "मोजतबा ख़ामेनेई को लेकर ट्रंप के दावे के बारे में अब तक क्या पता",
+   "link": "https://www.bbc.com/hindi/articles/c3pww7k2j128o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News हिन्दी",
    "lang": "hi",
    "home": "https://www.bbc.com/hindi",
-   "date": "2027-01-01T21:30+09:00"
+   "date": "2027-01-02T16:46+09:00"
+  },
+  {
+   "title": "ईरान पर हमलों के लिए अमेरिका और इसराइल ने यही समय क्यों चुना?",
+   "link": "https://www.bbc.com/hindi/articles/cmkggrnr49d7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2027-01-02T15:47+09:00"
+  },
+  {
+   "title": "अमेरिका ने ईरानी द्वीप पर 'मदर ऑफ़ ऑल बॉम्ब्स' गिराने की पुष्टि की, कितना ख़तरनाक है ये बम?",
+   "link": "https://www.bbc.com/hindi/articles/c670p8j1pne0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News हिन्दी",
+   "lang": "hi",
+   "home": "https://www.bbc.com/hindi",
+   "date": "2027-01-02T13:38+09:00"
   }
  ]
 }
